@@ -1,0 +1,87 @@
+---
+import KnihaObalka from './KnihaObalka.astro';
+import { subzanrBySlug } from '../data';
+import { autorBySlug, dekadaKnihy, oblastKnihy } from '../data/knihy';
+import type { Kniha } from '../data/knihy';
+
+interface Props {
+  kniha: Kniha;
+  /** Skrýt jméno autora (na stránce autora). */
+  bezAutora?: boolean;
+}
+
+const { kniha, bezAutora = false } = Astro.props;
+const autor = autorBySlug[kniha.autor];
+---
+
+<a
+  class="card kniha"
+  href={`/knihy/${kniha.slug}/`}
+  data-nazev={`${kniha.nazev} ${kniha.original ?? ''} ${autor.jmeno}`.toLowerCase()}
+  data-autor={kniha.autor}
+  data-sub={kniha.subzanry.join(' ')}
+  data-dekada={dekadaKnihy(kniha)}
+  data-oblast={oblastKnihy(kniha)}
+  data-zeme={kniha.zeme}
+  data-rok={kniha.rok}
+  data-must={kniha.mustRead ? '1' : ''}
+  data-film={kniha.adaptace?.length ? '1' : ''}
+>
+  <KnihaObalka kniha={kniha} />
+  <div class="meta">
+    <h3>{kniha.nazev}</h3>
+    <p>
+      {!bezAutora && <>{autor.jmeno} · </>}<span class="rok">{kniha.rok}</span>
+      {kniha.mustRead && <span class="must" title="Povinná četba">★</span>}
+    </p>
+    <p class="sub">{subzanrBySlug[kniha.subzanry[0]].nazev}</p>
+  </div>
+</a>
+
+<style>
+  .card {
+    display: grid;
+    gap: 10px;
+    align-content: start;
+  }
+
+  .card :global(.obalka) {
+    transition:
+      transform 0.25s,
+      box-shadow 0.25s;
+  }
+
+  .card:hover :global(.obalka) {
+    transform: translateY(-4px) rotate(-0.6deg);
+    box-shadow:
+      0 0 0 1px hsl(var(--h) 100% 70% / 0.6) inset,
+      0 18px 40px -12px hsl(var(--h) 100% 50% / 0.8);
+  }
+
+  h3 {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+
+  .card:hover h3 {
+    color: var(--cyan);
+  }
+
+  p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 3px;
+  }
+
+  .sub {
+    font-size: 12px;
+    color: var(--dim);
+    margin-top: 0;
+  }
+
+  .must {
+    color: var(--amber);
+    margin-left: 4px;
+  }
+</style>

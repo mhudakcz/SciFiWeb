@@ -1,0 +1,382 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import KnihaCard from '../../components/KnihaCard.astro';
+import KnihaObalka from '../../components/KnihaObalka.astro';
+import { subzanry } from '../../data';
+import { autori, dekadaKnihy, knihy, nazevDekady, oblastKnihy, oblasti, prijmeni } from '../../data/knihy';
+import type { Kniha, Oblast } from '../../data/knihy';
+
+const pocet = (fn: (k: Kniha) => boolean) => knihy.filter(fn).length;
+const dekady = [...new Set(knihy.map(dekadaKnihy))].sort((a, b) => a - b);
+const zeme = [...new Set(knihy.map((k) => k.zeme))].sort((a, b) => a.localeCompare(b, 'cs'));
+const klice = Object.keys(oblasti) as Oblast[];
+// Ukázkové obálky do dlaždic oblastí: povinná četba napříč obdobími
+const ukazka = (o: Oblast) => {
+  const v = knihy.filter((k) => oblastKnihy(k) === o);
+  const must = v.filter((k) => k.mustRead);
+  const zdroj = must.length >= 3 ? must : v;
+  return [0, 0.5, 0.99].map((f) => zdroj[Math.floor(f * (zdroj.length - 1))]).filter(Boolean);
+};
+const autoriAz = [...autori].sort((a, b) => prijmeni(a).localeCompare(prijmeni(b), 'cs'));
+---
+
+<Layout title="Knihy" description={`${knihy.length} nejlepších a nejznámějších sci-fi knih: světová klasika, evropská sci-fi i česká a slovenská tvorba.`}>
+  <div class="wrap page-head">
+    <p class="hud">◉ Lodní knihovna</p>
+    <h1>Knihy</h1>
+    <p>
+      {knihy.length} nejlepších a nejznámějších sci-fi knih od {autori.length} autorů. Americká a britská klasika, ale taky Lem, Strugačtí, Verne a
+      silná domácí scéna od Čapka po současnost.
+    </p>
+  </div>
+
+  <div class="wrap">
+    <div class="oblasti" role="group" aria-label="Oblast">
+      {
+        klice.map((o) => (
+          <button class="oblast panel" data-oblast-btn={o} aria-pressed="false">
+            <span class="obl-txt">
+              <span class="hud">
+                {oblasti[o].ikona} {pocet((k) => oblastKnihy(k) === o)} knih
+              </span>
+              <strong>{oblasti[o].nazev}</strong>
+              <span class="obl-kr">{oblasti[o].kratce}</span>
+            </span>
+            <span class="obl-obalky" aria-hidden="true">
+              {ukazka(o).map((k) => (
+                <KnihaObalka kniha={k} />
+              ))}
+            </span>
+          </button>
+        ))
+      }
+    </div>
+    <p class="obl-popis" id="obl-popis" hidden></p>
+
+    <div class="filters panel">
+      <div class="row">
+        <input id="f-q" type="search" placeholder="🔍 Hledat název nebo autora…" aria-label="Hledat" />
+        <select id="f-autor" aria-label="Autor">
+          <option value="">Všichni autoři</option>
+          {autoriAz.map((a) => <option value={a.slug}>{a.jmeno} ({pocet((k) => k.autor === a.slug)})</option>)}
+        </select>
+        <select id="f-sub" aria-label="Subžánr">
+          <option value="">Všechny subžánry</option>
+          {
+            subzanry
+              .filter((s) => pocet((k) => k.subzanry.includes(s.slug)))
+              .map((s) => (
+                <option value={s.slug}>
+                  {s.nazev} ({pocet((k) => k.subzanry.includes(s.slug))})
+                </option>
+              ))
+          }
+        </select>
+        <select id="f-zeme" aria-label="Země">
+          <option value="">Všechny země</option>
+          {zeme.map((z) => <option value={z}>{z} ({pocet((k) => k.zeme === z)})</option>)}
+        </select>
+        <select id="f-dekada" aria-label="Desetiletí">
+          <option value="">Všechna desetiletí</option>
+          {dekady.map((d) => <option value={d}>{nazevDekady(d)} ({pocet((k) => dekadaKnihy(k) === d)})</option>)}
+        </select>
+        <select id="f-razeni" aria-label="Řazení">
+          <option value="rok">Řadit: podle roku</option>
+          <option value="az">Řadit: A–Z</option>
+          <option value="autor">Řadit: podle autora</option>
+        </select>
+      </div>
+      <div class="chips toggles">
+        <button class="chip" data-flag="must" aria-pressed="false">⭐ Povinná četba</button>
+        <button class="chip" data-flag="film" aria-pressed="false">🎬 Zfilmováno</button>
+        <a class="chip" href="/autori/">✒ Všichni autoři →</a>
+        <button class="chip reset" id="f-reset" type="button">✕ Zrušit filtry</button>
+      </div>
+    </div>
+
+    <p class="count"><span id="count">{knihy.length}</span> knih</p>
+
+    <div class="grid" id="grid">
+      {knihy.map((k) => <KnihaCard kniha={k} />)}
+    </div>
+    <p id="empty" class="empty" hidden>📚 V téhle části knihovny nic není. Zkuste uvolnit filtry.</p>
+
+    <p class="zdroj muted">
+      Obálky: <a href="https://openlibrary.org/" rel="noopener">Open Library</a> (Covers API, Internet Archive). Kde obálka chybí, ukazujeme vlastní
+      generovanou grafiku. Obálky patří jejich vlastníkům. Rok uvádíme podle prvního vydání originálu.
+    </p>
+  </div>
+</Layout>
+
+<script>
+  const grid = document.getElementById('grid')!;
+  const cards = [...grid.querySelectorAll<HTMLAnchorElement>('.card')];
+  const coll = new Intl.Collator('cs');
+  const nazev = (c: HTMLElement) => c.querySelector('h3')!.textContent!;
+  const poradi: Record<string, HTMLAnchorElement[]> = {
+    rok: [...cards],
+    az: [...cards].sort((a, b) => coll.compare(nazev(a), nazev(b))),
+    autor: [...cards].sort((a, b) => coll.compare(a.dataset.autor!, b.dataset.autor!) || Number(a.dataset.rok) - Number(b.dataset.rok)),
+  };
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const q = $<HTMLInputElement>('f-q');
+  const autor = $<HTMLSelectElement>('f-autor');
+  const sub = $<HTMLSelectElement>('f-sub');
+  const zeme = $<HTMLSelectElement>('f-zeme');
+  const dek = $<HTMLSelectElement>('f-dekada');
+  const razeni = $<HTMLSelectElement>('f-razeni');
+  const flags = [...document.querySelectorAll<HTMLButtonElement>('[data-flag]')];
+  const oblBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-oblast-btn]')];
+  const popisy: Record<string, string> = JSON.parse(document.getElementById('popisy')!.textContent!);
+  let oblast = '';
+
+  const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+  const params = new URLSearchParams(location.search);
+  oblast = params.get('oblast') ?? '';
+  for (const [el, k] of [
+    [autor, 'autor'],
+    [sub, 'sub'],
+    [zeme, 'zeme'],
+    [dek, 'dekada'],
+  ] as const)
+    if (params.get(k)) el.value = params.get(k)!;
+  razeni.value = params.get('razeni') ?? 'rok';
+  flags.forEach((f) => f.setAttribute('aria-pressed', String(params.get(f.dataset.flag!) === '1')));
+
+  function apply() {
+    const v = norm(q.value.trim());
+    const on = flags.filter((f) => f.getAttribute('aria-pressed') === 'true').map((f) => f.dataset.flag!);
+    (poradi[razeni.value] ?? poradi.rok).forEach((c) => grid.appendChild(c));
+    let n = 0;
+    for (const c of cards) {
+      const d = c.dataset;
+      const ok =
+        (!v || norm(d.nazev!).includes(v)) &&
+        (!oblast || d.oblast === oblast) &&
+        (!autor.value || d.autor === autor.value) &&
+        (!sub.value || d.sub!.split(' ').includes(sub.value)) &&
+        (!zeme.value || d.zeme === zeme.value) &&
+        (!dek.value || d.dekada === dek.value) &&
+        on.every((f) => d[f] === '1');
+      c.hidden = !ok;
+      if (ok) n++;
+    }
+    $('count').textContent = String(n);
+    $('empty').hidden = n > 0;
+    oblBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.oblastBtn === oblast)));
+    $('obl-popis').hidden = !oblast;
+    $('obl-popis').textContent = popisy[oblast] ?? '';
+
+    const u = new URLSearchParams();
+    if (oblast) u.set('oblast', oblast);
+    if (autor.value) u.set('autor', autor.value);
+    if (sub.value) u.set('sub', sub.value);
+    if (zeme.value) u.set('zeme', zeme.value);
+    if (dek.value) u.set('dekada', dek.value);
+    if (razeni.value !== 'rok') u.set('razeni', razeni.value);
+    on.forEach((f) => u.set(f, '1'));
+    history.replaceState(null, '', u.size ? `?${u}` : location.pathname);
+  }
+
+  [q, autor, sub, zeme, dek, razeni].forEach((el) => el.addEventListener('input', apply));
+  flags.forEach((f) =>
+    f.addEventListener('click', () => {
+      f.setAttribute('aria-pressed', String(f.getAttribute('aria-pressed') !== 'true'));
+      apply();
+    }),
+  );
+  oblBtns.forEach((b) =>
+    b.addEventListener('click', () => {
+      oblast = oblast === b.dataset.oblastBtn ? '' : b.dataset.oblastBtn!;
+      apply();
+    }),
+  );
+  $('f-reset').addEventListener('click', () => {
+    oblast = '';
+    q.value = autor.value = sub.value = zeme.value = dek.value = '';
+    razeni.value = 'rok';
+    flags.forEach((f) => f.setAttribute('aria-pressed', 'false'));
+    apply();
+  });
+  apply();
+</script>
+<script type="application/json" id="popisy" set:html={JSON.stringify(Object.fromEntries(Object.entries(oblasti).map(([k, v]) => [k, v.popis])))} />
+
+<style>
+  .oblasti {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+
+  .oblast {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 18px 18px 20px;
+    text-align: left;
+    color: var(--text);
+    font: inherit;
+    cursor: pointer;
+    transition:
+      border-color 0.2s,
+      box-shadow 0.2s,
+      transform 0.2s;
+  }
+
+  .oblast:hover {
+    border-color: var(--line-strong);
+    transform: translateY(-2px);
+  }
+
+  .oblast[aria-pressed='true'] {
+    border-color: var(--cyan);
+    box-shadow: var(--glow-cyan);
+    background:
+      linear-gradient(120deg, rgba(62, 240, 255, 0.12), transparent 70%),
+      var(--panel);
+  }
+
+  .obl-txt {
+    display: grid;
+    gap: 4px;
+  }
+
+  .obl-txt strong {
+    font-family: var(--font-hud);
+    font-size: 20px;
+    letter-spacing: 0.02em;
+  }
+
+  .obl-kr {
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .obl-obalky {
+    display: flex;
+    flex-shrink: 0;
+  }
+
+  .obl-obalky :global(.obalka) {
+    width: 46px;
+    margin-left: -14px;
+    transform: rotate(-4deg);
+  }
+
+  .obl-obalky :global(.obalka:nth-child(2)) {
+    transform: rotate(2deg) translateY(-4px);
+    z-index: 1;
+  }
+
+  .obl-obalky :global(.obalka:nth-child(3)) {
+    transform: rotate(7deg);
+  }
+
+  .obl-popis {
+    margin: 0 0 14px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+
+  .filters {
+    padding: 16px;
+    display: grid;
+    gap: 14px;
+  }
+
+  .row {
+    display: grid;
+    grid-template-columns: 2fr repeat(5, 1fr);
+    gap: 10px;
+  }
+
+  input,
+  select {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--line-strong);
+    background: rgba(0, 0, 0, 0.35);
+    color: var(--text);
+    font: inherit;
+    font-size: 14px;
+  }
+
+  select option {
+    background: var(--panel-solid);
+  }
+
+  input:focus,
+  select:focus {
+    outline: none;
+    border-color: var(--cyan);
+  }
+
+  .reset {
+    margin-left: auto;
+  }
+
+  .count {
+    margin: 22px 0 16px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  .count span {
+    font-family: var(--font-hud);
+    color: var(--cyan);
+  }
+
+  .empty {
+    padding: 60px 0;
+    text-align: center;
+    color: var(--muted);
+    font-size: 18px;
+  }
+
+  .grid :global(.card[hidden]) {
+    display: none;
+  }
+
+  .zdroj {
+    margin-top: 40px;
+    font-size: 13px;
+  }
+
+  .zdroj a {
+    color: var(--cyan);
+  }
+
+  @media (max-width: 1000px) {
+    .row {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .row input {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (max-width: 760px) {
+    .oblasti {
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .oblast {
+      padding: 12px 14px;
+    }
+
+    .obl-txt strong {
+      font-size: 17px;
+    }
+
+    .reset {
+      margin-left: 0;
+    }
+  }
+</style>

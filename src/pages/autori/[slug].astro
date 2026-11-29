@@ -1,0 +1,70 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import KnihaCard from '../../components/KnihaCard.astro';
+import TitleCard from '../../components/TitleCard.astro';
+import { adaptaceKnihy, autori, knihyAutora, oblastAutora, oblasti } from '../../data/knihy';
+import type { Autor } from '../../data/knihy';
+
+export function getStaticPaths() {
+  return autori.map((autor) => ({ params: { slug: autor.slug }, props: { autor } }));
+}
+
+interface Props {
+  autor: Autor;
+}
+
+const { autor } = Astro.props;
+const kn = knihyAutora(autor.slug);
+const oblast = oblastAutora(autor);
+const filmy = [...new Map(kn.flatMap(adaptaceKnihy).map((t) => [t.slug, t])).values()];
+const zivot = autor.narozen ? `${autor.narozen}–${autor.zemrel ?? ''}` : '';
+---
+
+<Layout title={autor.jmeno} description={autor.medailon}>
+  <div class="wrap page-head">
+    <nav class="crumbs">
+      <a href="/knihy/">Knihy</a> / <a href="/autori/">Autoři</a> / <a href={`/autori/#${oblast}`}>{oblasti[oblast].nazev}</a>
+    </nav>
+    <p class="hud">✒ {autor.zeme}{zivot && ` · ${zivot}`}</p>
+    <h1>{autor.jmeno}</h1>
+    <p class="medailon">{autor.medailon}</p>
+  </div>
+
+  <div class="wrap">
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <p class="hud">📚 V naší knihovně</p>
+          <h2>{kn.length} {kn.length === 1 ? 'kniha' : kn.length < 5 ? 'knihy' : 'knih'}</h2>
+        </div>
+      </div>
+      <div class="grid">{kn.map((k) => <KnihaCard kniha={k} bezAutora />)}</div>
+    </section>
+
+    {
+      filmy.length > 0 && (
+        <section class="section">
+          <div class="section-head">
+            <div>
+              <p class="hud">🎬 Zfilmované knihy</p>
+              <h2>Filmy a seriály</h2>
+            </div>
+          </div>
+          <div class="rail">
+            {filmy.map((t) => (
+              <TitleCard titul={t} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+  </div>
+</Layout>
+
+<style>
+  .medailon {
+    max-width: 760px;
+    font-size: 18px;
+    line-height: 1.7;
+  }
+</style>

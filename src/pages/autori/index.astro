@@ -1,0 +1,121 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import KnihaObalka from '../../components/KnihaObalka.astro';
+import { autori, knihyAutora, oblastAutora, oblasti, prijmeni } from '../../data/knihy';
+import type { Oblast } from '../../data/knihy';
+
+const klice: Oblast[] = ['cz', 'evropa', 'svet'];
+const skupiny = klice.map((o) => ({
+  o,
+  autori: autori.filter((a) => oblastAutora(a) === o).sort((a, b) => prijmeni(a).localeCompare(prijmeni(b), 'cs')),
+}));
+---
+
+<Layout title="Autoři sci-fi" description={`${autori.length} autorů sci-fi literatury: od Vernea, Wellse a Čapka po Lema, Strugacké a současnost.`}>
+  <div class="wrap page-head">
+    <p class="hud">✒ Posádka lodní knihovny</p>
+    <h1>Autoři</h1>
+    <p>{autori.length} spisovatelů, kteří psali dějiny sci-fi. Rozdělení na domácí, evropské a světové. <a class="cyan" href="/knihy/">Zpět na knihy →</a></p>
+  </div>
+
+  <div class="wrap">
+    <nav class="chips skoky">
+      {skupiny.map((s) => <a class="chip" href={`#${s.o}`}>{oblasti[s.o].ikona} {oblasti[s.o].nazev} <span class="n">{s.autori.length}</span></a>)}
+    </nav>
+    {
+      skupiny.map((s) => (
+        <section class="section" id={s.o}>
+          <div class="section-head">
+            <div>
+              <p class="hud">{oblasti[s.o].ikona} {oblasti[s.o].kratce}</p>
+              <h2>{oblasti[s.o].nazev}</h2>
+            </div>
+          </div>
+          <div class="autori">
+            {s.autori.map((a) => {
+              const kn = knihyAutora(a.slug);
+              return (
+                <a class="autor panel" href={`/autori/${a.slug}/`}>
+                  <span class="mini">
+                    <KnihaObalka kniha={kn.find((k) => k.mustRead) ?? kn[0]} />
+                  </span>
+                  <span class="txt">
+                    <strong>{a.jmeno}</strong>
+                    <span class="muted">
+                      {a.zeme}
+                      {a.narozen && ` · ${a.narozen}–${a.zemrel ?? ''}`}
+                    </span>
+                    <span class="pocet">
+                      {kn.length} {kn.length === 1 ? 'kniha' : kn.length < 5 ? 'knihy' : 'knih'}
+                    </span>
+                  </span>
+                </a>
+              );
+            })}
+          </div>
+        </section>
+      ))
+    }
+  </div>
+</Layout>
+
+<style>
+  .cyan {
+    color: var(--cyan);
+  }
+
+  .skoky {
+    margin-bottom: 8px;
+  }
+
+  .autori {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 12px;
+  }
+
+  .autor {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    padding: 10px 14px 10px 10px;
+    transition:
+      border-color 0.2s,
+      transform 0.2s;
+  }
+
+  .autor:hover {
+    border-color: var(--cyan);
+    transform: translateY(-2px);
+  }
+
+  .mini {
+    width: 46px;
+    flex-shrink: 0;
+  }
+
+  .txt {
+    display: grid;
+    gap: 2px;
+    min-width: 0;
+  }
+
+  .txt strong {
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  .autor:hover strong {
+    color: var(--cyan);
+  }
+
+  .txt .muted {
+    font-size: 13px;
+  }
+
+  .pocet {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--amber);
+  }
+</style>

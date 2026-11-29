@@ -1,0 +1,343 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import KnihaObalka from '../../components/KnihaObalka.astro';
+import KnihaCard from '../../components/KnihaCard.astro';
+import TitleCard from '../../components/TitleCard.astro';
+import { subzanrBySlug } from '../../data';
+import { adaptaceKnihy, autorBySlug, knihy, knihyAutora, oblastKnihy, oblasti, obalka, podobneKnihy } from '../../data/knihy';
+import type { Kniha } from '../../data/knihy';
+
+export function getStaticPaths() {
+  return knihy.map((kniha, i) => ({
+    params: { slug: kniha.slug },
+    props: { kniha, prev: knihy[i - 1], next: knihy[i + 1] },
+  }));
+}
+
+interface Props {
+  kniha: Kniha;
+  prev?: Kniha;
+  next?: Kniha;
+}
+
+const { kniha, prev, next } = Astro.props;
+const autor = autorBySlug[kniha.autor];
+const sub = subzanrBySlug[kniha.subzanry[0]];
+const oblast = oblastKnihy(kniha);
+const filmy = adaptaceKnihy(kniha);
+const odAutora = knihyAutora(autor.slug).filter((k) => k.slug !== kniha.slug);
+const podobne = podobneKnihy(kniha, 8);
+const foto = obalka(kniha, 'L');
+const zivot = autor.narozen ? `${autor.narozen}–${autor.zemrel ?? ''}` : '';
+---
+
+<Layout title={`${kniha.nazev} (${autor.jmeno})`} description={kniha.perex}>
+  <article class="wrap detail" style={`--h:${sub.hue}`}>
+    <nav class="crumbs top-crumbs">
+      <a href="/knihy/">Knihy</a> / <a href={`/knihy/?oblast=${oblast}`}>{oblasti[oblast].nazev}</a> / <span>{kniha.nazev}</span>
+    </nav>
+
+    <div class="pager">
+      {prev ? <a href={`/knihy/${prev.slug}/`}>← {prev.nazev}</a> : <span />}
+      {next && <a href={`/knihy/${next.slug}/`}>{next.nazev} →</a>}
+    </div>
+
+    <header class="head">
+      <div class="poster-wrap">
+        <KnihaObalka kniha={kniha} velky />
+        {
+          foto && (
+            <p class="ol">
+              Obálka: <a href={foto.zdroj} rel="noopener">Open Library</a>
+            </p>
+          )
+        }
+      </div>
+      <div class="info">
+        <p class="hud">📖 Kniha · {kniha.zeme}</p>
+        <h1>{kniha.nazev}</h1>
+        {kniha.original && <p class="orig">{kniha.original}</p>}
+        <div class="chips facts">
+          <a class="tag autor" href={`/autori/${autor.slug}/`}>✒ {autor.jmeno}</a>
+          <span class="tag">📅 {kniha.rok}</span>
+          <a class="tag" href={`/knihy/?zeme=${encodeURIComponent(kniha.zeme)}`}>🌐 {kniha.zeme}</a>
+        </div>
+        <div class="chips">
+          {kniha.subzanry.map((s) => <a class="tag accent" href={`/knihy/?sub=${s}`}>{subzanrBySlug[s].nazev}</a>)}
+        </div>
+        <div class="chips badges">
+          {kniha.mustRead && <span class="badge must">★ Povinná četba</span>}
+          {oblast === 'cz' && <a class="badge cz" href="/knihy/?oblast=cz">Domácí tvorba</a>}
+          {oblast === 'evropa' && <a class="badge eu" href="/knihy/?oblast=evropa">Evropská sci-fi</a>}
+        </div>
+        {kniha.preklad && <p class="preklad">🇨🇿 {kniha.preklad}</p>}
+        {
+          filmy.length > 0 && (
+            <div class="adaptace">
+              {filmy.map((t) => (
+                <a class="btn primary" href={`/tituly/${t.slug}/`}>
+                  🎬 Adaptace: {t.nazev} ({t.rok})
+                </a>
+              ))}
+            </div>
+          )
+        }
+      </div>
+    </header>
+
+    <div class="body">
+      <p class="perex">{kniha.perex}</p>
+      {kniha.text.map((p) => <p>{p}</p>)}
+      <aside class="proc panel">
+        <span class="hud magenta">▶ Proč číst</span>
+        <p>{kniha.proc}</p>
+      </aside>
+      <aside class="o-autorovi panel">
+        <span class="hud">✒ O autorovi</span>
+        <h2><a href={`/autori/${autor.slug}/`}>{autor.jmeno}</a> <small>{autor.zeme}{zivot && ` · ${zivot}`}</small></h2>
+        <p>{autor.medailon}</p>
+      </aside>
+    </div>
+
+    {
+      filmy.length > 0 && (
+        <section class="section">
+          <div class="section-head">
+            <div>
+              <p class="hud">🎬 Z knihy na plátno</p>
+              <h2>Filmové a seriálové adaptace</h2>
+            </div>
+          </div>
+          <div class="rail">
+            {filmy.map((t) => (
+              <TitleCard titul={t} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    {
+      odAutora.length > 0 && (
+        <section class="section">
+          <div class="section-head">
+            <div>
+              <p class="hud">✒ Od stejného autora</p>
+              <h2>{autor.jmeno}</h2>
+            </div>
+            <a class="more" href={`/autori/${autor.slug}/`}>
+              Profil autora →
+            </a>
+          </div>
+          <div class="rail">
+            {odAutora.map((k) => (
+              <KnihaCard kniha={k} bezAutora />
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <p class="hud">⌬ Na stejné vlně</p>
+          <h2>Mohlo by se vám líbit</h2>
+        </div>
+        <a class="more" href="/knihy/">Všechny knihy →</a>
+      </div>
+      <div class="rail">{podobne.map((k) => <KnihaCard kniha={k} />)}</div>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  .detail {
+    padding-top: 28px;
+  }
+
+  .pager {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 14px 0 28px;
+    font-size: 13px;
+  }
+
+  .pager a {
+    padding: 6px 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--muted);
+    max-width: 48%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .pager a:hover {
+    color: var(--cyan);
+    border-color: var(--cyan);
+  }
+
+  .head {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 40px;
+    align-items: end;
+  }
+
+  .poster-wrap {
+    filter: drop-shadow(0 30px 50px hsl(var(--h) 100% 40% / 0.45));
+  }
+
+  .ol {
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--dim);
+  }
+
+  .ol a {
+    color: var(--cyan);
+  }
+
+  .info {
+    display: grid;
+    gap: 14px;
+  }
+
+  h1 {
+    font-size: clamp(32px, 5vw, 60px);
+  }
+
+  .orig {
+    color: var(--dim);
+    font-style: italic;
+    margin-top: -6px;
+  }
+
+  .tag.autor {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  .tag.accent {
+    border-color: hsl(var(--h) 100% 65% / 0.5);
+    color: hsl(var(--h) 100% 80%);
+  }
+
+  .badge {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 6px;
+  }
+
+  .badge.must {
+    background: rgba(255, 194, 74, 0.14);
+    color: var(--amber);
+    border: 1px solid rgba(255, 194, 74, 0.4);
+  }
+
+  .badge.cz {
+    background: rgba(62, 120, 255, 0.14);
+    color: #9db8ff;
+    border: 1px solid rgba(62, 120, 255, 0.4);
+  }
+
+  .badge.eu {
+    background: rgba(184, 255, 74, 0.1);
+    color: var(--lime);
+    border: 1px solid rgba(184, 255, 74, 0.35);
+  }
+
+  .badges:empty {
+    display: none;
+  }
+
+  .preklad {
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .adaptace {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .body {
+    max-width: 760px;
+    margin: 48px 0 0;
+    display: grid;
+    gap: 18px;
+    font-size: 17px;
+    line-height: 1.75;
+    color: #cfd4f2;
+  }
+
+  .perex {
+    font-size: 22px;
+    line-height: 1.5;
+    color: var(--text);
+    font-weight: 500;
+    border-left: 3px solid hsl(var(--h) 100% 62%);
+    padding-left: 18px;
+  }
+
+  .proc,
+  .o-autorovi {
+    margin-top: 12px;
+    padding: 20px 22px;
+    display: grid;
+    gap: 6px;
+  }
+
+  .proc {
+    background:
+      linear-gradient(90deg, rgba(255, 79, 216, 0.12), transparent 70%),
+      var(--panel);
+    border-color: rgba(255, 79, 216, 0.35);
+  }
+
+  .proc p {
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  .o-autorovi {
+    margin-top: 0;
+    font-size: 16px;
+  }
+
+  .o-autorovi h2 {
+    font-size: 20px;
+  }
+
+  .o-autorovi h2 a:hover {
+    color: var(--cyan);
+  }
+
+  .o-autorovi small {
+    font-family: var(--font);
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--dim);
+    margin-left: 6px;
+  }
+
+  @media (max-width: 760px) {
+    .head {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .poster-wrap {
+      width: min(220px, 60%);
+    }
+
+    .perex {
+      font-size: 19px;
+    }
+  }
+</style>
