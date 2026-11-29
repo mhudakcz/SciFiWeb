@@ -3,10 +3,11 @@ import Layout from '../../layouts/Layout.astro';
 import Poster from '../../components/Poster.astro';
 import TitleCard from '../../components/TitleCard.astro';
 import Galerie from '../../components/Galerie.astro';
-import { eraTitulu, fransizaBySlug, jeCeskoslovensky, nalady, podobne, rokyTitulu, subzanrBySlug, tituly, typy } from '../../data';
+import { eraTitulu, fransizaBySlug, jeCeskoslovensky, nalady, podobne, rokyTitulu, subzanrBySlug, tituly, typTitulu } from '../../data';
 import type { Titul } from '../../data';
 import { pocetEpizod, pruvodci } from '../../data/epizody';
 import fotky from '../../data/fotky.json';
+import { predlohyTitulu } from '../../data/knihy';
 
 export function getStaticPaths() {
   return tituly.map((titul, i) => ({
@@ -29,6 +30,7 @@ const era = eraTitulu(titul);
 const sub = subzanrBySlug[titul.subzanry[0]];
 const pruvodce = pruvodci[titul.slug];
 const zabery: string[] = (fotky as Record<string, string[]>)[titul.slug] ?? [];
+const predlohy = predlohyTitulu(titul.slug);
 ---
 
 <Layout title={titul.nazev} description={titul.perex}>
@@ -48,7 +50,7 @@ const zabery: string[] = (fotky as Record<string, string[]>)[titul.slug] ?? [];
         <Poster titul={titul} velky />
       </div>
       <div class="info">
-        <p class="hud">{typy[titul.typ].nazev} · {titul.zeme}</p>
+        <p class="hud">{typTitulu(titul)} · {titul.zeme}</p>
         <h1>{titul.nazev}</h1>
         {titul.original && <p class="orig">{titul.original}</p>}
         <div class="chips facts">
@@ -79,6 +81,7 @@ const zabery: string[] = (fotky as Record<string, string[]>)[titul.slug] ?? [];
             </a>
           )
         }
+        {predlohy.map((k) => <a class="btn epizody" href={`/knihy/${k.slug}/`}>📖 Knižní předloha: {k.nazev} ({k.rok})</a>)}
       </div>
     </header>
 

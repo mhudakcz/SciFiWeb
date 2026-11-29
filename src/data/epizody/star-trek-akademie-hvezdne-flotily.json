@@ -1,0 +1,79 @@
+{
+ "tmdb": 223530,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2026",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Dnešní děti",
+     "original": "Kids These Days",
+     "datum": "2026-01-15",
+     "popis": "Caleb Mir, brilantní pouliční dítě, dostane nabídku ke studiu na nové Akademii Hvězdné flotily."
+    },
+    {
+     "c": 2,
+     "nazev": "Beta Test",
+     "datum": "2026-01-15",
+     "popis": "Caleb si na začátku nového akademického roku klade otázku, zda patří na Akademii Hvězdné flotily."
+    },
+    {
+     "c": 3,
+     "nazev": "Vitův reflux",
+     "original": "Vitus Reflux",
+     "datum": "2026-01-22",
+     "popis": "Zatímco naši kadeti soutěží o místo v elitním týmu Akademie, mezi Akademií Hvězdné flotily a konkurenční školou propuká bitva eskalujících žertů. Napětí rychle stoupá a ohrožuje jejich nově vznikající pouta a rozvíjející se románek."
+    },
+    {
+     "c": 4,
+     "nazev": "Vox v Excelsu",
+     "original": "Vox in Excelso",
+     "datum": "2026-01-29",
+     "popis": "Když existenciální krize hrozí vyhladit milovaný, ale neslavný druh ze Star Treku, kadet je nucen čelit své minulosti a napjatým vztahům se svou rodinou. Zatímco se snaží najít nečekaný způsob, jak se s tím vyrovnat, Nahla závodí s časem, aby zachránila tento druh před vyhynutím."
+    },
+    {
+     "c": 5,
+     "nazev": "Série Acclimation Mil",
+     "original": "Series Acclimation Mil",
+     "datum": "2026-02-05",
+     "popis": "Když se kadetka vydává na cestu za vyřešením starodávné záhady Hvězdné flotily,  začíná cestu za poznáním sama sebe a učí se, jak je důležité jít svou vlastní  cestou. Mezitím Nahla souhlasí, že pomůže kolegovi kancléři s  složitým mimozemským rituálem."
+    },
+    {
+     "c": 6,
+     "nazev": "Pojďme pryč",
+     "original": "Come, Let's Away",
+     "datum": "2026-02-12",
+     "popis": "Během první výcvikové mise kadetů na opuštěné lodi se setkají s nebezpečným novým nepřítelem a musí bojovat o přežití, zatímco Nahla hledá pomoc z nečekaného zdroje."
+    },
+    {
+     "c": 7,
+     "nazev": "Ko'Zeine",
+     "datum": "2026-02-19",
+     "popis": "Během školních prázdnin se kadeti vrací domů a musí si vybrat mezi očekáváními rodiny a svými sny."
+    },
+    {
+     "c": 8,
+     "nazev": "Život hvězd",
+     "original": "The Life of the Stars",
+     "datum": "2026-02-26",
+     "popis": "Do Akademie přichází hostující instruktor, který používá neortodoxní metody, aby kadetům pomohl zpracovat emoce spojené s tím, co obnáší stát se důstojníkem Hvězdné flotily."
+    },
+    {
+     "c": 9,
+     "nazev": "Třístá noc",
+     "original": "300th Night",
+     "datum": "2026-03-05",
+     "popis": "S koncem roku musí Caleb vybrat mezi životem, který si přál, a životem, který si vybudoval na Akademii Hvězdné flotily. Mezitím Nahla poruší protokol, aby dodržela svůj slib."
+    },
+    {
+     "c": 10,
+     "nazev": "Rubikon",
+     "original": "Rubincon",
+     "datum": "2026-03-12",
+     "popis": "V závěrečném díle sezóny donutí návrat starého nepřítele Nahlu čelit svým vlastním chybám, zatímco kadeti a instruktoři se vydávají na zdánlivě nemožnou misi, aby zachránili Federaci a zároveň určili budoucnost Hvězdné flotily."
+    }
+   ]
+  }
+ ]
+}

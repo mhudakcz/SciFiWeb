@@ -1,0 +1,80 @@
+{
+ "tmdb": 82491,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2018",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Na útěku",
+     "original": "Runaway",
+     "datum": "2018-10-03",
+     "popis": "Na palubě U.S.S. Discovery, podporučík Tilly narazí na nečekaného návštěvníka, který potřebuje pomoc. Nicméně tento nepravděpodobný pár může mít více společného, než se zdá na prvý pohled."
+    },
+    {
+     "c": 2,
+     "nazev": "Calypso",
+     "datum": "2018-11-08",
+     "popis": "Po probuzení na neznámé ošetřovně Craft zjistí, že se nachází na palubě opuštěné lodi a jeho jediným společníkem a nadějí na přežití je umělá inteligence počítačového rozhraní."
+    },
+    {
+     "c": 3,
+     "nazev": "Nejjasnější hvězda",
+     "original": "The Brightest Star",
+     "datum": "2018-12-05",
+     "popis": "Než byl prvním kelpienem, který se připojil k Hvězdné flotile, žil Saru s jeho otcem a sestrou na domovské planetě Kaminaru. Mladý Saru, plný vynalézavosti a zvědavosti neobvyklé mezi jeho lidmi, touží zjistit, co leží mimo jeho vesnici, a to ho zavede na nečekanou cestu."
+    },
+    {
+     "c": 4,
+     "nazev": "Mistr úniků",
+     "original": "The Escape Artist",
+     "datum": "2019-01-03",
+     "popis": "Harry Mudd, zpátky se svými starými triky kradení a falešností, se ocitne v prekérní situaci na palubě nepřátelské lodi – právě v čas, aby vyzkoušel svůj nejnovější podvod."
+    }
+   ]
+  },
+  {
+   "cislo": 2,
+   "rok": "2019",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Q&A",
+     "datum": "2019-10-05",
+     "popis": "První den na palubě U.S.S. Enterprise pro podporučíka Spocka nejde podle plánu, když jsou on a Jednička jsou neočekávaně uvězněni v turbo výtahu."
+    },
+    {
+     "c": 2,
+     "nazev": "The Trouble with Edward",
+     "datum": "2019-10-10",
+     "popis": "Nově zařazená kapitánka Lynne Lucero je nadšená velením na U.S.S. Cabot, dokud se nesetká s Edwardem Larkinem, tvrdohlavým vědcem, který věří, že našel nové revoluční využití pro tribbly."
+    },
+    {
+     "c": 3,
+     "nazev": "Ask Not",
+     "datum": "2019-11-14",
+     "popis": "Když při útoku na hvězdnou základnu 28, svěří kadetce Thira Sidhu pod dohled překvapivého vězně, musí čelit rozhodnutí, které může ohrozit její postavení ve Hvězdné flotile."
+    },
+    {
+     "c": 4,
+     "nazev": "Ephraim and Dot",
+     "datum": "2019-12-11",
+     "popis": "Efraim, skromná želvuška, letí sítí mycelií, když ji neočekávané setkání vezme na ohromující dobrodružství skrz vesmírem."
+    },
+    {
+     "c": 5,
+     "nazev": "The Girl Who Made the Stars",
+     "datum": "2019-12-11",
+     "popis": "Když mladou Michael Burnhamovou vyděsí bouřka, její otec aby ji uklidnil, ji vypráví příběh o statečné holčičce, která čelila vlastním strachům."
+    },
+    {
+     "c": 6,
+     "nazev": "Children of Mars",
+     "datum": "2020-01-09",
+     "popis": "Dvanáctileté spolužačky Kima a Lil se ocitnou ve vzájemném sporu v den, který navždy změní jejich životy."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "tmdb": 106393,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2021",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Ztráty a nálezy",
+     "original": "Lost & Found (1) / Lost & Found (2)",
+     "datum": "2021-10-28",
+     "popis": "Na vězeňské kolonii Tars Lamora v kvadrantu Delta sní mladý mimozemšťan Dal o útěku. Vůdce kolonie, Prorok, vyšle svého robotického vymahače Drednoka, aby zajal problematického vězně „Zero“."
+    },
+    {
+     "c": 3,
+     "nazev": "V poslední chvíli",
+     "original": "Starstruck",
+     "datum": "2021-11-04",
+     "popis": "I pod vedením své holografické poradkyně Janewayové je posádka Protohvězdy vystavena zkoušce, když se jejich loď ocitne na nebezpečném kolizním kurzu ve vesmíru."
+    },
+    {
+     "c": 4,
+     "nazev": "Lapač snů",
+     "original": "Dream Catcher",
+     "datum": "2021-11-11",
+     "popis": "Posádka se poprvé vydává na neobjevenou planetu, na které se projeví jejich nejhlubší touhy, aby si uvědomila, že planeta má své vlastní touhy."
+    },
+    {
+     "c": 5,
+     "nazev": "Protohvězda",
+     "original": "Terror Firma",
+     "datum": "2021-11-18",
+     "popis": "Posádka, která se ocitla na smrtící planetě, musí spolupracovat se zajatkyní Gwyn, aby zůstala naživu, ale planeta není to jediné, co ji pronásleduje."
+    },
+    {
+     "c": 6,
+     "nazev": "Kobayashi",
+     "datum": "2022-01-06",
+     "popis": "Zatímco se Gwyn snaží, najít svou roli na palubě Protostar, Dal zkouší své vůdčí schopnosti v nově objeveném simulátoru."
+    },
+    {
+     "c": 7,
+     "nazev": "První kontakt",
+     "original": "First Con-tact",
+     "datum": "2022-01-13",
+     "popis": "Dalova mentorka z minulosti ho přesvědčí, aby využil jejich krytí Federací k osobnímu prospěchu, rychle zjistí, že Hvězdná flotila má protokoly z nějakého důvodu."
+    },
+    {
+     "c": 8,
+     "nazev": "Časový amok",
+     "original": "Time Amok",
+     "datum": "2022-01-20",
+     "popis": "Když je Protostar rozdělena v čase anomálií, musí hologram Janewayové synchronizovat rozdělenou posádku a zachránit loď před jejím zničením."
+    },
+    {
+     "c": 9,
+     "nazev": "Morální hvězda, 1. část",
+     "original": "A Moral Star (1)",
+     "datum": "2022-01-27",
+     "popis": "Posádka se vzdá svých snů o Hvězdné flotile a vrátí se na Tars Lamoru v bezvýchodné situaci."
+    },
+    {
+     "c": 10,
+     "nazev": "Morální hvězda, 2. část",
+     "original": "A Moral Star (2)",
+     "datum": "2022-02-03",
+     "popis": "Když se plán zvrtne, musí posádka improvizovat; Gwyn odhalí temnou pravdu, která navždy ohrozí jejich cestu za záchranou."
+    },
+    {
+     "c": 11,
+     "nazev": "Azyl",
+     "original": "Asylum",
+     "datum": "2022-10-27",
+     "popis": "Na okraji vesmíru Federace požádá posádka o azyl na základně komunikačního spojení, aby jejich loď odhalila svůj šokující pravý účel."
+    },
+    {
+     "c": 12,
+     "nazev": "Borga nechte spát",
+     "original": "Let Sleeping Borg Lie",
+     "datum": "2022-11-03",
+     "popis": "Když posádka narazí na spící borgskou krychli, Zero riskuje vše, aby zachránil svou loď."
+    },
+    {
+     "c": 13,
+     "nazev": "Jeviště všech světů",
+     "original": "All the World's a Stage",
+     "datum": "2022-11-10",
+     "popis": "Admirálka Janewayová se snaží z Proroka vymámit další informace. Posádka Protostar reaguje na nouzové volání z planety třídy M, kde narazí na mimozemskou rasu, která ctí a napodobuje Hvězdnou flotilu."
+    },
+    {
+     "c": 14,
+     "nazev": "Křižovatky",
+     "original": "Crossroads",
+     "datum": "2022-11-17",
+     "popis": "Posádka zkříží cestu viceadmirálce, když se snaží zajistit si transport do Federace."
+    },
+    {
+     "c": 15,
+     "nazev": "Přetvářka",
+     "original": "Masquerade",
+     "datum": "2022-11-24",
+     "popis": "Posádka je uvězněna v Neutrální zóně a setkává se s nepoctivou genetičkou, která objasňuje Dalovu minulost."
+    },
+    {
+     "c": 16,
+     "nazev": "Preludia",
+     "original": "Preludes",
+     "datum": "2022-12-01",
+     "popis": "Admirál Hvězdné flotily pátrá po minulosti posádky Protostar; Prorok vzpomíná na své životní poslání."
+    },
+    {
+     "c": 17,
+     "nazev": "Skrytý podprogram",
+     "original": "Ghost in the Machine",
+     "datum": "2022-12-08",
+     "popis": "Posádka je uvězněna v simulátoru kvůli záhadné poruše; není si jistá, co je naprogramované a co skutečné."
+    },
+    {
+     "c": 18,
+     "nazev": "Nesvůj",
+     "original": "Mindwalk",
+     "datum": "2022-12-15",
+     "popis": "V zoufalé snaze varovat Hvězdnou flotilu před jejich dilematem se odvážný experiment zvrtne, když si Dal nechtěně vymění mysl s viceadmirálem Hvězdné flotily."
+    },
+    {
+     "c": 19,
+     "nazev": "Supernova, 1. část",
+     "original": "Supernova (1)",
+     "datum": "2022-12-22",
+     "popis": "Posádka je obklíčena armádou Federace a snaží se zabránit tomu, aby jejich loď zničila celou Hvězdnou flotilu."
+    },
+    {
+     "c": 20,
+     "nazev": "Supernova, 2. část",
+     "original": "Supernova (2)",
+     "datum": "2022-12-29",
+     "popis": "Federace visí na vlásku a posádka musí podstoupit nejvyšší oběť, aby zachránila budoucnost Hvězdné flotily."
+    }
+   ]
+  },
+  {
+   "cislo": 2,
+   "rok": "2024",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Do útoku, 1. část",
+     "original": "Into the Breach (1)",
+     "datum": "2024-07-01",
+     "popis": "Posádka Fenoménu se dá opět dohromady kvůli nové misi, jenže admirálka Janewayová z Voyageru má jiné plány."
+    },
+    {
+     "c": 2,
+     "nazev": "Do útoku, 2. část",
+     "original": "Into the Breach (2)",
+     "datum": "2024-07-01",
+     "popis": "Gwyn vyhledá nečekanou pomoc, aby zachránila Solum. Tajnou misi Janewayové naruší podivná bytost."
+    },
+    {
+     "c": 3,
+     "nazev": "Kdo spasí spasitele?",
+     "original": "Who Saves the Saviors",
+     "datum": "2024-07-01",
+     "popis": "Posádka lodi Fenomén nouzově přistane na planetě Solum v budoucnosti a pokusí se zachránit kapitána Chakotaye."
+    },
+    {
+     "c": 4,
+     "nazev": "Úvod do časové machinace",
+     "original": "Temporal Mechanics 101",
+     "datum": "2024-07-01",
+     "popis": "Posádka Fenoménu musí využít svých akademických vědomostí, aby se vrátila v čase a zachránila Gwyn."
+    },
+    {
+     "c": 5,
+     "nazev": "Paradox pozorovatele",
+     "original": "Observer's Paradox",
+     "datum": "2024-07-01",
+     "popis": "Po záchraně Gwyn dostane posádka kódovanou zprávu, která jim umožní napravit časový paradox."
+    },
+    {
+     "c": 6,
+     "nazev": "Syndrom podvodníka",
+     "original": "Imposter Syndrome",
+     "datum": "2024-07-01",
+     "popis": "Aby našla posádka Protostar, zamaskuje se pomocí holodvojníků ale jejich plán se pokazí."
+    },
+    {
+     "c": 7,
+     "nazev": "Rychle a zvědavě",
+     "original": "The Fast and the Curious",
+     "datum": "2024-07-01",
+     "popis": "Posádka letí do spirálové mlhoviny zkratkou, kvůli které se zapletou do závodu na život a na smrt."
+    },
+    {
+     "c": 8,
+     "nazev": "Což v pravdě žádná krása není?",
+     "original": "Is There in Beauty No Truth?",
+     "datum": "2024-07-01",
+     "popis": "Posádka navštíví kolinii nehmotných bytostí, které by mohly pomoct opravit Zerův poškozený oblek."
+    },
+    {
+     "c": 9,
+     "nazev": "Vesmírný ničitel, 1. část",
+     "original": "The Devourer of All Things (1)",
+     "datum": "2024-07-01",
+     "popis": "Posádka konečně dorazí na souřadnice, které dala Gwyn záhadná bytost."
+    },
+    {
+     "c": 10,
+     "nazev": "Vesmírný ničitel, 2. část",
+     "original": "The Devourer of All Things (2)",
+     "datum": "2024-07-01",
+     "popis": "Posádka narazí na záhadnou bytost, která jim chce pomoct. Vše ale naruší překvapivý útok."
+    },
+    {
+     "c": 11,
+     "nazev": "Poslední let Protostaru, 1. část",
+     "original": "Last Flight of the Protostar (1)",
+     "datum": "2024-07-01",
+     "popis": "Posádka Fenoménu objeví Protostar na neobydlené planetě, jenže její kapitán odmítá odletět."
+    },
+    {
+     "c": 12,
+     "nazev": "Poslední let Protostaru, 2. část",
+     "original": "Last Flight of the Protostar (2)",
+     "datum": "2024-07-01",
+     "popis": "Loď potřebuje palivo a posádka se ji pokusí dostat přes plynové moře."
+    },
+    {
+     "c": 13,
+     "nazev": "Výprava za tribbly",
+     "original": "A Tribble Called Quest",
+     "datum": "2024-07-01",
+     "popis": "Posádka Protostaru přistane na planetě zamořené neobvykle velkým druhem tribblů."
+    },
+    {
+     "c": 14,
+     "nazev": "Rozbité zrcadlo",
+     "original": "Cracked Mirror",
+     "datum": "2024-07-01",
+     "popis": "Jestli se chce posádka setkat s Janewayovou, musí se vypořádat s několika fragmentovanými dimenzemi lodi Voyager."
+    },
+    {
+     "c": 15,
+     "nazev": "Vzestup, 1. část",
+     "original": "Ascension (1)",
+     "datum": "2024-07-01",
+     "popis": "Posádka Fenoménu a kapitán Chakotay konečně dostihnou Voyager s Protostarem v patách."
+    },
+    {
+     "c": 16,
+     "nazev": "Vzestup, 2. část",
+     "original": "Ascension (2)",
+     "datum": "2024-07-01",
+     "popis": "Záhadná časová zbraň Asencie zasáhne Voyager, a tak musejí všichni bojovat o holý život."
+    },
+    {
+     "c": 17,
+     "nazev": "Na pokraji",
+     "original": "Brink",
+     "datum": "2024-07-01",
+     "popis": "Gwyn vede posádku Protostaru na misi za záchranu Ilthurana, aby tak zabránila válce s planetou Solum."
+    },
+    {
+     "c": 18,
+     "nazev": "Stařecké šediny",
+     "original": "Touch of Grey",
+     "datum": "2024-07-01",
+     "popis": "Smrtelně nebezpečná mise na záchranu Protostaru připomene Janewayové a jejím důstojníkům, že už nejsou nejmladší."
+    },
+    {
+     "c": 19,
+     "nazev": "Uroboros, 1. část",
+     "original": "Ouroboros (1)",
+     "datum": "2024-07-01",
+     "popis": "Jelikož chce posádka zachránit jak Hvězdnou flotilu, tak Solum, musí zastavit Asencii a poslat Protostar domů."
+    },
+    {
+     "c": 20,
+     "nazev": "Uroboros, 2. část",
+     "original": "Ouroboros (2)",
+     "datum": "2024-07-01",
+     "popis": "Posádka se snaží zachránit přítomnost i napravit minulost, proto musí poslat Protostar v čase."
+    }
+   ]
+  }
+ ]
+}

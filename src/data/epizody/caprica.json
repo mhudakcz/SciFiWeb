@@ -1,0 +1,136 @@
+{
+ "tmdb": 877,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2010",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Pilot",
+     "datum": "2010-01-22",
+     "popis": "Daniel Graystone, génius počítačového inženýrství, vlastní velkou společnost, která stojí na čele vývoje umělé inteligence. Jeho neochvějné profesionální zaujetí ho vede k extrémním opatřením, když ho zasáhne osobní tragédie: jeho dcera Zoe zemře při teroristickém bombovém útoku, způsobeném podzemní náboženskou organizací."
+    },
+    {
+     "c": 2,
+     "nazev": "Znovuzrození",
+     "original": "Rebirth",
+     "datum": "2010-01-29",
+     "popis": "Po bombardování MAGLEV, které zabilo jeho dceru, se Daniel Graystone vrhl do práce. Snaží se přijít na to, proč dokáže vytvořit pouze jediného inteligentního robota, aniž by pochopil, že odpověď spočívá v tom, že část jeho dcery explozi přežila a je mu blíže, než si dokázal představit. Amanda Graystoneová, zničená zármutkem, je posedlá vypátráním, kdo její dcera skutečně byla, a pomalu začíná spojovat detaily života Zoe."
+    },
+    {
+     "c": 3,
+     "nazev": "Otěže vodopádu",
+     "original": "Reins of a Waterfall",
+     "datum": "2010-02-05",
+     "popis": "Po Amandině veřejném odhalení, že jejich dcera byla zodpovědná za tragédii MAGLEV, musí Graystones čelit hněvu rozhněvaných Capricanů. Pro Daniela to znamená konfrontaci se Samem a Josephem Adamou, ve které Joseph požaduje, aby se Daniel znovu sešel s avatarem své dcery Tamary. Daniel si také uvědomuje, že se svým zármutkem nemůže vypořádat v soukromí – to vše se odehraje na veřejné scéně."
+    },
+    {
+     "c": 4,
+     "nazev": "Tanec mrtvých",
+     "original": "Gravedancing",
+     "datum": "2010-02-19",
+     "popis": "Jak zděšení ze zapojení Zoe do bombardování MAGLEV roste, Daniel se připravuje na obranu sebe a své společnosti na nesmírně populární talk show Backtalk s Baxterem Sarnem."
+    },
+    {
+     "c": 5,
+     "nazev": "Tam je další obloha",
+     "original": "There Is Another Sky",
+     "datum": "2010-02-26",
+     "popis": "Joseph Adama natáhne svého syna Williama, zatímco jeho dcera Tamara najde novou stránku virtuálního světa."
+    },
+    {
+     "c": 6,
+     "nazev": "Poznej svého nepřítele",
+     "original": "Know Thy Enemy",
+     "datum": "2010-03-05",
+     "popis": "Daniel Graystone stojí před svým soupeřem, Tauronským průmyslníkem Tomášem Vergisem, zatímco sestra Clarice se zavírá v aveárském programu Zoe."
+    },
+    {
+     "c": 7,
+     "nazev": "Nedokonalost paměti",
+     "original": "The Imperfections of Memory",
+     "datum": "2010-03-12",
+     "popis": "Amanda se bojí o svůj zdravý rozum, zatímco Daniel a Joseph se blíží k jejich dcerám."
+    },
+    {
+     "c": 8,
+     "nazev": "Strojový přízrak",
+     "original": "Ghosts in the Machine",
+     "datum": "2010-03-19",
+     "popis": "Daniel začíná mít podezření, že Zoe-Avatar je v robotovi, ale jeho prosby, aby se jeho dcera odhalila, jsou ignorovány. Ve snaze ji odhalit, zahajuje psychologické mučení, což má za následek eskalační testy, které nutí Zoe k volbě, kterou nemůže vzít zpět."
+    },
+    {
+     "c": 9,
+     "nazev": "Konec řádku",
+     "original": "End of Line",
+     "datum": "2010-03-26",
+     "popis": "Když Daniel konečně stanoví lhůtu pro resetování Cylonu U-87 - a nevědomky ukončí existenci Zoe-A, jak ji zná -, zoufale se pokusí zachránit. Když však její plán selže, ocitne se v čase a mimo možnosti."
+    },
+    {
+     "c": 10,
+     "nazev": "Neporažený",
+     "original": "Unvanquished",
+     "datum": "2010-10-05",
+     "popis": "Daniel, který ztratil manželku i společnost, přistupuje k Ha'la'thovi s dohodou o využití virtuálních avatarů jako způsobu, jak porazit zármutek."
+    },
+    {
+     "c": 11,
+     "nazev": "Odplata",
+     "original": "Retribution",
+     "datum": "2010-10-12",
+     "popis": "Danielova dohoda s Ha'la'thou vede k některým nepříjemným rozhodnutím."
+    },
+    {
+     "c": 12,
+     "nazev": "Ponechané věci",
+     "original": "Things We Lock Away",
+     "datum": "2010-10-19",
+     "popis": "Zoe věří, že Tamara drží klíč k vyššímu účelu, hledá dívku známou v New Cap City jako Deadwalker na nejnebezpečnějších místech."
+    },
+    {
+     "c": 13,
+     "nazev": "Falešná práce",
+     "original": "False Labor",
+     "datum": "2010-10-26",
+     "popis": "Konflikt na Tauronu se rozlévá do Capricy a vybízí Sama, aby poslal zbraně do svého domovského světa; Amanda infiltruje Clariceho domov, aby našel informace o STO a skončil ve střetu s hlavou domácnosti; Daniel se snaží znovu vytvořit Zoenin avatar a dozví se, jak velkou kontrolu má Ha'La'Tha nad Graystone Industries."
+    },
+    {
+     "c": 14,
+     "nazev": "Zpětný ráz",
+     "original": "Blowback",
+     "datum": "2011-01-04",
+     "popis": "Amanda se snaží získat více informací od Clarice, ale nedokáže se dostat dost blízko. Aby jí mohl poskytnout vybavení, Duram by se jí musel vzdát jako svého KI, což bylo nebezpečné přiznání vzhledem k možnému úniku uvnitř oddělení."
+    },
+    {
+     "c": 15,
+     "nazev": "Špinavec",
+     "original": "The Dirteaters",
+     "datum": "2011-01-04",
+     "popis": "Když se bratři Adamovi zvednou na nové pozice v Ha'la'tha, pronásleduje je poslání jejich zesnulých rodičů a odlišný směr, kterým je Guatrau ubírá. Daniel doufá, že to využije u Sama tím, že nabídne Cylony Tauronovi výměnou za zdržení se provedení objednaného zásahu."
+    },
+    {
+     "c": 16,
+     "nazev": "Pozvednutí nebe",
+     "original": "The Heavens Will Rise",
+     "datum": "2011-01-04",
+     "popis": "Graystones hledají Zoe v New Cap City, zatímco Lacy odhaluje tajemství Cylonů."
+    },
+    {
+     "c": 17,
+     "nazev": "Tady jsou draci",
+     "original": "Here Be Dragons",
+     "datum": "2011-01-04",
+     "popis": "Graystones najdou Zoe, když se blíží pomstychtivá Clarice, zatímco Ha'La'Tha napadá bratry Adamovy.\n\n."
+    },
+    {
+     "c": 18,
+     "nazev": "Zbožnění",
+     "original": "Apotheosis",
+     "datum": "2011-01-04",
+     "popis": "Daniel, Amanda a Zoe závodili, aby zastavili hlavní plán Clarice a zachránili tisíce životů, než se Caprica navždy změní."
+    }
+   ]
+  }
+ ]
+}

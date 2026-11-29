@@ -1,0 +1,180 @@
+{
+ "tmdb": 83867,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2022",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Kassa",
+     "datum": "2022-09-21",
+     "popis": "Neopatrné pátrání po informacích udělá s Cassiana Andora hledaného zločince."
+    },
+    {
+     "c": 2,
+     "nazev": "Byl jsem to já",
+     "original": "That Would Be Me",
+     "datum": "2022-09-21",
+     "popis": "Cassian se pokouší skrývat na Ferrixu, zatímco po něm pátrají bezpečnostní složky."
+    },
+    {
+     "c": 3,
+     "nazev": "Zúčtování",
+     "original": "Reckoning",
+     "datum": "2022-09-21",
+     "popis": "Cassianova zoufalá snaha uniknout zatčení ho přinutí spojit síly se záhadným cizincem."
+    },
+    {
+     "c": 4,
+     "nazev": "Aldhani",
+     "datum": "2022-09-28",
+     "popis": "Bez možnosti volby je Cassian naverbován, aby infiltroval imperiální pevnost na Aldhani."
+    },
+    {
+     "c": 5,
+     "nazev": "Sekera zapomene",
+     "original": "The Axe Forgets",
+     "datum": "2022-10-05",
+     "popis": "Cassian musí překonat nedůvěru ostatních členů tajné mise."
+    },
+    {
+     "c": 6,
+     "nazev": "Oko",
+     "original": "The Eye",
+     "datum": "2022-10-12",
+     "popis": "Mise na Aldhani dosáhne bodu, odkud není návratu. Jako krytí jí slouží velkolepá podívaná."
+    },
+    {
+     "c": 7,
+     "nazev": "Demonstrace síly",
+     "original": "Announcement",
+     "datum": "2022-10-19",
+     "popis": "Následky loupeže na Aldhani dosáhnou až na Coruscant. Cassian se vrací na planetu Ferrix."
+    },
+    {
+     "c": 8,
+     "nazev": "Narkina 5",
+     "datum": "2022-10-26",
+     "popis": "Impérium dostihne Cassiana, ale jeho minulost a totožnost zůstává utajena."
+    },
+    {
+     "c": 9,
+     "nazev": "Nikdo neposlouchá!",
+     "original": "Nobody's Listening!",
+     "datum": "2022-11-02",
+     "popis": "Pod dohledem Impéria v přísně střežené věznici spřádá Cassian plán na útěk."
+    },
+    {
+     "c": 10,
+     "nazev": "Teď jdem ven",
+     "original": "One Way Out",
+     "datum": "2022-11-09",
+     "popis": "Cassianu Andorovi a jeho spoluvězňům se naskytne vhodná příležitost jednat."
+    },
+    {
+     "c": 11,
+     "nazev": "Dcera Ferrixu",
+     "original": "Daughter of Ferrix",
+     "datum": "2022-11-16",
+     "popis": "Cassian je opět na útěku a doufá, že se stihne vrátit na Ferrix dřív, než bude pozdě."
+    },
+    {
+     "c": 12,
+     "nazev": "Ulice Rix",
+     "original": "Rix Road",
+     "datum": "2022-11-23",
+     "popis": "Cassian se vrací domů na Ferrix, kde se stane svědkem zažehnutí jiskry rebelie."
+    }
+   ]
+  },
+  {
+   "cislo": 2,
+   "rok": "2025",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "O rok později",
+     "original": "One Year Later",
+     "datum": "2025-04-22",
+     "popis": "Tajná mise. Ohrožené útočiště. Chandrilská svatba. Děsivý imperiální plán."
+    },
+    {
+     "c": 2,
+     "nazev": "Sagrona Teema",
+     "datum": "2025-04-22",
+     "popis": "Cassian čelí sváru povstalců. Svatba u Mon se komplikuje. Uprchlíci z Ferrixu čelí inspekci."
+    },
+    {
+     "c": 3,
+     "nazev": "Sklizeň",
+     "original": "Harvest",
+     "datum": "2025-04-22",
+     "popis": "Všem začíná povážlivě docházet čas."
+    },
+    {
+     "c": 4,
+     "nazev": "Byls někdy na Ghormanu?",
+     "original": "Ever Been to Ghorman?",
+     "datum": "2025-04-29",
+     "popis": "Cassian a Bix jsou v Luthenově úkrytu. Všichni sledují Ghorman. Wilmon navštíví Sawa Gererru."
+    },
+    {
+     "c": 5,
+     "nazev": "Mám přátele všude",
+     "original": "I Have Friends Everywhere",
+     "datum": "2025-04-29",
+     "popis": "Cassian je na Ghormanu. Syril je na Coruscantu. Bix nezvládá. Willmon je v pasti. Kleya má problém."
+    },
+    {
+     "c": 6,
+     "nazev": "Vydařený večírek",
+     "original": "What a Festive Evening",
+     "datum": "2025-04-29",
+     "popis": "Vel a Cinta na Ghormanu. Cassian doma u Bix. Roztržka. Přepadení. Večírek. Smrtonosná past."
+    },
+    {
+     "c": 7,
+     "nazev": "Posel",
+     "original": "Messenger",
+     "datum": "2025-05-06",
+     "popis": "Yavin sílí. Wilmon přiletí pro pomoc. Dedra je na Ghormanu. Cassian vyslyší volání."
+    },
+    {
+     "c": 8,
+     "nazev": "Co jsi zač?",
+     "original": "Who Are You?",
+     "datum": "2025-05-06",
+     "popis": "Imperiální manipulace. Ghormanská frustrace. Cassian a Syril uprostřed vřavy ve městě Palmo."
+    },
+    {
+     "c": 9,
+     "nazev": "Vítejte u povstalců",
+     "original": "Welcome to the Rebellion",
+     "datum": "2025-05-06",
+     "popis": "Po událostech na Ghormanu se musí Mon Mothma vzepřít. Cassian podniká riskantní záchranu."
+    },
+    {
+     "c": 10,
+     "nazev": "Už dost",
+     "original": "Make It Stop",
+     "datum": "2025-05-13",
+     "popis": "Lonni Jung je vyzrazen. Dedra provádí zátah. Luthen se činí. Kleya má nelehký úkol."
+    },
+    {
+     "c": 11,
+     "nazev": "Kdo všechno to ví?",
+     "original": "Who Else Knows?",
+     "datum": "2025-05-13",
+     "popis": "Cassian se musí vrátit na Coruscant, aby zachránil další osobu."
+    },
+    {
+     "c": 12,
+     "nazev": "Jedha, Kyber, Erso",
+     "datum": "2025-05-13",
+     "popis": "Cassian se vrací na Yavin s informacemi, které všechno navždy změní."
+    }
+   ]
+  }
+ ]
+}

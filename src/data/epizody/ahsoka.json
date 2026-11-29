@@ -1,0 +1,67 @@
+{
+ "tmdb": 114461,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2023",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Část 1: Mistři a učedníci",
+     "original": "Part One: Master and Apprentice",
+     "datum": "2023-08-22",
+     "popis": "Z vězení Nové republiky je zachráněna cenná zajatkyně. Pátrání po vede k setkání dvou známých."
+    },
+    {
+     "c": 2,
+     "nazev": "Část 2: V potu tváře",
+     "original": "Part Two: Toil and Trouble",
+     "datum": "2023-08-22",
+     "popis": "Ahsoka a generálka Hera Syndulla cestují do loděnic Nové republiky, kde učiní nečekaný objev."
+    },
+    {
+     "c": 3,
+     "nazev": "Část 3: Čas odletu",
+     "original": "Part Three: Time to Fly",
+     "datum": "2023-08-29",
+     "popis": "Hera se zaplétá do politiky Nové republiky, zatímco Ahsoka a Sabine Wren cestují na dalekou planetu."
+    },
+    {
+     "c": 4,
+     "nazev": "Část 4: Ztracení Jediové",
+     "original": "Part Four: Fallen Jedi",
+     "datum": "2023-09-05",
+     "popis": "Hera riskuje svou kariéru, aby pomohla svým přátelům, zatímco Ahsoka a Sabine čelí nepřátelům."
+    },
+    {
+     "c": 5,
+     "nazev": "Část 5: Stínový válečník",
+     "original": "Part Five: Shadow Warrior",
+     "datum": "2023-09-12",
+     "popis": "Ahsoka je konfrontována se svou minulostí, zatímco její spojenci podnikají záchrannou misi."
+    },
+    {
+     "c": 6,
+     "nazev": "Část 6: Daleko, předaleko",
+     "original": "Part Six: Far, Far Away",
+     "datum": "2023-09-19",
+     "popis": "Hledání velkoadmirála Thrawna pokračuje za hranicemi známé galaxie."
+    },
+    {
+     "c": 7,
+     "nazev": "Část 7: Sny a šílenství",
+     "original": "Part Seven: Dreams and Madness",
+     "datum": "2023-09-26",
+     "popis": "Héra se musí zodpovídat Nové republice, zatímco daleko, daleko od ní se koná shledání."
+    },
+    {
+     "c": 8,
+     "nazev": "Část 8: Jedi, čarodějnice a vojevůdce",
+     "original": "Part Eight: The Jedi, the Witch, and the Warlord",
+     "datum": "2023-10-03",
+     "popis": "Hrdinové závodí s časem, aby zabránili velkoadmirálu Thrawnovi uprchnout."
+    }
+   ]
+  }
+ ]
+}

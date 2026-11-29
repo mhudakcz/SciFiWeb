@@ -1,0 +1,53 @@
+{
+ "tmdb": 251091,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2024",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Cesta strachu",
+     "original": "The Path of Fear",
+     "datum": "2024-05-04",
+     "popis": "Mladá Morgan Elsbeth se chce pomstít za to, že přišla o všechno."
+    },
+    {
+     "c": 2,
+     "nazev": "Cesta hněvu",
+     "original": "The Path of Anger",
+     "datum": "2024-05-04",
+     "popis": "Na Morgan se obrátí potenciální mocný spojenec."
+    },
+    {
+     "c": 3,
+     "nazev": "Cesta nenávisti",
+     "original": "The Path of Hate",
+     "datum": "2024-05-04",
+     "popis": "Než aby Morgan přijala nabídku zodpovídat se u soudu za své zločiny, raději přijme svůj osud."
+    },
+    {
+     "c": 4,
+     "nazev": "Zasvěcená",
+     "original": "Devoted",
+     "datum": "2024-05-04",
+     "popis": "Bývalá Jedi Barriss Offee je zverbována Impériem."
+    },
+    {
+     "c": 5,
+     "nazev": "Prozření",
+     "original": "Realization",
+     "datum": "2024-05-04",
+     "popis": "Komplikace při misi s cílem dostihnout uprchlíka změní Barriss navždy."
+    },
+    {
+     "c": 6,
+     "nazev": "Východisko",
+     "original": "The Way Out",
+     "datum": "2024-05-04",
+     "popis": "Barriss dožene stín její minulosti."
+    }
+   ]
+  }
+ ]
+}

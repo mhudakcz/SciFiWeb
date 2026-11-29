@@ -1,0 +1,154 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import TitleCard from '../../components/TitleCard.astro';
+import Poster from '../../components/Poster.astro';
+import { jeSerial, tituly } from '../../data';
+import { pocetEpizod, pruvodci } from '../../data/epizody';
+
+const serialy = tituly.filter(jeSerial);
+const sPruvodcem = serialy.filter((t) => pruvodci[t.slug]);
+const zbytek = serialy.filter((t) => !pruvodci[t.slug]);
+
+// Skupiny se navzájem nepřekrývají: každý seriál je v právě jedné
+const skupiny = [
+  {
+    id: 'klasika',
+    nazev: 'Klasika televize',
+    popis: 'Hrané seriály 20. století, na kterých vyrostly celé generace.',
+    list: zbytek.filter((t) => t.typ === 'serial' && t.rok < 2000),
+  },
+  {
+    id: 'moderni',
+    nazev: 'Moderní seriály',
+    popis: 'Zlatá éra televize a streamingu: velké rozpočty a dlouhé příběhy.',
+    list: zbytek.filter((t) => t.typ === 'serial' && t.rok >= 2000),
+  },
+  {
+    id: 'animovane',
+    nazev: 'Animované seriály a anime',
+    popis: 'Od Jetsonových po Arcane a Cowboy Bebop.',
+    list: zbytek.filter((t) => t.typ === 'animace'),
+  },
+  {
+    id: 'mini',
+    nazev: 'Miniseriály',
+    popis: 'Uzavřené příběhy na jeden víkend.',
+    list: zbytek.filter((t) => t.typ === 'mini'),
+  },
+].filter((s) => s.list.length);
+---
+
+<Layout title="Seriály" description={`${serialy.length} sci-fi seriálů, animovaných seriálů a miniseriálů, včetně průvodců epizodami.`}>
+  <div class="wrap page-head">
+    <p class="hud">📺 Televize a streaming</p>
+    <h1>Seriály</h1>
+    <p>{serialy.length} sci-fi seriálů, animovaných seriálů a miniseriálů. U vybraných najdete kompletní průvodce epizodami s českými názvy a popisy.</p>
+    <nav class="chips skup-nav" aria-label="Skupiny">
+      <a class="chip" href="#epizody">📺 S průvodcem epizodami <span class="n">{sPruvodcem.length}</span></a>
+      {
+        skupiny.map((s) => (
+          <a class="chip" href={`#${s.id}`}>
+            {s.nazev} <span class="n">{s.list.length}</span>
+          </a>
+        ))
+      }
+      <a class="chip" href="/tituly/?druh=serial">🔍 Filtrovat seriály</a>
+    </nav>
+  </div>
+
+  <div class="wrap">
+    <section class="section" id="epizody">
+      <div class="section-head">
+        <div>
+          <p class="hud magenta">★ Průvodci epizodami</p>
+          <h2>Kompletně po epizodách</h2>
+          <p>Seznam všech dílů s českými názvy, daty premiér a popisy.</p>
+        </div>
+      </div>
+      <div class="pruvodci">
+        {
+          sPruvodcem.map((t) => {
+            const p = pruvodci[t.slug];
+            return (
+              <a class="pruvodce panel" href={`/tituly/${t.slug}/epizody/`}>
+                <Poster titul={t} />
+                <div>
+                  <h3>{t.nazev}</h3>
+                  <p class="muted">
+                    {p.rady.length} {p.rady.length < 5 ? 'řady' : 'řad'} · {pocetEpizod(p)} epizod
+                  </p>
+                  <span class="more">Průvodce epizodami →</span>
+                </div>
+              </a>
+            );
+          })
+        }
+      </div>
+    </section>
+
+    {
+      skupiny.map((s) => (
+        <section class="section" id={s.id}>
+          <div class="section-head">
+            <div>
+              <h2>{s.nazev}</h2>
+              <p>{s.popis}</p>
+            </div>
+            <span class="muted">{s.list.length} seriálů</span>
+          </div>
+          <div class="grid">
+            {s.list.map((t) => (
+              <TitleCard titul={t} />
+            ))}
+          </div>
+        </section>
+      ))
+    }
+  </div>
+</Layout>
+
+<style>
+  .skup-nav {
+    margin-top: 22px;
+  }
+
+  .section {
+    scroll-margin-top: 72px;
+  }
+
+  .pruvodci {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 14px;
+  }
+
+  .pruvodce {
+    display: grid;
+    grid-template-columns: 76px 1fr;
+    gap: 16px;
+    align-items: center;
+    padding: 12px;
+    transition:
+      border-color 0.2s,
+      transform 0.2s;
+  }
+
+  .pruvodce:hover {
+    border-color: var(--cyan);
+    transform: translateY(-2px);
+  }
+
+  .pruvodce :global(.cap),
+  .pruvodce :global(.badge) {
+    display: none;
+  }
+
+  .pruvodce h3 {
+    font-size: 17px;
+  }
+
+  .pruvodce p {
+    font-size: 13px;
+    margin: 4px 0 8px;
+  }
+</style>

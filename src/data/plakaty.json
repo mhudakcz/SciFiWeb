@@ -1,4 +1,20 @@
 {
+  "1899": {
+    "soubor": "/plakaty/1899.jpg",
+    "zdroj": "tmdb:tv/90669",
+    "nazev": "1899"
+  },
+  "1983": {
+    "soubor": "/plakaty/1983.jpg",
+    "zdroj": "tmdb:tv/82798",
+    "nazev": "1983"
+  },
+  "1984": {
+    "soubor": "/plakaty/1984.jpg",
+    "zdroj": "tmdb:movie/9314",
+    "nazev": "1984",
+    "podle": "{\"tmdb\":\"movie/9314\"}"
+  },
   "metropolis": {
     "soubor": "/plakaty/metropolis.jpg",
     "zdroj": "tmdb:movie/19",
@@ -1125,5 +1141,1067 @@
     "zdroj": "tmdb:movie/573076",
     "nazev": "Chobotnice z II. patra",
     "podle": "{\"tmdb\":\"movie/573076\"}"
+  },
+  "aelita": {
+    "soubor": "/plakaty/aelita.jpg",
+    "zdroj": "tmdb:movie/2973",
+    "nazev": "Аэлита"
+  },
+  "bila-nemoc": {
+    "soubor": "/plakaty/bila-nemoc.jpg",
+    "zdroj": "tmdb:movie/212871",
+    "nazev": "Bílá nemoc"
+  },
+  "krakatit": {
+    "soubor": "/plakaty/krakatit.jpg",
+    "zdroj": "tmdb:movie/47393",
+    "nazev": "Krakatit"
+  },
+  "stroj-casu": {
+    "soubor": "/plakaty/stroj-casu.jpg",
+    "zdroj": "tmdb:movie/2134",
+    "nazev": "Stroj času"
+  },
+  "den-trifidu": {
+    "soubor": "/plakaty/den-trifidu.jpg",
+    "zdroj": "wiki:en:The Day of the Triffids (film)",
+    "nazev": "The Day of the Triffids (film)"
+  },
+  "planeta-bouri": {
+    "soubor": "/plakaty/planeta-bouri.jpg",
+    "zdroj": "tmdb:movie/49164",
+    "nazev": "Planeta bouří"
+  },
+  "dr-divnolaska": {
+    "soubor": "/plakaty/dr-divnolaska.jpg",
+    "zdroj": "tmdb:movie/935",
+    "nazev": "Dr. Divnoláska aneb Jak jsem se naučil nedělat si starosti a mít rád bombu"
+  },
+  "alphaville": {
+    "soubor": "/plakaty/alphaville.jpg",
+    "zdroj": "tmdb:movie/8072",
+    "nazev": "Alphaville"
+  },
+  "fantasticka-cesta": {
+    "soubor": "/plakaty/fantasticka-cesta.jpg",
+    "zdroj": "tmdb:movie/2161",
+    "nazev": "Fantastická cesta"
+  },
+  "thx-1138": {
+    "soubor": "/plakaty/thx-1138.jpg",
+    "zdroj": "tmdb:movie/636",
+    "nazev": "THX 1138"
+  },
+  "zardoz": {
+    "soubor": "/plakaty/zardoz.jpg",
+    "zdroj": "tmdb:movie/4923",
+    "nazev": "Zardoz"
+  },
+  "rollerball": {
+    "soubor": "/plakaty/rollerball.jpg",
+    "zdroj": "tmdb:movie/11484",
+    "nazev": "Rollerball"
+  },
+  "cerna-dira": {
+    "soubor": "/plakaty/cerna-dira.jpg",
+    "zdroj": "tmdb:movie/9570",
+    "nazev": "Černá díra"
+  },
+  "star-trek-film": {
+    "soubor": "/plakaty/star-trek-film.jpg",
+    "zdroj": "tmdb:movie/152",
+    "nazev": "Star Trek: Film"
+  },
+  "temne-slunce": {
+    "soubor": "/plakaty/temne-slunce.jpg",
+    "zdroj": "tmdb:movie/278861",
+    "nazev": "Temné slunce"
+  },
+  "outland": {
+    "soubor": "/plakaty/outland.jpg",
+    "zdroj": "tmdb:movie/10540",
+    "nazev": "Outland"
+  },
+  "srdecny-pozdrav-ze-zemekoule": {
+    "soubor": "/plakaty/srdecny-pozdrav-ze-zemekoule.jpg",
+    "zdroj": "wiki:en:Srdečný pozdrav ze zeměkoule",
+    "nazev": "Srdečný pozdrav ze zeměkoule"
+  },
+  "repo-man": {
+    "soubor": "/plakaty/repo-man.jpg",
+    "zdroj": "tmdb:movie/13820",
+    "nazev": "Repo Man"
+  },
+  "muj-nepritel": {
+    "soubor": "/plakaty/muj-nepritel.jpg",
+    "zdroj": "tmdb:movie/11864",
+    "nazev": "Můj nepřítel"
+  },
+  "kin-dza-dza": {
+    "soubor": "/plakaty/kin-dza-dza.jpg",
+    "zdroj": "tmdb:movie/20874",
+    "nazev": "Кин-дза-дза!"
+  },
+  "star-trek-iv-cesta-domu": {
+    "soubor": "/plakaty/star-trek-iv-cesta-domu.jpg",
+    "zdroj": "tmdb:movie/168",
+    "nazev": "Star Trek IV: Cesta domů"
+  },
+  "vnitrni-vesmir": {
+    "soubor": "/plakaty/vnitrni-vesmir.jpg",
+    "zdroj": "tmdb:movie/2614",
+    "nazev": "Vnitřní vesmír"
+  },
+  "navrat-do-budoucnosti-iii": {
+    "soubor": "/plakaty/navrat-do-budoucnosti-iii.jpg",
+    "zdroj": "tmdb:movie/196",
+    "nazev": "Návrat do budoucnosti III"
+  },
+  "delikatesy": {
+    "soubor": "/plakaty/delikatesy.jpg",
+    "zdroj": "tmdb:movie/892",
+    "nazev": "Delikatesy"
+  },
+  "vetrelec-3": {
+    "soubor": "/plakaty/vetrelec-3.jpg",
+    "zdroj": "tmdb:movie/8077",
+    "nazev": "Vetřelec 3"
+  },
+  "johnny-mnemonic": {
+    "soubor": "/plakaty/johnny-mnemonic.jpg",
+    "zdroj": "tmdb:movie/9886",
+    "nazev": "Johnny Mnemonic"
+  },
+  "mesto-ztracenych-deti": {
+    "soubor": "/plakaty/mesto-ztracenych-deti.jpg",
+    "zdroj": "tmdb:movie/902",
+    "nazev": "Město ztracených dětí"
+  },
+  "otevri-oci": {
+    "soubor": "/plakaty/otevri-oci.jpg",
+    "zdroj": "tmdb:movie/1902",
+    "nazev": "Otevři oči"
+  },
+  "vetrelec-vzkriseni": {
+    "soubor": "/plakaty/vetrelec-vzkriseni.jpg",
+    "zdroj": "tmdb:movie/8078",
+    "nazev": "Vetřelec: Vzkříšení"
+  },
+  "ztraceny-svet-jursky-park": {
+    "soubor": "/plakaty/ztraceny-svet-jursky-park.jpg",
+    "zdroj": "tmdb:movie/330",
+    "nazev": "Ztracený svět: Jurský park"
+  },
+  "armageddon": {
+    "soubor": "/plakaty/armageddon.jpg",
+    "zdroj": "tmdb:movie/95",
+    "nazev": "Armageddon"
+  },
+  "drtivy-dopad": {
+    "soubor": "/plakaty/drtivy-dopad.jpg",
+    "zdroj": "tmdb:movie/8656",
+    "nazev": "Drtivý dopad"
+  },
+  "pi": {
+    "soubor": "/plakaty/pi.jpg",
+    "zdroj": "tmdb:movie/473",
+    "nazev": "Pi"
+  },
+  "truman-show": {
+    "soubor": "/plakaty/truman-show.jpg",
+    "zdroj": "tmdb:movie/37165",
+    "nazev": "Truman Show"
+  },
+  "trinacte-patro": {
+    "soubor": "/plakaty/trinacte-patro.jpg",
+    "zdroj": "tmdb:movie/1090",
+    "nazev": "Třinácté patro"
+  },
+  "titan-ae": {
+    "soubor": "/plakaty/titan-ae.jpg",
+    "zdroj": "tmdb:movie/7450",
+    "nazev": "Titan A.E."
+  },
+  "atlantida-tajemna-rise": {
+    "soubor": "/plakaty/atlantida-tajemna-rise.jpg",
+    "zdroj": "tmdb:movie/10865",
+    "nazev": "Atlantida: Tajemná říše"
+  },
+  "metropolis-2001": {
+    "soubor": "/plakaty/metropolis-2001.jpg",
+    "zdroj": "tmdb:movie/9606",
+    "nazev": "Metropolis"
+  },
+  "solaris-2002": {
+    "soubor": "/plakaty/solaris-2002.jpg",
+    "zdroj": "tmdb:movie/2103",
+    "nazev": "Solaris"
+  },
+  "znameni": {
+    "soubor": "/plakaty/znameni.jpg",
+    "zdroj": "tmdb:movie/2675",
+    "nazev": "Znamení"
+  },
+  "matrix-reloaded": {
+    "soubor": "/plakaty/matrix-reloaded.jpg",
+    "zdroj": "tmdb:movie/604",
+    "nazev": "Matrix Reloaded"
+  },
+  "ghost-in-the-shell-2-innocence": {
+    "soubor": "/plakaty/ghost-in-the-shell-2-innocence.jpg",
+    "zdroj": "tmdb:movie/12140",
+    "nazev": "Ghost in the Shell 2: Innocence"
+  },
+  "ja-robot": {
+    "soubor": "/plakaty/ja-robot.jpg",
+    "zdroj": "tmdb:movie/2048",
+    "nazev": "Já, robot"
+  },
+  "vecny-svit-neposkvrnene-mysli": {
+    "soubor": "/plakaty/vecny-svit-neposkvrnene-mysli.jpg",
+    "zdroj": "tmdb:movie/38",
+    "nazev": "Věčný svit neposkvrněné mysli"
+  },
+  "ostrov": {
+    "soubor": "/plakaty/ostrov.jpg",
+    "zdroj": "tmdb:movie/1635",
+    "nazev": "Ostrov"
+  },
+  "roboti": {
+    "soubor": "/plakaty/roboti.jpg",
+    "zdroj": "tmdb:movie/9928",
+    "nazev": "Roboti"
+  },
+  "deja-vu": {
+    "soubor": "/plakaty/deja-vu.jpg",
+    "zdroj": "tmdb:movie/7551",
+    "nazev": "Vzpomínky"
+  },
+  "paprika": {
+    "soubor": "/plakaty/paprika.jpg",
+    "zdroj": "tmdb:movie/4977",
+    "nazev": "Paprika"
+  },
+  "ja-legenda": {
+    "soubor": "/plakaty/ja-legenda.jpg",
+    "zdroj": "tmdb:movie/6479",
+    "nazev": "Já, legenda"
+  },
+  "planeta-51": {
+    "soubor": "/plakaty/planeta-51.jpg",
+    "zdroj": "tmdb:movie/16866",
+    "nazev": "Planeta 51"
+  },
+  "super-8": {
+    "soubor": "/plakaty/super-8.jpg",
+    "zdroj": "tmdb:movie/37686",
+    "nazev": "Super 8"
+  },
+  "zdrojovy-kod": {
+    "soubor": "/plakaty/zdrojovy-kod.jpg",
+    "zdroj": "tmdb:movie/45612",
+    "nazev": "Zdrojový kód"
+  },
+  "coherence": {
+    "soubor": "/plakaty/coherence.jpg",
+    "zdroj": "tmdb:movie/220289",
+    "nazev": "Coherence"
+  },
+  "elysium": {
+    "soubor": "/plakaty/elysium.jpg",
+    "zdroj": "tmdb:movie/68724",
+    "nazev": "Elysium"
+  },
+  "pacific-rim-utok-na-zemi": {
+    "soubor": "/plakaty/pacific-rim-utok-na-zemi.jpg",
+    "zdroj": "tmdb:movie/68726",
+    "nazev": "Pacific Rim - Útok na Zemi"
+  },
+  "star-trek-do-temnoty": {
+    "soubor": "/plakaty/star-trek-do-temnoty.jpg",
+    "zdroj": "tmdb:movie/54138",
+    "nazev": "Star Trek: Do temnoty"
+  },
+  "zatazeno-obcas-trakare-2": {
+    "soubor": "/plakaty/zatazeno-obcas-trakare-2.jpg",
+    "zdroj": "tmdb:movie/109451",
+    "nazev": "Zataženo, občas trakaře 2"
+  },
+  "pasazeri": {
+    "soubor": "/plakaty/pasazeri.jpg",
+    "zdroj": "tmdb:movie/274870",
+    "nazev": "Pasažéři"
+  },
+  "okja": {
+    "soubor": "/plakaty/okja.jpg",
+    "zdroj": "tmdb:movie/387426",
+    "nazev": "Okja"
+  },
+  "valka-o-planetu-opic": {
+    "soubor": "/plakaty/valka-o-planetu-opic.jpg",
+    "zdroj": "tmdb:movie/281338",
+    "nazev": "Válka o planetu opic"
+  },
+  "vetrelec-covenant": {
+    "soubor": "/plakaty/vetrelec-covenant.jpg",
+    "zdroj": "tmdb:movie/126889",
+    "nazev": "Vetřelec: Covenant"
+  },
+  "high-life": {
+    "soubor": "/plakaty/high-life.jpg",
+    "zdroj": "tmdb:movie/376865",
+    "nazev": "High Life"
+  },
+  "alita-bojovy-andel": {
+    "soubor": "/plakaty/alita-bojovy-andel.jpg",
+    "zdroj": "tmdb:movie/399579",
+    "nazev": "Alita: Bojový anděl"
+  },
+  "free-guy": {
+    "soubor": "/plakaty/free-guy.jpg",
+    "zdroj": "tmdb:movie/550988",
+    "nazev": "Free Guy"
+  },
+  "avatar-cesta-vody": {
+    "soubor": "/plakaty/avatar-cesta-vody.jpg",
+    "zdroj": "tmdb:movie/76600",
+    "nazev": "Avatar: The Way of Water"
+  },
+  "m3gan": {
+    "soubor": "/plakaty/m3gan.jpg",
+    "zdroj": "tmdb:movie/536554",
+    "nazev": "M3GAN"
+  },
+  "raketak": {
+    "soubor": "/plakaty/raketak.jpg",
+    "zdroj": "tmdb:movie/718789",
+    "nazev": "Rakeťák"
+  },
+  "zlociny-budoucnosti": {
+    "soubor": "/plakaty/zlociny-budoucnosti.jpg",
+    "zdroj": "tmdb:movie/819876",
+    "nazev": "Zločiny budoucnosti"
+  },
+  "bod-obnovy": {
+    "soubor": "/plakaty/bod-obnovy.jpg",
+    "zdroj": "tmdb:movie/1071815",
+    "nazev": "Bod obnovy"
+  },
+  "godzilla-minus-one": {
+    "soubor": "/plakaty/godzilla-minus-one.jpg",
+    "zdroj": "tmdb:movie/940721",
+    "nazev": "Godzilla Minus One"
+  },
+  "chudacci": {
+    "soubor": "/plakaty/chudacci.jpg",
+    "zdroj": "tmdb:movie/792307",
+    "nazev": "Chudáčci"
+  },
+  "28-let-pote": {
+    "soubor": "/plakaty/28-let-pote.jpg",
+    "zdroj": "tmdb:movie/1100988",
+    "nazev": "28 let poté"
+  },
+  "tron-ares": {
+    "soubor": "/plakaty/tron-ares.jpg",
+    "zdroj": "tmdb:movie/533533",
+    "nazev": "TRON: Ares"
+  },
+  "krajni-meze": {
+    "soubor": "/plakaty/krajni-meze.jpg",
+    "zdroj": "tmdb:tv/21567",
+    "nazev": "The Outer Limits"
+  },
+  "star-trek-animovany-serial": {
+    "soubor": "/plakaty/star-trek-animovany-serial.jpg",
+    "zdroj": "tmdb:tv/1992",
+    "nazev": "Star Trek"
+  },
+  "vesmirna-bitevni-lod-jamato": {
+    "soubor": "/plakaty/vesmirna-bitevni-lod-jamato.jpg",
+    "zdroj": "tmdb:tv/13339",
+    "nazev": "宇宙戦艦ヤマト"
+  },
+  "battlestar-galactica-1978": {
+    "soubor": "/plakaty/battlestar-galactica-1978.jpg",
+    "zdroj": "tmdb:tv/501",
+    "nazev": "Battlestar Galactica"
+  },
+  "mork-a-mindy": {
+    "soubor": "/plakaty/mork-a-mindy.jpg",
+    "zdroj": "tmdb:tv/2552",
+    "nazev": "Mork & Mindy"
+  },
+  "macross": {
+    "soubor": "/plakaty/macross.jpg",
+    "zdroj": "tmdb:tv/21734",
+    "nazev": "超時空要塞マクロス"
+  },
+  "quantum-leap": {
+    "soubor": "/plakaty/quantum-leap.jpg",
+    "zdroj": "tmdb:tv/4018",
+    "nazev": "Quantum Leap"
+  },
+  "krajni-meze-1995": {
+    "soubor": "/plakaty/krajni-meze-1995.jpg",
+    "zdroj": "tmdb:tv/21561",
+    "nazev": "Krajní meze"
+  },
+  "trigun": {
+    "soubor": "/plakaty/trigun.jpg",
+    "zdroj": "tmdb:tv/26453",
+    "nazev": "TRIGUN"
+  },
+  "andromeda": {
+    "soubor": "/plakaty/andromeda.jpg",
+    "zdroj": "tmdb:tv/2985",
+    "nazev": "Andromeda"
+  },
+  "star-trek-enterprise": {
+    "soubor": "/plakaty/star-trek-enterprise.jpg",
+    "zdroj": "tmdb:tv/314",
+    "nazev": "Star Trek: Enterprise"
+  },
+  "animatrix": {
+    "soubor": "/plakaty/animatrix.jpg",
+    "zdroj": "tmdb:tv/313038",
+    "nazev": "The Animatrix"
+  },
+  "star-wars-clone-wars-2003": {
+    "soubor": "/plakaty/star-wars-clone-wars-2003.jpg",
+    "zdroj": "tmdb:tv/3122",
+    "nazev": "Star Wars: Clone Wars"
+  },
+  "hvezdna-brana-atlantida": {
+    "soubor": "/plakaty/hvezdna-brana-atlantida.jpg",
+    "zdroj": "tmdb:tv/2290",
+    "nazev": "Hvězdná brána: Atlantida"
+  },
+  "ergo-proxy": {
+    "soubor": "/plakaty/ergo-proxy.jpg",
+    "zdroj": "tmdb:tv/1097",
+    "nazev": "エルゴプラクシー"
+  },
+  "torchwood": {
+    "soubor": "/plakaty/torchwood.jpg",
+    "zdroj": "tmdb:tv/424",
+    "nazev": "Torchwood"
+  },
+  "dobrodruzstvi-sarah-jane": {
+    "soubor": "/plakaty/dobrodruzstvi-sarah-jane.jpg",
+    "zdroj": "tmdb:tv/203",
+    "nazev": "Dobrodružství Sarah Jane"
+  },
+  "star-wars-klonove-valky": {
+    "soubor": "/plakaty/star-wars-klonove-valky.jpg",
+    "zdroj": "tmdb:tv/4194",
+    "nazev": "Star Wars: Klonové války"
+  },
+  "terminator-pribeh-sary-connorove": {
+    "soubor": "/plakaty/terminator-pribeh-sary-connorove.jpg",
+    "zdroj": "tmdb:tv/433",
+    "nazev": "Terminátor: Příběh Sáry Connorové"
+  },
+  "hvezdna-brana-hluboky-vesmir": {
+    "soubor": "/plakaty/hvezdna-brana-hluboky-vesmir.jpg",
+    "zdroj": "tmdb:tv/5148",
+    "nazev": "Hvězdná brána: Hluboký vesmír"
+  },
+  "caprica": {
+    "soubor": "/plakaty/caprica.jpg",
+    "zdroj": "tmdb:tv/877",
+    "nazev": "Caprica"
+  },
+  "continuum": {
+    "soubor": "/plakaty/continuum.jpg",
+    "zdroj": "tmdb:tv/43020",
+    "nazev": "Continuum"
+  },
+  "star-wars-povstalci": {
+    "soubor": "/plakaty/star-wars-povstalci.jpg",
+    "zdroj": "tmdb:tv/60554",
+    "nazev": "Star Wars: Povstalci"
+  },
+  "12-opic-serial": {
+    "soubor": "/plakaty/12-opic-serial.jpg",
+    "zdroj": "tmdb:tv/60948",
+    "nazev": "12 opic"
+  },
+  "muz-z-vysokeho-zamku": {
+    "soubor": "/plakaty/muz-z-vysokeho-zamku.jpg",
+    "zdroj": "tmdb:tv/62017",
+    "nazev": "Muž z Vysokého zámku"
+  },
+  "electric-dreams": {
+    "soubor": "/plakaty/electric-dreams.jpg",
+    "zdroj": "tmdb:tv/70391",
+    "nazev": "Philip K. Dick's Electric Dreams"
+  },
+  "star-trek-short-treks": {
+    "soubor": "/plakaty/star-trek-short-treks.jpg",
+    "zdroj": "tmdb:tv/82491",
+    "nazev": "Star Trek: Short Treks"
+  },
+  "star-wars-odboj": {
+    "soubor": "/plakaty/star-wars-odboj.jpg",
+    "zdroj": "tmdb:tv/79093",
+    "nazev": "Star Wars: Odboj"
+  },
+  "snowpiercer-serial": {
+    "soubor": "/plakaty/snowpiercer-serial.jpg",
+    "zdroj": "tmdb:tv/79680",
+    "nazev": "Ledová archa"
+  },
+  "star-trek-lower-decks": {
+    "soubor": "/plakaty/star-trek-lower-decks.jpg",
+    "zdroj": "tmdb:tv/85948",
+    "nazev": "Star Trek: Lower Decks"
+  },
+  "blade-runner-black-lotus": {
+    "soubor": "/plakaty/blade-runner-black-lotus.jpg",
+    "zdroj": "tmdb:tv/84553",
+    "nazev": "Blade Runner: Black Lotus"
+  },
+  "star-wars-vadna-varka": {
+    "soubor": "/plakaty/star-wars-vadna-varka.jpg",
+    "zdroj": "tmdb:tv/105971",
+    "nazev": "Star Wars: Vadná várka"
+  },
+  "star-wars-vize": {
+    "soubor": "/plakaty/star-wars-vize.jpg",
+    "zdroj": "tmdb:tv/114478",
+    "nazev": "Star Wars: Vize"
+  },
+  "vivy-fluorite-eyes-song": {
+    "soubor": "/plakaty/vivy-fluorite-eyes-song.jpg",
+    "zdroj": "tmdb:tv/116725",
+    "nazev": "Vivy -Fluorite Eye's Song-"
+  },
+  "obi-wan-kenobi": {
+    "soubor": "/plakaty/obi-wan-kenobi.jpg",
+    "zdroj": "tmdb:tv/92830",
+    "nazev": "Obi-Wan Kenobi"
+  },
+  "ahsoka": {
+    "soubor": "/plakaty/ahsoka.jpg",
+    "zdroj": "tmdb:tv/114461",
+    "nazev": "Ahsoka"
+  },
+  "duna-proroctvi": {
+    "soubor": "/plakaty/duna-proroctvi.jpg",
+    "zdroj": "tmdb:tv/90228",
+    "nazev": "Duna: Proroctví"
+  },
+  "terminator-zero": {
+    "soubor": "/plakaty/terminator-zero.jpg",
+    "zdroj": "tmdb:tv/239287",
+    "nazev": "Terminator Zero"
+  },
+  "pluribus": {
+    "soubor": "/plakaty/pluribus.jpg",
+    "zdroj": "tmdb:tv/225171",
+    "nazev": "Pluribus"
+  },
+  "mestecko-prokletych": {
+    "soubor": "/plakaty/mestecko-prokletych.jpg",
+    "zdroj": "tmdb:movie/11773",
+    "nazev": "Městečko prokletých"
+  },
+  "rampa": {
+    "soubor": "/plakaty/rampa.jpg",
+    "zdroj": "tmdb:movie/662",
+    "nazev": "Rampa"
+  },
+  "invaze-zlodeju-tel": {
+    "soubor": "/plakaty/invaze-zlodeju-tel.jpg",
+    "zdroj": "tmdb:movie/11850",
+    "nazev": "Invaze zlodějů těl"
+  },
+  "zamotek": {
+    "soubor": "/plakaty/zamotek.jpg",
+    "zdroj": "tmdb:movie/10328",
+    "nazev": "Zámotek"
+  },
+  "sila-zivota": {
+    "soubor": "/plakaty/sila-zivota.jpg",
+    "zdroj": "tmdb:movie/11954",
+    "nazev": "Síla života"
+  },
+  "bezici-muz": {
+    "soubor": "/plakaty/bezici-muz.jpg",
+    "zdroj": "tmdb:movie/865",
+    "nazev": "Běžící muž"
+  },
+  "baterie-nejsou-v-cene": {
+    "soubor": "/plakaty/baterie-nejsou-v-cene.jpg",
+    "zdroj": "tmdb:movie/11548",
+    "nazev": "Baterie nejsou v ceně"
+  },
+  "vynalez": {
+    "soubor": "/plakaty/vynalez.jpg",
+    "zdroj": "tmdb:movie/14337",
+    "nazev": "Vynález"
+  },
+  "o-divce-ktera-proskocila-casem": {
+    "soubor": "/plakaty/o-divce-ktera-proskocila-casem.jpg",
+    "zdroj": "tmdb:movie/14069",
+    "nazev": "O dívce, která proskočila časem"
+  },
+  "symptom-pandorum": {
+    "soubor": "/plakaty/symptom-pandorum.jpg",
+    "zdroj": "tmdb:movie/19898",
+    "nazev": "Symptom Pandorum"
+  },
+  "pan-nikdo": {
+    "soubor": "/plakaty/pan-nikdo.jpg",
+    "zdroj": "tmdb:movie/31011",
+    "nazev": "Pan Nikdo"
+  },
+  "tron-dedictvi": {
+    "soubor": "/plakaty/tron-dedictvi.jpg",
+    "zdroj": "tmdb:movie/20526",
+    "nazev": "Tron: Dědictví"
+  },
+  "melancholie": {
+    "soubor": "/plakaty/melancholie.jpg",
+    "zdroj": "tmdb:movie/62215",
+    "nazev": "Melancholie"
+  },
+  "nevedomi": {
+    "soubor": "/plakaty/nevedomi.jpg",
+    "zdroj": "tmdb:movie/75612",
+    "nazev": "Nevědomí"
+  },
+  "paradox-casu": {
+    "soubor": "/plakaty/paradox-casu.jpg",
+    "zdroj": "tmdb:movie/206487",
+    "nazev": "Paradox času"
+  },
+  "pulnocni-dite": {
+    "soubor": "/plakaty/pulnocni-dite.jpg",
+    "zdroj": "tmdb:movie/245703",
+    "nazev": "Půlnoční dítě"
+  },
+  "k-zemi-hled": {
+    "soubor": "/plakaty/k-zemi-hled.jpg",
+    "zdroj": "tmdb:movie/646380",
+    "nazev": "K zemi hleď!"
+  },
+  "spolecnik": {
+    "soubor": "/plakaty/spolecnik.jpg",
+    "zdroj": "tmdb:movie/1084199",
+    "nazev": "Společník"
+  },
+  "posledni-bitva": {
+    "soubor": "/plakaty/posledni-bitva.jpg",
+    "zdroj": "tmdb:movie/19184",
+    "nazev": "Poslední bitva"
+  },
+  "kostka": {
+    "soubor": "/plakaty/kostka.jpg",
+    "zdroj": "tmdb:movie/431",
+    "nazev": "Kostka"
+  },
+  "mutant": {
+    "soubor": "/plakaty/mutant.jpg",
+    "zdroj": "tmdb:movie/1255",
+    "nazev": "Mutant"
+  },
+  "uvezneni-v-case": {
+    "soubor": "/plakaty/uvezneni-v-case.jpg",
+    "zdroj": "tmdb:movie/14139",
+    "nazev": "Uvězněni v čase"
+  },
+  "tvoje-jmeno": {
+    "soubor": "/plakaty/tvoje-jmeno.jpg",
+    "zdroj": "tmdb:movie/372058",
+    "nazev": "Tvoje jméno."
+  },
+  "jimmy-neutron": {
+    "soubor": "/plakaty/jimmy-neutron.jpg",
+    "zdroj": "tmdb:movie/12589",
+    "nazev": "Jimmy Neutron: Geniální chlapec"
+  },
+  "mama-mezi-martany": {
+    "soubor": "/plakaty/mama-mezi-martany.jpg",
+    "zdroj": "tmdb:movie/50321",
+    "nazev": "Máma mezi Marťany"
+  },
+  "zabil-jsem-einsteina-panove": {
+    "soubor": "/plakaty/zabil-jsem-einsteina-panove.jpg",
+    "zdroj": "tmdb:movie/61127",
+    "nazev": "Zabil jsem Einsteina, pánové...",
+    "podle": "{\"tmdb\":\"movie/61127\"}"
+  },
+  "kapitan-harlock": {
+    "soubor": "/plakaty/kapitan-harlock.jpg",
+    "zdroj": "tmdb:tv/31714",
+    "nazev": "宇宙海賊キャプテンハーロック",
+    "podle": "{\"tmdb\":\"tv/31714\"}"
+  },
+  "tajemstvi-oceloveho-mesta": {
+    "soubor": "/plakaty/tajemstvi-oceloveho-mesta.jpg",
+    "zdroj": "tmdb:movie/72491",
+    "nazev": "Tajemství Ocelového města",
+    "podle": "{\"tmdb\":\"movie/72491\"}"
+  },
+  "legenda-o-galaktickych-hrdinech": {
+    "soubor": "/plakaty/legenda-o-galaktickych-hrdinech.jpg",
+    "zdroj": "tmdb:tv/27660",
+    "nazev": "銀河英雄伝説",
+    "podle": "{\"tmdb\":\"tv/27660\"}"
+  },
+  "star-trek-fenomen": {
+    "soubor": "/plakaty/star-trek-fenomen.jpg",
+    "zdroj": "tmdb:tv/106393",
+    "nazev": "Star Trek: Fenomén"
+  },
+  "star-trek-akademie-hvezdne-flotily": {
+    "soubor": "/plakaty/star-trek-akademie-hvezdne-flotily.jpg",
+    "zdroj": "tmdb:tv/223530",
+    "nazev": "Star Trek: Akademie Hvězdné flotily"
+  },
+  "boba-fett-zakon-podsveti": {
+    "soubor": "/plakaty/boba-fett-zakon-podsveti.jpg",
+    "zdroj": "tmdb:tv/115036",
+    "nazev": "Boba Fett: Zákon podsvětí"
+  },
+  "star-wars-pribehy-rytiru-jedi": {
+    "soubor": "/plakaty/star-wars-pribehy-rytiru-jedi.jpg",
+    "zdroj": "tmdb:tv/203085",
+    "nazev": "Star Wars: Příběhy rytířů Jedi"
+  },
+  "star-wars-dobrodruzstvi-mladych-jediu": {
+    "soubor": "/plakaty/star-wars-dobrodruzstvi-mladych-jediu.jpg",
+    "zdroj": "tmdb:tv/202998",
+    "nazev": "Star Wars: Dobrodružství mladých Jediů"
+  },
+  "akolytka": {
+    "soubor": "/plakaty/akolytka.jpg",
+    "zdroj": "tmdb:tv/114479",
+    "nazev": "Akolytka"
+  },
+  "star-wars-pribehy-z-imperia": {
+    "soubor": "/plakaty/star-wars-pribehy-z-imperia.jpg",
+    "zdroj": "tmdb:tv/251091",
+    "nazev": "Star Wars: Příběhy z Impéria"
+  },
+  "star-wars-bludna-banda": {
+    "soubor": "/plakaty/star-wars-bludna-banda.jpg",
+    "zdroj": "tmdb:tv/202879",
+    "nazev": "Star Wars: Bludná banda"
+  },
+  "takovi-normalni-mimozemstane": {
+    "soubor": "/plakaty/takovi-normalni-mimozemstane.jpg",
+    "zdroj": "tmdb:tv/155",
+    "nazev": "Takoví normální mimozemšťané"
+  },
+  "cerny-andel": {
+    "soubor": "/plakaty/cerny-andel.jpg",
+    "zdroj": "tmdb:tv/2407",
+    "nazev": "Černý anděl"
+  },
+  "prvnich-100": {
+    "soubor": "/plakaty/prvnich-100.jpg",
+    "zdroj": "tmdb:tv/48866",
+    "nazev": "Prvních 100"
+  },
+  "cestovatele": {
+    "soubor": "/plakaty/cestovatele.jpg",
+    "zdroj": "tmdb:tv/67683",
+    "nazev": "Cestovatelé"
+  },
+  "mestecko-pines": {
+    "soubor": "/plakaty/mestecko-pines.jpg",
+    "zdroj": "tmdb:tv/53425",
+    "nazev": "Městečko Pines"
+  },
+  "medium-serial": {
+    "soubor": "/plakaty/medium-serial.jpg",
+    "zdroj": "tmdb:tv/95403",
+    "nazev": "Médium"
+  },
+  "quatermass-experiment": {
+    "soubor": "/plakaty/quatermass-experiment.jpg",
+    "zdroj": "tmdb:tv/352",
+    "nazev": "The Quatermass Experiment"
+  },
+  "thunderbirds": {
+    "soubor": "/plakaty/thunderbirds.jpg",
+    "zdroj": "tmdb:tv/891",
+    "nazev": "Thunderbirds"
+  },
+  "raumpatrouille-orion": {
+    "soubor": "/plakaty/raumpatrouille-orion.jpg",
+    "zdroj": "tmdb:tv/13834",
+    "nazev": "Raumpatrouille - Die phantastischen Abenteuer des Raumschiffes Orion"
+  },
+  "vezen": {
+    "soubor": "/plakaty/vezen.jpg",
+    "zdroj": "tmdb:tv/894",
+    "nazev": "The Prisoner"
+  },
+  "ufo": {
+    "soubor": "/plakaty/ufo.jpg",
+    "zdroj": "tmdb:tv/2560",
+    "nazev": "UFO"
+  },
+  "survivors": {
+    "soubor": "/plakaty/survivors.jpg",
+    "zdroj": "tmdb:tv/4351",
+    "nazev": "Survivors"
+  },
+  "blakeova-sedma": {
+    "soubor": "/plakaty/blakeova-sedma.jpg",
+    "zdroj": "tmdb:tv/1731",
+    "nazev": "Blake's 7"
+  },
+  "stoparuv-pruvodce-serial": {
+    "soubor": "/plakaty/stoparuv-pruvodce-serial.jpg",
+    "zdroj": "tmdb:tv/2048",
+    "nazev": "The Hitchhiker's Guide to the Galaxy"
+  },
+  "skutecni-lide": {
+    "soubor": "/plakaty/skutecni-lide.jpg",
+    "zdroj": "tmdb:tv/43058",
+    "nazev": "Skuteční lidé"
+  },
+  "utopia": {
+    "soubor": "/plakaty/utopia.jpg",
+    "zdroj": "tmdb:tv/46511",
+    "nazev": "Utopia"
+  },
+  "ministerstvo-casu": {
+    "soubor": "/plakaty/ministerstvo-casu.jpg",
+    "zdroj": "tmdb:tv/62099",
+    "nazev": "Ministerstvo času"
+  },
+  "osmosis": {
+    "soubor": "/plakaty/osmosis.jpg",
+    "zdroj": "tmdb:tv/85424",
+    "nazev": "Osmosis"
+  },
+  "roky-a-roky": {
+    "soubor": "/plakaty/roky-a-roky.jpg",
+    "zdroj": "tmdb:tv/87104",
+    "nazev": "Roky a roky"
+  },
+  "projekt-lazarus": {
+    "soubor": "/plakaty/projekt-lazarus.jpg",
+    "zdroj": "tmdb:tv/194567",
+    "nazev": "Projekt Lazarus"
+  },
+  "misfits-zmetci": {
+    "soubor": "/plakaty/misfits-zmetci.jpg",
+    "zdroj": "tmdb:tv/31295",
+    "nazev": "Misfits: Zmetci"
+  },
+  "biohackeri": {
+    "soubor": "/plakaty/biohackeri.jpg",
+    "zdroj": "tmdb:tv/100074",
+    "nazev": "Biohackeři"
+  },
+  "mise-odysseus": {
+    "soubor": "/plakaty/mise-odysseus.jpg",
+    "zdroj": "tmdb:tv/71969",
+    "nazev": "Mise Odysseus"
+  },
+  "za-stinem-noci": {
+    "soubor": "/plakaty/za-stinem-noci.jpg",
+    "zdroj": "tmdb:tv/93811",
+    "nazev": "Za stínem noci"
+  },
+  "dest": {
+    "soubor": "/plakaty/dest.jpg",
+    "zdroj": "tmdb:tv/76719",
+    "nazev": "Déšť"
+  },
+  "zena-na-mesici": {
+    "soubor": "/plakaty/zena-na-mesici.jpg",
+    "zdroj": "tmdb:movie/3007",
+    "nazev": "Žena na měsíci"
+  },
+  "the-quatermass-xperiment": {
+    "soubor": "/plakaty/the-quatermass-xperiment.jpg",
+    "zdroj": "tmdb:movie/24580",
+    "nazev": "The Quatermass Xperiment"
+  },
+  "desata-obet": {
+    "soubor": "/plakaty/desata-obet.jpg",
+    "zdroj": "tmdb:movie/65632",
+    "nazev": "Desátá oběť"
+  },
+  "planeta-upiru": {
+    "soubor": "/plakaty/planeta-upiru.jpg",
+    "zdroj": "tmdb:movie/17921",
+    "nazev": "Planeta upírů"
+  },
+  "trnitou-cestou-ke-hvezdam": {
+    "soubor": "/plakaty/trnitou-cestou-ke-hvezdam.jpg",
+    "zdroj": "tmdb:movie/26873",
+    "nazev": "Čerez těrnii k zvjozdam"
+  },
+  "upir-z-feratu": {
+    "soubor": "/plakaty/upir-z-feratu.jpg",
+    "zdroj": "wiki:cs:Upír z Feratu",
+    "nazev": "Upír z Feratu",
+    "naSirku": true
+  },
+  "pani-casu": {
+    "soubor": "/plakaty/pani-casu.jpg",
+    "zdroj": "tmdb:movie/22501",
+    "nazev": "Les maîtres du temps"
+  },
+  "sexmise": {
+    "soubor": "/plakaty/sexmise.jpg",
+    "zdroj": "tmdb:movie/19673",
+    "nazev": "Sexmise"
+  },
+  "gandahar": {
+    "soubor": "/plakaty/gandahar.jpg",
+    "zdroj": "tmdb:movie/22500",
+    "nazev": "Gandahar"
+  },
+  "28-dni-pote": {
+    "soubor": "/plakaty/28-dni-pote.jpg",
+    "zdroj": "tmdb:movie/170",
+    "nazev": "28 dní poté"
+  },
+  "neopoustej-me": {
+    "soubor": "/plakaty/neopoustej-me.jpg",
+    "zdroj": "tmdb:movie/42188",
+    "nazev": "Neopouštěj mě"
+  },
+  "atlas-mraku": {
+    "soubor": "/plakaty/atlas-mraku.jpg",
+    "zdroj": "tmdb:movie/83542",
+    "nazev": "Atlas mraků"
+  },
+  "lucy": {
+    "soubor": "/plakaty/lucy.jpg",
+    "zdroj": "tmdb:movie/240832",
+    "nazev": "Lucy"
+  },
+  "pritazlivost": {
+    "soubor": "/plakaty/pritazlivost.jpg",
+    "zdroj": "tmdb:movie/401513",
+    "nazev": "Priťaženije",
+    "podle": "{\"tmdb\":\"movie/401513\"}"
+  },
+  "aniara": {
+    "soubor": "/plakaty/aniara.jpg",
+    "zdroj": "tmdb:movie/496743",
+    "nazev": "Aniara"
+  },
+  "kyslik": {
+    "soubor": "/plakaty/kyslik.jpg",
+    "zdroj": "tmdb:movie/471498",
+    "nazev": "Kyslík"
+  },
+  "renesance": {
+    "soubor": "/plakaty/renesance.jpg",
+    "zdroj": "tmdb:movie/9389",
+    "nazev": "Renesance"
+  },
+  "rise-zvirat": {
+    "soubor": "/plakaty/rise-zvirat.jpg",
+    "zdroj": "tmdb:movie/943134",
+    "nazev": "Říše zvířat"
+  },
+  "dira": {
+    "soubor": "/plakaty/dira.jpg",
+    "zdroj": "tmdb:movie/619264",
+    "nazev": "Díra"
+  },
+  "utok-na-vezak": {
+    "soubor": "/plakaty/utok-na-vezak.jpg",
+    "zdroj": "tmdb:movie/59678",
+    "nazev": "Útok na věžák"
+  },
+  "u-konce-sveta": {
+    "soubor": "/plakaty/u-konce-sveta.jpg",
+    "zdroj": "tmdb:movie/107985",
+    "nazev": "U Konce světa"
+  },
+  "o-bi-o-ba": {
+    "soubor": "/plakaty/o-bi-o-ba.jpg",
+    "zdroj": "tmdb:movie/71933",
+    "nazev": "O-bi, O-ba - Zánik civilizace"
+  },
+  "na-stribrnem-globu": {
+    "soubor": "/plakaty/na-stribrnem-globu.jpg",
+    "zdroj": "tmdb:movie/27072",
+    "nazev": "Na stříbrném glóbu"
+  },
+  "pripad-pro-zacinajiciho-kata": {
+    "soubor": "/plakaty/pripad-pro-zacinajiciho-kata.jpg",
+    "zdroj": "tmdb:movie/212761",
+    "nazev": "Případ pro začínajícího kata",
+    "podle": "{\"tmdb\":\"movie/212761\"}"
+  },
+  "svet-na-drate": {
+    "soubor": "/plakaty/svet-na-drate.jpg",
+    "zdroj": "tmdb:tv/86449",
+    "nazev": "Svět na drátě",
+    "podle": "{\"tmdb\":\"tv/86449\"}"
+  },
+  "adela-jeste-nevecerela": {
+    "soubor": "/plakaty/adela-jeste-nevecerela.jpg",
+    "zdroj": "tmdb:movie/20087",
+    "nazev": "Adéla ještě nevečeřela",
+    "podle": "{\"tmdb\":\"movie/20087\"}"
+  },
+  "navstevnice-z-budoucnosti": {
+    "soubor": "/plakaty/navstevnice-z-budoucnosti.jpg",
+    "zdroj": "tmdb:tv/5904",
+    "nazev": "Гостья из будущего",
+    "podle": "{\"tmdb\":\"tv/5904\"}"
+  },
+  "o-bi-o-ba-konec-civilizace": {
+    "soubor": "/plakaty/o-bi-o-ba-konec-civilizace.jpg",
+    "zdroj": "tmdb:movie/71933",
+    "nazev": "O-bi, O-ba - Zánik civilizace"
+  },
+  "dopisy-mrtveho-muze": {
+    "soubor": "/plakaty/dopisy-mrtveho-muze.jpg",
+    "zdroj": "tmdb:movie/73920",
+    "nazev": "Dopisy mrtvého",
+    "podle": "{\"tmdb\":\"movie/73920\"}"
+  },
+  "kingsajz": {
+    "soubor": "/plakaty/kingsajz.jpg",
+    "zdroj": "tmdb:movie/36391",
+    "nazev": "King Size",
+    "podle": "{\"tmdb\":\"movie/36391\"}"
+  },
+  "na-stribrne-planete": {
+    "soubor": "/plakaty/na-stribrne-planete.jpg",
+    "zdroj": "tmdb:movie/27072",
+    "nazev": "Na stříbrném glóbu"
+  },
+  "renaissance": {
+    "soubor": "/plakaty/renaissance.jpg",
+    "zdroj": "tmdb:movie/9389",
+    "nazev": "Renesance"
+  },
+  "attack-the-block": {
+    "soubor": "/plakaty/attack-the-block.jpg",
+    "zdroj": "tmdb:movie/59678",
+    "nazev": "Útok na věžák"
+  },
+  "konec-sveta": {
+    "soubor": "/plakaty/konec-sveta.jpg",
+    "zdroj": "tmdb:movie/107985",
+    "nazev": "U Konce světa"
+  },
+  "platforma": {
+    "soubor": "/plakaty/platforma.jpg",
+    "zdroj": "tmdb:movie/619264",
+    "nazev": "Díra"
+  },
+  "le-regne-animal": {
+    "soubor": "/plakaty/le-regne-animal.jpg",
+    "zdroj": "tmdb:movie/943134",
+    "nazev": "Říše zvířat"
   }
 }

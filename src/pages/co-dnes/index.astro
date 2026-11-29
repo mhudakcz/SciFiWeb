@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import TitleCard from '../../components/TitleCard.astro';
-import { nalady, tituly } from '../../data';
+import { jeSerial, nalady, tituly } from '../../data';
 import type { Nalada } from '../../data';
 
 const klice = Object.keys(nalady) as Nalada[];
@@ -53,7 +53,7 @@ const klice = Object.keys(nalady) as Nalada[];
         <div
           class="pick"
           data-nalady={t.nalady.join(' ')}
-          data-typ={t.typ === 'film' ? 'film' : t.typ === 'animace' && t.rokDo === undefined ? 'film' : 'serie'}
+          data-typ={jeSerial(t) ? 'serie' : 'film'}
           data-deti={t.deti ? '1' : ''}
           data-must={t.mustSee ? '1' : ''}
           data-cz={/Česk|Slovensk/.test(t.zeme) ? '1' : ''}

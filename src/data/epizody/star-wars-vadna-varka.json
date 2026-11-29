@@ -1,0 +1,350 @@
+{
+ "tmdb": 105971,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2021",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Následky",
+     "original": "Aftermath",
+     "datum": "2021-05-04",
+     "popis": "Klony z Vadné várky po klonových válkách bloudí po měnící se galaxii."
+    },
+    {
+     "c": 2,
+     "nazev": "Cut a zběhové",
+     "original": "Cut and Run",
+     "datum": "2021-05-07",
+     "popis": "Vadná várka navštíví svůj někdejší kontakt."
+    },
+    {
+     "c": 3,
+     "nazev": "Náhrada",
+     "original": "Replacements",
+     "datum": "2021-05-14",
+     "popis": "Vadná várka uvázne na neobydleném měsíci."
+    },
+    {
+     "c": 4,
+     "nazev": "V úzkých",
+     "original": "Cornered",
+     "datum": "2021-05-21",
+     "popis": "Vadná várka se musí protloukat v rychle se měnící galaxii."
+    },
+    {
+     "c": 5,
+     "nazev": "Běsnění",
+     "original": "Rampage",
+     "datum": "2021-05-28",
+     "popis": "Várka přijme nabídku na misi."
+    },
+    {
+     "c": 6,
+     "nazev": "Vyřazení",
+     "original": "Decommissioned",
+     "datum": "2021-06-04",
+     "popis": "Várka se během mise setká s pašeračkami, které mají stejný cíl."
+    },
+    {
+     "c": 7,
+     "nazev": "Jizvy z bitev",
+     "original": "Battle Scars",
+     "datum": "2021-06-11",
+     "popis": "Při cestě na vyřazenou ošetřovnu se Várka střetne s nečekanou hrozbou."
+    },
+    {
+     "c": 8,
+     "nazev": "Shledání",
+     "original": "Reunion",
+     "datum": "2021-06-18",
+     "popis": "Várka je obklíčena v nebezpečném prostředí."
+    },
+    {
+     "c": 9,
+     "nazev": "Ztracená odměna",
+     "original": "Bounty Lost",
+     "datum": "2021-06-25",
+     "popis": "Várka vyráží na záchrannou misi."
+    },
+    {
+     "c": 10,
+     "nazev": "Společná řeč",
+     "original": "Common Ground",
+     "datum": "2021-07-02",
+     "popis": "Várka zažije ideologické prozření."
+    },
+    {
+     "c": 11,
+     "nazev": "Smlouva s ďáblem",
+     "original": "Devil's Deal",
+     "datum": "2021-07-09",
+     "popis": "Když na světě Vnějšího okraje začne bujet povstání, Impérium ho plánuje rozdrtit."
+    },
+    {
+     "c": 12,
+     "nazev": "Záchrana na Rylothu",
+     "original": "Rescue on Ryloth",
+     "datum": "2021-07-16",
+     "popis": "Várka je pověřena nebezpečným úkolem."
+    },
+    {
+     "c": 13,
+     "nazev": "Zamoření",
+     "original": "Infested",
+     "datum": "2021-07-23",
+     "popis": "Várka musí pro záchranu přítelkyně sabotovat gangsterovy obchody."
+    },
+    {
+     "c": 14,
+     "nazev": "Válečný plášť",
+     "original": "War-Mantle",
+     "datum": "2021-07-30",
+     "popis": "Po zachycení záhadného volání o pomoc ho Várka sleduje do tajného zařízení."
+    },
+    {
+     "c": 15,
+     "nazev": "Návrat na Kamino",
+     "original": "Return to Kamino (1)",
+     "datum": "2021-08-06",
+     "popis": "Vadná várka se v napínavém finále ocitá na nečekaném místě. První část."
+    },
+    {
+     "c": 16,
+     "nazev": "Kamino ztraceno",
+     "original": "Kamino Lost (2)",
+     "datum": "2021-08-13",
+     "popis": "Vadná várka se v napínavém finále ocitá na nečekaném místě. Druhá část."
+    }
+   ]
+  },
+  {
+   "cislo": 2,
+   "rok": "2023",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Válečná kořist",
+     "original": "Spoils of War (1)",
+     "datum": "2023-01-04",
+     "popis": "Vadná várka plánuje riskantní loupež."
+    },
+    {
+     "c": 2,
+     "nazev": "Zničeni válkou",
+     "original": "Ruins of War (2)",
+     "datum": "2023-01-04",
+     "popis": "Vadná várka se musí rozhodnout, komu bude věřit při plánování útěku."
+    },
+    {
+     "c": 3,
+     "nazev": "Osamocený klon",
+     "original": "The Solitary Clone",
+     "datum": "2023-01-11",
+     "popis": "Klony bojují proti separatistům."
+    },
+    {
+     "c": 4,
+     "nazev": "Rychleji",
+     "original": "Faster",
+     "datum": "2023-01-18",
+     "popis": "Tým vstoupí do pestrého a nebezpečného světa závodů."
+    },
+    {
+     "c": 5,
+     "nazev": "Pohřbení",
+     "original": "Entombed",
+     "datum": "2023-01-25",
+     "popis": "Várka pátrá po prastarém pokladu a narazí na šokující překvapení."
+    },
+    {
+     "c": 6,
+     "nazev": "Kmen",
+     "original": "Tribe",
+     "datum": "2023-02-01",
+     "popis": "Vadná várka pomáhá novému příteli najít domov."
+    },
+    {
+     "c": 7,
+     "nazev": "Klonové spiknutí",
+     "original": "The Clone Conspiracy (1)",
+     "datum": "2023-02-08",
+     "popis": "Začíná se odhalovat spiknutí."
+    },
+    {
+     "c": 8,
+     "nazev": "Pravda a následky",
+     "original": "Truth & Consequences (2)",
+     "datum": "2023-02-08",
+     "popis": "Várka musí být na riskantní misi velice nenápadná."
+    },
+    {
+     "c": 9,
+     "nazev": "Překonávání",
+     "original": "The Crossing",
+     "datum": "2023-02-15",
+     "popis": "Tým podnikne riskantní misi na nepřátelské planetě."
+    },
+    {
+     "c": 10,
+     "nazev": "Záchrana",
+     "original": "Retrieval",
+     "datum": "2023-02-22",
+     "popis": "Při pokusu o získání ztraceného aktiva musí Várka důvěřovat zloději."
+    },
+    {
+     "c": 11,
+     "nazev": "Metamorfóza",
+     "original": "Metamorphosis",
+     "datum": "2023-03-01",
+     "popis": "Várka objeví záhadnou pohřešovanou loď."
+    },
+    {
+     "c": 12,
+     "nazev": "Základna",
+     "original": "The Outpost",
+     "datum": "2023-03-08",
+     "popis": "Na drsné a nelítostné planetě se objeví nový přítel."
+    },
+    {
+     "c": 13,
+     "nazev": "Pabu",
+     "datum": "2023-03-15",
+     "popis": "Tým se skrývá a najde nové spojence."
+    },
+    {
+     "c": 14,
+     "nazev": "Bod zlomu",
+     "original": "Tipping Point",
+     "datum": "2023-03-22",
+     "popis": "Nová informace zavede naše hrdiny na nebezpečnou misi."
+    },
+    {
+     "c": 15,
+     "nazev": "Summit",
+     "original": "The Summit (1)",
+     "datum": "2023-03-29",
+     "popis": "Infiltrace se ukáže být náročnější, než se zdálo."
+    },
+    {
+     "c": 16,
+     "nazev": "Plán 99",
+     "original": "Plan 99 (2)",
+     "datum": "2023-03-29",
+     "popis": "Hrdinové procházejí zkouškou."
+    }
+   ]
+  },
+  {
+   "cislo": 3,
+   "rok": "2024",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Uvěznění",
+     "original": "Confined",
+     "datum": "2024-02-21",
+     "popis": "Omega se snaží přežívat v imperiálním vězení, ale každodenní rutina není zrovna nejpříjemnější. Volné chvilky tráví se Střelcem, který útěk ze základny již vzdal. Nala Se se snaží vybraným jedincům zvednout počet M-částic v těle a Omega jí u tohoto záhadného projektu asistuje."
+    },
+    {
+     "c": 2,
+     "nazev": "Neznámé stezky",
+     "original": "Paths Unknown",
+     "datum": "2024-02-21",
+     "popis": "Zbytek Vadné Várky se dostane k cenné informaci, kde by se mohl nacházet doktor Hemlock. Informace je sice správná, ale imperiální laboratoř byla bohužel přemístěna. Tým se pokouší zjistit kam a v mezičase narazí na další dva mladé klony, kteří na planetě uvízli."
+    },
+    {
+     "c": 3,
+     "nazev": "Stíny Tantissu",
+     "original": "Shadows of Tantiss",
+     "datum": "2024-02-21",
+     "popis": "Vracíme se na planetu Weyland, kde Nala Se kontaktuje Omegu, ať okamžitě uteče. Pokud se její krevní vzorek dostane do rukou Impéria, bude v nebezpečí. Omega se tak zoufale vydává na útěk, zatímco na planetu dorazí císař Palpatine, který jde osobně dohlédnout na svůj záhadný projekt."
+    },
+    {
+     "c": 4,
+     "nazev": "Jiný přístup",
+     "original": "A Different Approach",
+     "datum": "2024-02-28",
+     "popis": "Omega a Střelec ztroskotají na planetě Lau, která je pod imperiálním dohledem. Oba se snaží vydělat si nějaké kredity v hazardu tak, aby mohli bezpečně planetu opustit. Když ale Omega obere jednoho z imperiálních důstojníků, dostane se se Střelcem a Varčdou do problémů."
+    },
+    {
+     "c": 5,
+     "nazev": "Návrat",
+     "original": "The Return",
+     "datum": "2024-03-06",
+     "popis": "Stará parta se dává opět dohromady, když se k týmu přidává i Echo. Lovec a Střelec se pokusí zamazat staré rány, ale nebude to úplně až tak lehké. Vadná Várka se pokouší odhalit pravou lokalitu Tantissu, k čemuž by mohl dopomoci datapad Naly Se, ale je nutné vyrazit na imperiální základnu."
+    },
+    {
+     "c": 6,
+     "nazev": "Infiltrace",
+     "original": "Infiltration (1)",
+     "datum": "2024-03-13",
+     "popis": "Na planetě Pantora se tajně setkává senátorka Riyo Chuchi s Avim Singhem, aby společně projednali kroky proti Galaktickému Impériu. Jejich rozprava je ale narušena klonovým speciálním vojákem X. Rex oba senátory zachrání a zjistí, po kom dalším tato jednotka pátrá – po Omeze."
+    },
+    {
+     "c": 7,
+     "nazev": "Extrakce",
+     "original": "Extraction (2)",
+     "datum": "2024-03-13",
+     "popis": "Zatímco se Vadná Várka vypořádává se záhadným klonem CX-2, na scénu dorazí komandér Wolffe, který je stále ve službách Impéria. Poprvé od konce Klonových válek se tak setkává Wolffe s Rexem, kteří toho spolu hodně zažili. Jejich konfrontace je tak velice napínavá."
+    },
+    {
+     "c": 8,
+     "nazev": "Nebezpečné teritorium",
+     "original": "Bad Territory",
+     "datum": "2024-03-20",
+     "popis": "Vadná Várka si dělá starost o Omegu. Nejdříve ale musí přijít na to, proč po ni Impérium jde a co vlastně znamenají záhadné M-částice. Tým se vydává za Fennec Shand, která by mohla vědět, oč se jedná. Samozřejmě se cenná informace neobejde bez vedlejší mise a prácičky."
+    },
+    {
+     "c": 9,
+     "nazev": "Zvěstovatelka",
+     "original": "The Harbinger",
+     "datum": "2024-03-27",
+     "popis": "Vadná Várka stále nepřišla na to, co jsou to M-částice, ale zničehonic si je vyhledá jistá Asajj Ventress, která chce otestovat Omegu. Mladou dívku podrobí celkem třem zkouškám, při kterých se chce ujistit, zda by Omega mohla mít dostatečný počet midichlorianů a mít vlohy k Síle."
+    },
+    {
+     "c": 10,
+     "nazev": "Krize identity",
+     "original": "Identity Crisis",
+     "datum": "2024-04-03",
+     "popis": "Emerie Karr si konečně získává důvěru Impéria a Royce Hemlock ji zasvětí do projektu Nekromant. Emerie to bere jako obrovskou poctu, ale brzy začíná litovat. Dozvídá se totiž, že Impérium vězní několik dětských jedinců, které průběžně testuje na počet M-částic."
+    },
+    {
+     "c": 11,
+     "nazev": "Už není návratu",
+     "original": "Point of No Return",
+     "datum": "2024-04-03",
+     "popis": "Speciální klonový voják X dokázal pomocí svých kontaktů vystopovat Omegu a Vadnou Várku. Okamžitě se jí pokusí zajmout. Když se dva členové týmu dostanou do smrtelného nebezpečí, Omega se rozhodne k zoufalému činu – vzdát se Impériu. Střelec to bere jako výzvu."
+    },
+    {
+     "c": 12,
+     "nazev": "Juggernaut",
+     "datum": "2024-04-10",
+     "popis": "Omega se vrací do Mount Tantiss, kde ji doktor Hemlock okamžitě otestuje na počet M-částic. Vadná Várka netuší, jak Omegu najít. Lovec ale přijde se zoufalou myšlenkou na dávno zapomenutého imperiála, která by je mohl do Mount Tantiss dovést. Jenže ten je ve vězení."
+    },
+    {
+     "c": 13,
+     "nazev": "Pomocná ruka",
+     "original": "Into the Breach",
+     "datum": "2024-04-17",
+     "popis": "Omega vymýšlí plán, jak se opět dostat z vězení a pomoci uvězněným dětem. Vadná Várka se od Ramparta dozvídá, jak přesně se dostat na Mount Tantiss. Nebude to ale vůbec jednoduché. Tým se nejdříve musí dostat na orbitální dráhu Coruscantu a tam získat cenné informace."
+    },
+    {
+     "c": 14,
+     "nazev": "Bleskový úder",
+     "original": "Flash Strike",
+     "datum": "2024-04-24",
+     "popis": "Vadná Várka se konečně dostává do Mount Tantiss, jenže Impérium již o nich ví. Omega tuší, že se v základně něco děje, a tak podnikne další kroky k útěku. Tech se setkává s Emerie, u které nachází potřebné sympatie. Rodí se tak spolupráce na záchranu dětí z Mount Tantiss."
+    },
+    {
+     "c": 15,
+     "nazev": "Kavalerie je tady",
+     "original": "The Cavalry Has Arrived",
+     "datum": "2024-05-01",
+     "popis": "Omega a Vadná várka bojují s imperiálními silami za svou svobodu."
+    }
+   ]
+  }
+ ]
+}

@@ -417,6 +417,7 @@ export const filmy: Titul[] = [
     zeme: 'USA',
     tvurce: 'Lana a Lilly Wachowski',
     delka: '136 min',
+    fransiza: 'matrix',
     subzanry: ['kyberpunk', 'umela-inteligence'],
     nalady: ['akce', 'mozek'],
     mustSee: true,

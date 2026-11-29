@@ -1,4 +1,7 @@
 {
+  "1984": {
+    "tmdb": "movie/9314"
+  },
   "babylon-5": {
     "tmdb": "tv/3137",
     "wiki": "en:Babylon 5 season 1"
@@ -110,5 +113,38 @@
   },
   "chobotnice-z-ii-patra": {
     "tmdb": "movie/573076"
+  },
+  "zabil-jsem-einsteina-panove": {
+    "tmdb": "movie/61127"
+  },
+  "tajemstvi-oceloveho-mesta": {
+    "tmdb": "movie/72491"
+  },
+  "kapitan-harlock": {
+    "tmdb": "tv/31714"
+  },
+  "legenda-o-galaktickych-hrdinech": {
+    "tmdb": "tv/27660"
+  },
+  "pritazlivost": {
+    "tmdb": "movie/401513"
+  },
+  "svet-na-drate": {
+    "tmdb": "tv/86449"
+  },
+  "kingsajz": {
+    "tmdb": "movie/36391"
+  },
+  "dopisy-mrtveho-muze": {
+    "tmdb": "movie/73920"
+  },
+  "pripad-pro-zacinajiciho-kata": {
+    "tmdb": "movie/212761"
+  },
+  "adela-jeste-nevecerela": {
+    "tmdb": "movie/20087"
+  },
+  "navstevnice-z-budoucnosti": {
+    "tmdb": "tv/5904"
   }
 }

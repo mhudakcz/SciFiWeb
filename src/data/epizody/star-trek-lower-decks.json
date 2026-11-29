@@ -1,0 +1,413 @@
+{
+ "tmdb": 85948,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2020",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Druhý kontakt",
+     "original": "Second Contact",
+     "datum": "2020-08-06",
+     "popis": "Praporčík Tendi má za sebou první den práce na USS Cerritos Hvězdné flotily, kde se setkává s dalšími členy podpůrné posádky. Boimler je pověřen tajným speciálním úkolem. Rutherford se pokouší udržet svůj seznamovací život nedotčený, zatímco loď zasáhne katastrofa."
+    },
+    {
+     "c": 2,
+     "nazev": "Vyslanci",
+     "original": "Envoys",
+     "datum": "2020-08-13",
+     "popis": "Praporčíci Boimler a Mariner se vydávají na misi raketoplánu do klingonské základny, zatímco praporčík Tendi a Rutherford spolu tráví čas na USS Cerritos."
+    },
+    {
+     "c": 3,
+     "nazev": "Časný edikt",
+     "original": "Temporal Edict",
+     "datum": "2020-08-20",
+     "popis": "Nový pracovní protokol eliminující „dobu vyrovnávací paměti“ způsobil, že posádka v dolních palubách je neklidná, když se snaží držet krok s jejich napjatými plány. Vzájemný nedostatek respektu mezi praporčíkem Marinerem a velitelem Ransomem vyvstane během mise na dálku."
+    },
+    {
+     "c": 4,
+     "nazev": "Vlhká nádoba",
+     "original": "Moist Vessel",
+     "datum": "2020-08-27",
+     "popis": "Kapitán Freeman hledá maximální odplatu poté, co ji Mariner očividně nerespektuje před posádkou. Tendi, který to myslí dobře, omylem zkazí poručíkovu snahu o duchovní vzestup a pokusí se to napravit."
+    },
+    {
+     "c": 5,
+     "nazev": "Amorův bludný šíp",
+     "original": "Cupid's Errant Arrow",
+     "datum": "2020-09-03",
+     "popis": "Praporčík Boimler vítá svou přítelkyni Barb na USS Cerritos, což je k velkému zděšení praporčíka-zatímco praporčíci Ruthford a Tendi mají závist hvězdné lodi, když se Cerritos setkává s pokročilejším USS Vancouver."
+    },
+    {
+     "c": 6,
+     "nazev": "Terminální provokace",
+     "original": "Terminal Provocations",
+     "datum": "2020-09-10",
+     "popis": "Milý, ale trapný praporčík Fletcher ztěžuje Marinerovi a Boimlerovi práci. Rutherford seznámí Tendi s tréninkovým programem simulátoru, který vytvořil."
+    },
+    {
+     "c": 7,
+     "nazev": "Mnoho povyku o Boimlerovi",
+     "original": "Much Ado About Boimler",
+     "datum": "2020-09-17",
+     "popis": "Mariner se snaží zapůsobit na svou nejlepší kamarádku z Akademie Hvězdné flotily, která je nyní hostujícím kapitánem. Boimler je poslán na lékařskou loď Hvězdné flotily poté, co ho nehoda transportéru vyřadila „mimo fázi“."
+    },
+    {
+     "c": 8,
+     "nazev": "Veritas",
+     "datum": "2020-09-24",
+     "popis": "Mariner, Boimler, Tendi a Rutherford jsou zaskočeni, když je mimozemšťané donutí svědčit o sérii zdánlivě nesouvisejících událostí."
+    },
+    {
+     "c": 9,
+     "nazev": "Krizový bod",
+     "original": "Crisis Point",
+     "datum": "2020-10-01",
+     "popis": "Mariner znovu použije Boimlerův simulátorový program, aby se obsadila do role padoucha ve filmu ve stylu Dolních palub."
+    },
+    {
+     "c": 10,
+     "nazev": "Žádné malé díly",
+     "original": "No Small Parts",
+     "datum": "2020-10-08",
+     "popis": "USS Cerritos narazí na známého nepřítele. Tendi pomáhá bojujícímu rekrutovi najít její půdu pod nohama."
+    }
+   ]
+  },
+  {
+   "cislo": 2,
+   "rok": "2021",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Podivné energie",
+     "original": "Strange Energies",
+     "datum": "2021-08-12",
+     "popis": "Přibližně tři měsíce po událostech z finále první sezóny je USS Cerritos vyslána na misi, kde skončí ve sci-fi události, jejímž výsledkem je „podivná energie“, kterou velitel Ransom neúmyslně absorbuje."
+    },
+    {
+     "c": 2,
+     "nazev": "Kayshon, jeho oči otevřené",
+     "original": "Kayshon, His Eyes Open",
+     "datum": "2021-08-19",
+     "popis": "Naši nižší paluba mají potíže s návazností na praporčíka Jeta Manhavera, kterému byly přiděleny Boimlerovy lůžka a směny. Mezitím nahlédneme do Boimlerova života na USS Titan, který je intenzivnější, než si myslel, že bude."
+    },
+    {
+     "c": 3,
+     "nazev": "Vždy budeme mít Toma Parise",
+     "original": "We'll Always Have Tom Paris",
+     "datum": "2021-08-26",
+     "popis": "Tendi, který dostal od Dr. T'Any zvláštní úkol, požádá o pomoc Marinera. Na USS Cerritos je Rutherford pohlcen záhadou posádky mostu."
+    },
+    {
+     "c": 4,
+     "nazev": "Mugato, Gumato",
+     "datum": "2021-09-02",
+     "popis": "USS Cerritos je vyslána na planetu, aby prozkoumala nevysvětlitelné pozorování nebezpečného Mugata."
+    },
+    {
+     "c": 5,
+     "nazev": "Rozpaky Dooplerů",
+     "original": "An Embarrassment of Dooplers",
+     "datum": "2021-09-09",
+     "popis": "Mariner a Boimler se snaží vystopovat místo konání legendární party Hvězdné flotily, zatímco posádka můstku jedná s nejistým mimozemským diplomatem."
+    },
+    {
+     "c": 6,
+     "nazev": "Obrovský špion",
+     "original": "The Spy Humongous",
+     "datum": "2021-09-16",
+     "popis": "Den konsolidace anomálií na USS Cerritos zanechává v Lower Deckers smíšené emoce. Kapitán Freeman se pokouší vyjednat mír na domovském světě Pakledů."
+    },
+    {
+     "c": 7,
+     "nazev": "Kde leží příjemné fontány",
+     "original": "Where Pleasant Fountains Lie",
+     "datum": "2021-09-23",
+     "popis": "Mariner a Boimler uvízli na neobydlené planetě s vnímajícím počítačem. Na Cerritosu musí poručík Billups prokázat své technické schopnosti starému protivníkovi."
+    },
+    {
+     "c": 8,
+     "nazev": "Já, Excretus",
+     "original": "I, Excretus",
+     "datum": "2021-09-30",
+     "popis": "Na USS Cerritos přijíždí konzultant, aby provedl cvičení, která vyžadují, aby si podpalubí a posádka mostu vyměnili povinnosti."
+    },
+    {
+     "c": 9,
+     "nazev": "Wej Duj",
+     "original": "wej Duj",
+     "datum": "2021-10-07",
+     "popis": "Boimler se snaží najít přítele z můstku, zatímco posádka USS Cerritos má volný čas během dlouhé warpové cesty."
+    },
+    {
+     "c": 10,
+     "nazev": "První první kontakt",
+     "original": "First First Contact",
+     "datum": "2021-10-14",
+     "popis": "Ve finále druhé sezóny má USS Cerritos za úkol pomoci jiné hvězdné lodi třídy na misi prvního kontaktu."
+    }
+   ]
+  },
+  {
+   "cislo": 3,
+   "rok": "2022",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "1. epizoda",
+     "original": "Grounded",
+     "datum": "2022-08-25",
+     "popis": "Mariner enlists her friends on a rogue mission to exonerate her mother, as Captain Freeman faces a military tribunal for the destruction of Pakled Planet.",
+     "jazyk": "en"
+    },
+    {
+     "c": 2,
+     "nazev": "2. epizoda",
+     "original": "The Least Dangerous Game",
+     "datum": "2022-09-01",
+     "popis": "On a tropical paradise planet, Mariner questions Commander Ransom on how he structures his away team. Boimler makes a bold career decision.",
+     "jazyk": "en"
+    },
+    {
+     "c": 3,
+     "nazev": "3. epizoda",
+     "original": "Mining the Mind's Mines",
+     "datum": "2022-09-08",
+     "popis": "On a remote science outpost, stone orbs are bringing fantasies to life. Tendi starts her first day as a Senior Science Officer Trainee.",
+     "jazyk": "en"
+    },
+    {
+     "c": 4,
+     "nazev": "4. epizoda",
+     "original": "Room for Growth",
+     "datum": "2022-09-15",
+     "popis": "Mariner, Boimler and Tendi clash with their arch-rivals: Delta Shift. The Cerritos engineers go on mandatory relaxation leave.",
+     "jazyk": "en"
+    },
+    {
+     "c": 5,
+     "nazev": "5. epizoda",
+     "original": "Reflections",
+     "datum": "2022-09-22",
+     "popis": "Mariner and Boimler work the Starfleet recruitment booth at an alien job fair, Rutherford challenges himself.",
+     "jazyk": "en"
+    },
+    {
+     "c": 6,
+     "nazev": "6. epizoda",
+     "original": "Hear All, Trust Nothing",
+     "datum": "2022-09-29",
+     "popis": "The Cerritos crew unexpectedly spends a day on Deep Space Nine.",
+     "jazyk": "en"
+    },
+    {
+     "c": 7,
+     "nazev": "7. epizoda",
+     "original": "A Mathematically Perfect Redemption",
+     "datum": "2022-10-06",
+     "popis": "A wayward Starfleet ensign struggles to find a path to redemption.",
+     "jazyk": "en"
+    },
+    {
+     "c": 8,
+     "nazev": "8. epizoda",
+     "original": "Crisis Point 2: Paradoxus",
+     "datum": "2022-10-13",
+     "popis": "Boimler's holodeck movie sequel tries to live up to the original.",
+     "jazyk": "en"
+    },
+    {
+     "c": 9,
+     "nazev": "9. epizoda",
+     "original": "Trusted Sources",
+     "datum": "2022-10-20",
+     "popis": "A visiting reporter on the Cerritos puts Captain Freeman on edge.",
+     "jazyk": "en"
+    },
+    {
+     "c": 10,
+     "nazev": "10. epizoda",
+     "original": "The Stars at Night",
+     "datum": "2022-10-27",
+     "popis": "The Cerritos crew must prove their worth in a mission race.",
+     "jazyk": "en"
+    }
+   ]
+  },
+  {
+   "cislo": 4,
+   "rok": "2023",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "1. epizoda",
+     "original": "Twovix",
+     "datum": "2023-09-07",
+     "popis": "The Cerritos ensigns must assist a caretaker on the voyage of a historically significant starship.",
+     "jazyk": "en"
+    },
+    {
+     "c": 2,
+     "nazev": "2. epizoda",
+     "original": "I Have No Bones Yet I Must Flee",
+     "datum": "2023-09-07",
+     "popis": "Mariner tries to get demoted, Rutherford tries to get promoted, and Boimler makes a big move.",
+     "jazyk": "en"
+    },
+    {
+     "c": 3,
+     "nazev": "3. epizoda",
+     "original": "In the Cradle of Vexilon",
+     "datum": "2023-09-14",
+     "popis": "Boimler leads his first away mission on an alien megastructure.",
+     "jazyk": "en"
+    },
+    {
+     "c": 4,
+     "nazev": "4. epizoda",
+     "original": "Something Borrowed, Something Green",
+     "datum": "2023-09-21",
+     "popis": "Tendi is summoned back to Orion for a wedding.",
+     "jazyk": "en"
+    },
+    {
+     "c": 5,
+     "nazev": "5. epizoda",
+     "original": "Empathalogical Fallacies",
+     "datum": "2023-09-28",
+     "popis": "A trio of Betazoids cause chaos on the Cerritos.",
+     "jazyk": "en"
+    },
+    {
+     "c": 6,
+     "nazev": "6. epizoda",
+     "original": "Parth Ferengi's Heart Place",
+     "datum": "2023-10-05",
+     "popis": "The Cerritos visits the Ferengi homeworld.",
+     "jazyk": "en"
+    },
+    {
+     "c": 7,
+     "nazev": "7. epizoda",
+     "original": "A Few Badgeys More",
+     "datum": "2023-10-12",
+     "popis": "Three computerized villains return to cause problems for the Cerritos crew.",
+     "jazyk": "en"
+    },
+    {
+     "c": 8,
+     "nazev": "8. epizoda",
+     "original": "Caves",
+     "datum": "2023-10-19",
+     "popis": "The Lower Deckers go on a classic cave mission.",
+     "jazyk": "en"
+    },
+    {
+     "c": 9,
+     "nazev": "9. epizoda",
+     "original": "The Inner Fight (1)",
+     "datum": "2023-10-26",
+     "popis": "Captain Freeman assigns the Lower Deckers an overly safe mission to try and keep a self-destructive Mariner out of danger.",
+     "jazyk": "en"
+    },
+    {
+     "c": 10,
+     "nazev": "10. epizoda",
+     "original": "Old Friends, New Planets (2)",
+     "datum": "2023-11-02",
+     "popis": "Mariner faces her past.",
+     "jazyk": "en"
+    }
+   ]
+  },
+  {
+   "cislo": 5,
+   "rok": "2024",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "1. epizoda",
+     "original": "Dos Cerritos",
+     "datum": "2024-10-24",
+     "popis": "A spatial anomaly forces the Cerritos crew to face their own faces. Tendi pirates.",
+     "jazyk": "en"
+    },
+    {
+     "c": 2,
+     "nazev": "2. epizoda",
+     "original": "Shades of Green",
+     "datum": "2024-10-24",
+     "popis": "Tendi races to stop a conflict while Boimler & Mariner race to stop capitalists.",
+     "jazyk": "en"
+    },
+    {
+     "c": 3,
+     "nazev": "3. epizoda",
+     "original": "The Best Exotic Nanite Hotel",
+     "datum": "2024-10-31",
+     "popis": "The Lower Deckers hunt nanites on a resort...in space?!",
+     "jazyk": "en"
+    },
+    {
+     "c": 4,
+     "nazev": "4. epizoda",
+     "original": "A Farewell to Farms",
+     "datum": "2024-11-07",
+     "popis": "Dr. Migleemo cooks up some hot dishes while Mariner prefers hers served cold.",
+     "jazyk": "en"
+    },
+    {
+     "c": 5,
+     "nazev": "5. epizoda",
+     "original": "Starbase 80?!",
+     "datum": "2024-11-14",
+     "popis": "Ransom uses too much disinfectant gel while Mariner gets paranoid about curses.",
+     "jazyk": "en"
+    },
+    {
+     "c": 6,
+     "nazev": "6. epizoda",
+     "original": "Of Gods and Angles",
+     "datum": "2024-11-21",
+     "popis": "Mariner teams up with a troubled ensign while the Cerritos hosts peace talks between civilizations.",
+     "jazyk": "en"
+    },
+    {
+     "c": 7,
+     "nazev": "7. epizoda",
+     "original": "Fully Dilated",
+     "datum": "2024-11-28",
+     "popis": "It's a pre-warp society undercover Girls Trip!",
+     "jazyk": "en"
+    },
+    {
+     "c": 8,
+     "nazev": "8. epizoda",
+     "original": "Upper Decks",
+     "datum": "2024-12-05",
+     "popis": "The Lower Deckers have a pumpkin carving party.",
+     "jazyk": "en"
+    },
+    {
+     "c": 9,
+     "nazev": "9. epizoda",
+     "original": "Fissure Quest (1)",
+     "datum": "2024-12-12",
+     "popis": "Fissures must be closed before they get inflamed.",
+     "jazyk": "en"
+    },
+    {
+     "c": 10,
+     "nazev": "10. epizoda",
+     "original": "The New Next Generation (2)",
+     "datum": "2024-12-19",
+     "popis": "Season finale where lots of wild stuff happens!",
+     "jazyk": "en"
+    }
+   ]
+  }
+ ]
+}

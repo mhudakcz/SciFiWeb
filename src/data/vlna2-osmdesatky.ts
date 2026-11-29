@@ -286,6 +286,7 @@ export const vlna2Osmdesatky: Titul[] = [
     zeme: 'USA / Francie',
     tvurce: 'Roland Emmerich',
     delka: '116 min',
+    fransiza: 'hvezdna-brana',
     subzanry: ['space-opera', 'prvni-kontakt'],
     nalady: ['akce', 'epos'],
     perex: 'Prstenec nalezený v Gíze otevře cestu na planetu, kde vládne mimozemský bůh Ra.',

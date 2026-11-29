@@ -1,0 +1,158 @@
+{
+ "tmdb": 501,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "1978",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Sága hvězdného světa",
+     "original": "Saga of a Star World",
+     "datum": "1978-09-17",
+     "popis": "Vesmírná flotila vedená poslední bitevní lodí pokračuje ve své velkolepé výpravě, aby našla Zemi. Apollo a Boomer objeví otrávené zásoby jídla, které by mohly vést k hromadnému hladovění. Adama se dozvídá, že polovina flotily má proti jeho vůli povolení navštívit jinou planetu."
+    },
+    {
+     "c": 2,
+     "nazev": "Ztracená planeta Bohů, část 1",
+     "original": "Lost Planet of the Gods (1)",
+     "datum": "1978-09-24",
+     "popis": "Při útěku před útokem Cylonů míří Galactica do nekonečné magnetické prázdnoty."
+    },
+    {
+     "c": 3,
+     "nazev": "Ztracená planeta Bohů, část 2",
+     "original": "Lost Planet of the Gods (2)",
+     "datum": "1978-10-01",
+     "popis": "Adama vede flotilu na planetu Kobol v naději, že najde stopy k poloze Země."
+    },
+    {
+     "c": 4,
+     "nazev": "Ztracený válečník",
+     "original": "The Lost Warrior",
+     "datum": "1978-10-08",
+     "popis": "Apollo ztroskotá na odlehlé planetě, kde pomáhá místním čelit bezohlednému realitnímu magnátovi."
+    },
+    {
+     "c": 5,
+     "nazev": "Dlouhá hlídka",
+     "original": "The Long Patrol",
+     "datum": "1978-10-15",
+     "popis": "Test vesmírné lodi se zvrtne a poručík Starbuck se ocitne na záhadné vězeňské planetě."
+    },
+    {
+     "c": 6,
+     "nazev": "Dělo na ledové planetě Nula, část 1",
+     "original": "The Gun on Ice Planet Zero (1)",
+     "datum": "1978-10-22",
+     "popis": "Galactica se ocitá v bitvě mezi znepřátelenými frakcemi Cylonů, které jsou vyzbrojeny k vyhlazení."
+    },
+    {
+     "c": 7,
+     "nazev": "Dělo na ledové planetě Nula, část 2",
+     "original": "The Gun on Ice Planet Zero (2)",
+     "datum": "1978-10-29",
+     "popis": "Apollo a Starbuck vedou skupinu vězňů na nebezpečnou misi s cílem zničit dělo."
+    },
+    {
+     "c": 8,
+     "nazev": "Pozoruhodní válečníci",
+     "original": "The Magnificent Warriors",
+     "datum": "1978-11-12",
+     "popis": "Kapitán Adama uzavře dohodu, že zachrání flotilu před vyhladověním, a Starbuck prohrává sázku."
+    },
+    {
+     "c": 9,
+     "nazev": "Mladí páni",
+     "original": "The Young Lords",
+     "datum": "1978-11-19",
+     "popis": "Starbuck se po ztroskotání na planetě Trillion zaplete do politické výměny vězňů."
+    },
+    {
+     "c": 10,
+     "nazev": "Živoucí legenda, část 1",
+     "original": "The Living Legend (1)",
+     "datum": "1978-11-26",
+     "popis": "Další kapitán posedlý přímým útokem na Cylony riskuje bezpečnost lidstva."
+    },
+    {
+     "c": 11,
+     "nazev": "Živoucí legenda, část 2",
+     "original": "The Living Legend (2)",
+     "datum": "1978-12-03",
+     "popis": "Adama se v obklíčení cylonských válečných lodí neochotně připojuje ke Cainovu zoufalému a překvapivému útoku."
+    },
+    {
+     "c": 12,
+     "nazev": "Oheň v kosmu",
+     "original": "Fire in Space",
+     "datum": "1978-12-17",
+     "popis": "Těžce zraněný Adama s posádkou se musí na palubě Galactiky vypořádat se zuřícím požárem."
+    },
+    {
+     "c": 13,
+     "nazev": "Válka bohů, část 1",
+     "original": "War of the Gods (1)",
+     "datum": "1979-01-14",
+     "popis": "K posádce Galactiky se připojí nová osoba se záhadnými schopnostmi a lákavými sliby."
+    },
+    {
+     "c": 14,
+     "nazev": "Válka bohů, část 2",
+     "original": "War of the Gods (2)",
+     "datum": "1979-01-21",
+     "popis": "Tajemný cizinec splní posádce tři zázračná přání výměnou za spojenectví."
+    },
+    {
+     "c": 15,
+     "nazev": "Muž devíti životů",
+     "original": "The Man with Nine Lives",
+     "datum": "1979-01-28",
+     "popis": "Starbuck musí zachránit muže, o němž se domnívá, že může být jeho dávno ztracený otec, před smrtícími pronásledovateli."
+    },
+    {
+     "c": 16,
+     "nazev": "Vražda na Rising Star",
+     "original": "Murder on the Rising Star",
+     "datum": "1979-02-18",
+     "popis": "Apollo odhalí vyděračskou operaci a smrtící zradu namířenou proti němu a Starbuckovi."
+    },
+    {
+     "c": 17,
+     "nazev": "Pozdravy ze Země",
+     "original": "Greetings from Earth",
+     "datum": "1979-02-25",
+     "popis": "Apollo a Starbuck zachytí signál zastaralé lodi, která může mít vazbu na Zemi."
+    },
+    {
+     "c": 18,
+     "nazev": "Baltarův útěk",
+     "original": "Baltar's Escape",
+     "datum": "1979-03-11",
+     "popis": "Posádka bojuje o přežití poté, co Baltar vyvolá smrtící vězeňskou vzpouru proti Galactice."
+    },
+    {
+     "c": 19,
+     "nazev": "Experiment Terra",
+     "original": "Experiment in Terra",
+     "datum": "1979-03-18",
+     "popis": "Nebeská bytost si najímá Apolla, aby zachránil planetu Terra před jaderným zničením."
+    },
+    {
+     "c": 20,
+     "nazev": "Převzetí Celestru",
+     "original": "Take the Celestra",
+     "datum": "1979-04-01",
+     "popis": "Starbuck žádá Apolla o pomoc při osobní misi, která se změní ve smrtící boj."
+    },
+    {
+     "c": 21,
+     "nazev": "Ruka Boží",
+     "original": "The Hand of God",
+     "datum": "1979-04-29",
+     "popis": "Apollo a Starbuck jsou unaveni věčným prcháním, a proto vedou posádku v boji na život a na smrt proti Cylonům."
+    }
+   ]
+  }
+ ]
+}

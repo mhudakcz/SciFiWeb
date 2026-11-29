@@ -6,6 +6,14 @@ import { vlna2Klasiky } from './vlna2-klasiky';
 import { vlna2Osmdesatky } from './vlna2-osmdesatky';
 import { vlna2Moderni } from './vlna2-moderni';
 import { vlna2Serialy } from './vlna2-serialy';
+import { vlna3Klasiky } from './vlna3-klasiky';
+import { vlna3Devadesatky } from './vlna3-devadesatky';
+import { vlna3Moderni } from './vlna3-moderni';
+import { vlna3Svet } from './vlna3-svet';
+import { vlna3Fransizy } from './vlna3-fransizy';
+import { vlna3Serialy } from './vlna3-serialy';
+import { vlna4EvropaSerialy } from './vlna4-evropa-serialy';
+import { vlna4EvropaFilmy } from './vlna4-evropa-filmy';
 import { subzanry, subzanrBySlug } from './subzanry';
 import { fransizy, fransizaBySlug } from './fransizy';
 import type { Nalada, Titul, Typ } from './types';
@@ -22,6 +30,14 @@ export const tituly: Titul[] = [
   ...vlna2Osmdesatky,
   ...vlna2Moderni,
   ...vlna2Serialy,
+  ...vlna3Klasiky,
+  ...vlna3Devadesatky,
+  ...vlna3Moderni,
+  ...vlna3Svet,
+  ...vlna3Fransizy,
+  ...vlna3Serialy,
+  ...vlna4EvropaSerialy,
+  ...vlna4EvropaFilmy,
 ].sort(
   (a, b) => a.rok - b.rok || a.nazev.localeCompare(b.nazev, 'cs'),
 );
@@ -72,6 +88,15 @@ export const rokyTitulu = (t: Titul) => {
 };
 
 export const dekada = (t: Titul) => Math.floor(t.rok / 10) * 10;
+
+/** Seriál = hraný seriál, miniseriál nebo animovaný seriál (animovaný film nemá rokDo). */
+export const jeSerial = (t: Titul) => t.typ === 'serial' || t.typ === 'mini' || (t.typ === 'animace' && t.rokDo !== undefined);
+
+/** Popisek typu, který rozliší animovaný film od animovaného seriálu. */
+export const typTitulu = (t: Titul) =>
+  t.typ === 'animace' ? (jeSerial(t) ? 'Animovaný seriál' : 'Animovaný film') : typy[t.typ].nazev;
+
+export const zkratkaTypu = (t: Titul) => (t.typ === 'animace' ? (jeSerial(t) ? 'ANIM · TV' : 'ANIM') : typy[t.typ].zkratka);
 
 /** Deterministický pseudonáhodný generátor ze slugu – plakáty vypadají pokaždé stejně. */
 export function hashSlug(s: string) {

@@ -1,6 +1,7 @@
 ---
 import Poster from './Poster.astro';
-import { dekada, eraTitulu, jeCeskoslovensky, rokyTitulu, subzanrBySlug, typy } from '../data';
+import { dekada, eraTitulu, jeCeskoslovensky, jeSerial, rokyTitulu, subzanrBySlug, typTitulu } from '../data';
+import { pruvodci } from '../data/epizody';
 import type { Titul } from '../data';
 
 interface Props {
@@ -15,6 +16,7 @@ const { titul } = Astro.props;
   href={`/tituly/${titul.slug}/`}
   data-nazev={`${titul.nazev} ${titul.original ?? ''} ${titul.tvurce}`.toLowerCase()}
   data-typ={titul.typ}
+  data-druh={jeSerial(titul) ? 'serial' : 'film'}
   data-sub={titul.subzanry.join(' ')}
   data-dekada={dekada(titul)}
   data-era={eraTitulu(titul).slug}
@@ -27,8 +29,9 @@ const { titul } = Astro.props;
   <div class="meta">
     <h3>{titul.nazev}</h3>
     <p>
-      {rokyTitulu(titul)} · {typy[titul.typ].nazev}
+      {rokyTitulu(titul)} · {typTitulu(titul)}
       {titul.mustSee && <span class="must" title="Musíte vidět">★</span>}
+      {pruvodci[titul.slug] && <span class="eps" title="Má průvodce epizodami">📺</span>}
     </p>
     <p class="sub">{subzanrBySlug[titul.subzanry[0]].nazev}</p>
   </div>
@@ -74,6 +77,10 @@ const { titul } = Astro.props;
     font-size: 12px;
     color: var(--dim);
     margin-top: 0;
+  }
+
+  .eps {
+    margin-left: 4px;
   }
 
   .must {

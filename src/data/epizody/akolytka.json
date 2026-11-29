@@ -1,0 +1,67 @@
+{
+ "tmdb": 114479,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2024",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Ztracená / Nalezená",
+     "original": "Lost / Found",
+     "datum": "2024-06-04",
+     "popis": "Jediové dostihnou hlavní podezřelou z šokujícího zločinu."
+    },
+    {
+     "c": 2,
+     "nazev": "Pomsta / Spravedlnost",
+     "original": "Revenge / Justice",
+     "datum": "2024-06-04",
+     "popis": "Vražedkyně opětovně zaútočí na odlehlé planetě. Jediové se ji pokusí zatknout."
+    },
+    {
+     "c": 3,
+     "nazev": "Osud",
+     "original": "Destiny",
+     "datum": "2024-06-11",
+     "popis": "Na tajemné planetě začne tajemným rituálem tragická cesta dvou sester."
+    },
+    {
+     "c": 4,
+     "nazev": "Den",
+     "original": "Day",
+     "datum": "2024-06-18",
+     "popis": "Jediové spěchají na pralesní planetu, aby podezřelou zatkli, než opět zaútočí."
+    },
+    {
+     "c": 5,
+     "nazev": "Noc",
+     "original": "Night",
+     "datum": "2024-06-25",
+     "popis": "Jediové musí v džungli čelit vzrůstající temnotě."
+    },
+    {
+     "c": 6,
+     "nazev": "Učit / Kazit",
+     "original": "Teach / Corrupt",
+     "datum": "2024-07-02",
+     "popis": "Na odlehlém ostrově je třeba vyřešit osudové otázky identity."
+    },
+    {
+     "c": 7,
+     "nazev": "Volba",
+     "original": "Choice",
+     "datum": "2024-07-09",
+     "popis": "Hořká pravda je odhalena."
+    },
+    {
+     "c": 8,
+     "nazev": "Akolytka",
+     "original": "The Acolyte",
+     "datum": "2024-07-16",
+     "popis": "Z konfrontace vzejde nejistá budoucnost."
+    }
+   ]
+  }
+ ]
+}

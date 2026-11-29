@@ -1,0 +1,53 @@
+{
+ "tmdb": 92830,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2022",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "ČÁST I",
+     "original": "Part I",
+     "datum": "2022-05-26",
+     "popis": "Obi-Wan Kenobi žije skromně na pouštní planetě Tatooine. A přestože jako přeživší Jedi čelí nesmírnému nebezpečí ze strany vládnoucího Impéria, je nucen opustit svůj úkryt."
+    },
+    {
+     "c": 2,
+     "nazev": "ČÁST II",
+     "original": "Part II",
+     "datum": "2022-05-26",
+     "popis": "Obi-Wan Kenobi se ocitá na zločineckém světě plném špíny a neřesti."
+    },
+    {
+     "c": 3,
+     "nazev": "ČÁST III",
+     "original": "Part III",
+     "datum": "2022-06-01",
+     "popis": "Obi-Wan Kenobi pátrá po spojencích, čímž však vzbudí pozornost Impéria, které začne ohrožovat místní populaci."
+    },
+    {
+     "c": 4,
+     "nazev": "ČÁST IV",
+     "original": "Part IV",
+     "datum": "2022-06-08",
+     "popis": "Obi-Wan Kenobi plánuje odvážnou misi na nepřátelském území."
+    },
+    {
+     "c": 5,
+     "nazev": "ČÁST V",
+     "original": "Part V",
+     "datum": "2022-06-15",
+     "popis": "Obi-Wan Kenobi plánuje další kroky, zatímco se ho snaží zlovolné Impérium vylákat."
+    },
+    {
+     "c": 6,
+     "nazev": "ČÁST VI",
+     "original": "Part VI",
+     "datum": "2022-06-22",
+     "popis": "Akcí nabité finále seriálu."
+    }
+   ]
+  }
+ ]
+}

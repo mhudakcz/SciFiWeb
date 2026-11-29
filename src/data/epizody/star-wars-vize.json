@@ -1,0 +1,209 @@
+{
+ "tmdb": 114478,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2021",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Souboj",
+     "original": "The Duel",
+     "datum": "2021-09-22",
+     "popis": "Záhadný cizinec na cestách se rozhodne bránit vesnici obsazenou otrhanými bandity. Při boji s nimi odhalí ohromující skutečnosti o své minulosti."
+    },
+    {
+     "c": 2,
+     "nazev": "Tatooinská rapsodie",
+     "original": "Tatooine Rhapsody",
+     "datum": "2021-09-22",
+     "popis": "Nesourodá kapela s velkými sny se musí spojit, aby zachránila svého člena ze spárů Jabby Hutta a Boby Fetta."
+    },
+    {
+     "c": 3,
+     "nazev": "Dvojčata",
+     "original": "The Twins",
+     "datum": "2021-09-22",
+     "popis": "Bratr a sestra, dvojčata narozená do temné strany Síly se střetnou na palubě obřího hvězdného destruktoru poté, co jeden z nich ukradne mocnou zbraň. Během epického boje pak musí učinit rozhodnutí, která navždy změní jejich osudy."
+    },
+    {
+     "c": 4,
+     "nazev": "Vesnická nevěsta",
+     "original": "The Village Bride",
+     "datum": "2021-09-22",
+     "popis": "Jedi na útěku pozve starý přítel, aby sledovala zvláštní, avšak nádherné zvyky odlehlé vesnice v předvečer velké svatby. Když se pak tato Jedi dozví, že je mír ohrožen místním krutým vojevůdcem, musí se rozhodnout."
+    },
+    {
+     "c": 5,
+     "nazev": "Devátá Jedi",
+     "original": "The Ninth Jedi",
+     "datum": "2021-09-22",
+     "popis": "Dceru legendárního mečíře pronásledují temné síly, když putuje nehostinnou krajinou s velmi důležitou zásilkou - novými světelnými meči pro různorodou skupinu válečníků, kteří jsou údajně Jediové."
+    },
+    {
+     "c": 6,
+     "nazev": "T0-B1",
+     "datum": "2021-09-22",
+     "popis": "Kybernetický chlapec, který sní o tom, že se jednoho dne stane hrdinným Jediem, odhalí tajemství o minulosti svého tvůrce, což ohrozí jejich doposud klidný život."
+    },
+    {
+     "c": 7,
+     "nazev": "Stařec",
+     "original": "The Elder",
+     "datum": "2021-09-22",
+     "popis": "Pacifistický Jedi a jeho neposedný padawan pronásledují temnou entitu do malé vesnice na planetě Vnějšího okraje. Společně odhalí děsivou pravdu a musí se utkat se starcem, který je mocnější,  než si představovali."
+    },
+    {
+     "c": 8,
+     "nazev": "Lop a Ochō",
+     "original": "Lop & Ochō",
+     "datum": "2021-09-22",
+     "popis": "Mocný patriarcha se střetne se svou nejstarší dcerou v hádce o tom, jak naložit s rozpínavým Impériem. Adoptovaná mladší dcera, která se ocitne uprostřed tohoto konfliktu, si pak musí zvolit stranu."
+    },
+    {
+     "c": 9,
+     "nazev": "Akakiri",
+     "datum": "2021-09-22",
+     "popis": "Jedi se vrací ke své zapovězené lásce, aby jí pomohl bránit její království před sithskou šógunkou. Sužován neodbytnými vizemi Jedi zjistí, že jeho osud může být jiný, než si myslel."
+    }
+   ]
+  },
+  {
+   "cislo": 2,
+   "rok": "2023",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Sith",
+     "datum": "2023-05-04",
+     "popis": "Bývalá sithská učednice vede poklidný, ale izolovaný život. Minulost ji však dožene, když ji najde bývalý mistr."
+    },
+    {
+     "c": 2,
+     "nazev": "Vřeštilina strž",
+     "original": "Screecher's Reach",
+     "datum": "2023-05-04",
+     "popis": "Mladá dívka, která hledá vysvobození z života v zemědělském chudobinci, objeví s přáteli legendární strašidelnou jeskyni. Temné vábení jeskyně navždy změní její životní dráhu."
+    },
+    {
+     "c": 3,
+     "nazev": "Ve hvězdách",
+     "original": "In the Stars",
+     "datum": "2023-05-04",
+     "popis": "Dvě sestry, poslední svého druhu, se skrývají ve zpustošené krajině a hašteří se o to, jak přežít roztahovačnost Impéria. Cestou pro vodu jsou odhaleny a musejí bojovat."
+    },
+    {
+     "c": 4,
+     "nazev": "Já jsem tvá matka",
+     "original": "I Am Your Mother",
+     "datum": "2023-05-04",
+     "popis": "Mladá pilotka Anni se stydí za svou hodnou, ale citově vázanou mámu. Musí s ní však spojit síly na ztřeštěném rodinném závodu pořádaném akademií. Jejich vztah je přitom zkoušen vším možným, jejich starou lodí, ostatními závodníky… a jimi samými."
+    },
+    {
+     "c": 5,
+     "nazev": "Cesta k temné hlavě",
+     "original": "Journey to the Dark Head",
+     "datum": "2023-05-04",
+     "popis": "Nadějná mechanička a rozčarovaný mladý Jedi se spojí na riskantní a nejisté výpravě s cílem změnit průběh galaktické války, v patách jim však jsou temné síly."
+    },
+    {
+     "c": 6,
+     "nazev": "Tanečnice špionkou",
+     "original": "The Spy Dancer",
+     "datum": "2023-05-04",
+     "popis": "Hlavní tanečnice ve slavném, imperiály navštěvovaném kabaretu, využívá své schopnosti ke špionáži pro Povstání. Její misi však ohrožuje přítomnost záhadného důstojníka."
+    },
+    {
+     "c": 7,
+     "nazev": "Bandité Golaku",
+     "original": "The Bandits of Golak",
+     "datum": "2023-05-04",
+     "popis": "Chlapec a jeho mladší, k Síle citlivá sestra prchají ze své vsi pronásledováni lítými imperiálními silami a hledají útočiště v životem i nebezpečím pulzující dhábě."
+    },
+    {
+     "c": 8,
+     "nazev": "Jáma",
+     "original": "The Pit",
+     "datum": "2023-05-04",
+     "popis": "Nebojácný mladý vězeň nucený Impériem kopat krystaly Kyber plánuje riskantní útěk pro sebe i svůj lid."
+    },
+    {
+     "c": 9,
+     "nazev": "Aau a její píseň",
+     "original": "Aau's Song",
+     "datum": "2023-05-04",
+     "popis": "Dívka cizího druhu, která touží zpívat, je vychovávána svým milujícím, ale přísným otcem k mlčení kvůli katastrofickému účinku svého hlasu na krystaly v blízkých dolech."
+    }
+   ]
+  },
+  {
+   "cislo": 3,
+   "rok": "2025",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Souboj: Odplata",
+     "original": "The Duel: Payback",
+     "datum": "2025-10-29",
+     "popis": "S pomocí nečekaných spojenců se Rónin utká se zvráceným Jediem s touhou po pomstě."
+    },
+    {
+     "c": 2,
+     "nazev": "Píseň čtyř křídel",
+     "original": "The Song of Four Wings",
+     "datum": "2025-10-29",
+     "popis": "Bývalá princezna a nyní povstalkyně chrání dítě před zlovůlí Impéria."
+    },
+    {
+     "c": 3,
+     "nazev": "Devátá Jedi: Dítě naděje",
+     "original": "The Ninth Jedi: Child of Hope",
+     "datum": "2025-10-29",
+     "popis": "Kara, ztracená ve vesmíru a pronásledovaná lovci Jediů, narazí na loď spravovanou záhadným droidem."
+    },
+    {
+     "c": 4,
+     "nazev": "Nájemní lovci",
+     "original": "The Bounty Hunters",
+     "datum": "2025-10-29",
+     "popis": "Zakázka nájemné lovkyně od pochybného průmyslníka má nečekané dopady na ni i jejího droida."
+    },
+    {
+     "c": 5,
+     "nazev": "Yuko a jeho poklad",
+     "original": "Yuko's Treasure",
+     "datum": "2025-10-29",
+     "popis": "Zajištěný sirotek se spojí s protřelým klukem, aby zachránili jeho droida a našli ztracený poklad."
+    },
+    {
+     "c": 6,
+     "nazev": "Ztracení",
+     "original": "The Lost Ones",
+     "datum": "2025-10-29",
+     "popis": "F, která inkognito pomáhá uprchlíkům utéct před katastrofou, je nucena čelit přízraku své minulosti."
+    },
+    {
+     "c": 7,
+     "nazev": "Pašeračka",
+     "original": "The Smuggler",
+     "datum": "2025-10-29",
+     "popis": "Pašeračka ve vidině snadného výdělku vezme zakázku na záchranu hledaného prince před Impériem."
+    },
+    {
+     "c": 8,
+     "nazev": "Pták z ráje",
+     "original": "The Bird of Paradise",
+     "datum": "2025-10-29",
+     "popis": "Jediská padawanka oslepená v boji prochází řadou spirituálních zkoušek, aby vzdorovala temné straně."
+    },
+    {
+     "c": 9,
+     "nazev": "ČERNÁ",
+     "original": "BLACK",
+     "datum": "2025-10-29",
+     "popis": "Na pokraji porážky se ve ztrápené duši imperiálního vojáka odehraje psychedelická bitva."
+    }
+   ]
+  }
+ ]
+}

@@ -2,16 +2,19 @@
 import Layout from '../layouts/Layout.astro';
 import Poster from '../components/Poster.astro';
 import TitleCard from '../components/TitleCard.astro';
-import { eraTitulu, ery, fransizy, jeCeskoslovensky, subzanry, tituly } from '../data';
+import { eraTitulu, ery, fransizy, jeCeskoslovensky, jeSerial, subzanry, tituly } from '../data';
+import { pocetEpizod, pruvodci } from '../data/epizody';
 
-const mustSee = tituly.filter((t) => t.mustSee);
+const filmy = tituly.filter((t) => !jeSerial(t));
+const serialy = tituly.filter(jeSerial);
+const mustSee = filmy.filter((t) => t.mustSee);
+const mustSeeSerialy = serialy.filter((t) => t.mustSee);
+const sPruvodcem = serialy.filter((t) => pruvodci[t.slug]);
 const ceske = tituly.filter(jeCeskoslovensky);
 const detske = tituly.filter((t) => t.deti);
 const kolaz = ['star-wars-nova-nadeje', 'blade-runner', 'ikarie-xb-1', 'vetrelec', 'matrix', 'duna', 'akira', 'navstevnici', 'interstellar', 'cerveny-trpaslik', 'wall-e', 'prichozi'].map(
   (s) => tituly.find((t) => t.slug === s)!,
 );
-const pocetFilmu = tituly.filter((t) => t.typ === 'film').length;
-const pocetSerialu = tituly.length - pocetFilmu;
 ---
 
 <Layout>
@@ -26,13 +29,14 @@ const pocetSerialu = tituly.length - pocetFilmu;
           Od Metropolis a Ikarie XB 1 přes Vetřelce a Matrix až po Dunu a Andora. Nejlepší sci-fi filmy a seriály, jejich příběhy, zajímavosti a tipy, co si pustit dnes večer.
         </p>
         <div class="cta">
-          <a class="btn primary" href="/tituly/">Prozkoumat tituly →</a>
+          <a class="btn primary" href="/filmy/">🎬 Filmy →</a>
+          <a class="btn primary" href="/serialy/">📺 Seriály →</a>
           <a class="btn" href="/co-dnes/">🎲 Co dnes pustit?</a>
         </div>
         <dl class="stats">
           <div><dt>{tituly.length}</dt><dd>Titulů</dd></div>
-          <div><dt>{pocetFilmu}</dt><dd>Filmů</dd></div>
-          <div><dt>{pocetSerialu}</dt><dd>Seriálů a animace</dd></div>
+          <div><dt>{filmy.length}</dt><dd>Filmů</dd></div>
+          <div><dt>{serialy.length}</dt><dd>Seriálů</dd></div>
           <div><dt>{subzanry.length}</dt><dd>Subžánrů</dd></div>
         </dl>
       </div>
@@ -47,7 +51,9 @@ const pocetSerialu = tituly.length - pocetFilmu;
       </div>
     </div>
     <div class="wrap">
-      <nav class="chips era-chips" aria-label="Éry">
+      <nav class="chips era-chips" aria-label="Rozcestník">
+        <a class="chip" href="/filmy/">🎬 Filmy <span class="n">{filmy.length}</span></a>
+        <a class="chip" href="/serialy/">📺 Seriály <span class="n">{serialy.length}</span></a>
         {
           ery.map((e) => (
             <a class="chip" href={`#era-${e.slug}`}>
@@ -65,12 +71,38 @@ const pocetSerialu = tituly.length - pocetFilmu;
     <div class="section-head">
       <div>
         <p class="hud magenta">★ Povinná výbava</p>
-        <h2>Musíte vidět</h2>
+        <h2>Filmy, které musíte vidět</h2>
         <p>Základní kánon. Kdo chce sci-fi rozumět, začne tady.</p>
       </div>
-      <a class="more" href="/tituly/?must=1">Všech {mustSee.length} →</a>
+      <a class="more" href="/tituly/?druh=film&must=1">Všech {mustSee.length} →</a>
     </div>
     <div class="rail">{mustSee.map((t) => <TitleCard titul={t} />)}</div>
+  </section>
+
+  <section class="section wrap serialy-blok">
+    <div class="section-head">
+      <div>
+        <p class="hud">📺 Televize a streaming</p>
+        <h2>Seriály</h2>
+        <p>Od Zóny soumraku po Andora. Ke Star Treku, Červenému trpaslíkovi, Battlestar Galactice a Hvězdné bráně máme kompletní průvodce epizodami.</p>
+      </div>
+      <a class="more" href="/serialy/">Všech {serialy.length} seriálů →</a>
+    </div>
+    <div class="pruvodci">
+      {
+        sPruvodcem.map((t) => (
+          <a class="pruvodce" href={`/tituly/${t.slug}/epizody/`}>
+            <Poster titul={t} />
+            <span>
+              <b>{t.nazev}</b>
+              <small>{pocetEpizod(pruvodci[t.slug])} epizod</small>
+            </span>
+          </a>
+        ))
+      }
+    </div>
+    <h3 class="pod">Seriály, které musíte vidět</h3>
+    <div class="rail">{mustSeeSerialy.map((t) => <TitleCard titul={t} />)}</div>
   </section>
 
   <section class="section wrap duo">
@@ -92,17 +124,17 @@ const pocetSerialu = tituly.length - pocetFilmu;
 
   {
     ery.map((e) => {
-      const list = tituly.filter((t) => eraTitulu(t).slug === e.slug);
+      const list = filmy.filter((t) => eraTitulu(t).slug === e.slug);
       return (
         <section class="section wrap" id={`era-${e.slug}`}>
           <div class="section-head">
             <div>
-              <p class="hud">{e.roky}</p>
+              <p class="hud">🎬 Filmy · {e.roky}</p>
               <h2>{e.nazev}</h2>
               <p>{e.popis}</p>
             </div>
-            <a class="more" href={`/tituly/?era=${e.slug}`}>
-              {list.length} titulů →
+            <a class="more" href={`/filmy/#${e.slug}`}>
+              {list.length} filmů →
             </a>
           </div>
           <div class="rail">
@@ -278,6 +310,59 @@ const pocetSerialu = tituly.length - pocetFilmu;
 
   .era-chips {
     margin-top: 40px;
+  }
+
+  .serialy-blok {
+    margin-top: 12px;
+    padding: 32px;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    background:
+      radial-gradient(80% 100% at 100% 0%, rgba(62, 240, 255, 0.12), transparent 60%),
+      var(--panel);
+  }
+
+  .pruvodci {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 10px;
+  }
+
+  .pruvodce {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 10px;
+    align-items: center;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: rgba(0, 0, 0, 0.25);
+    transition: border-color 0.2s;
+  }
+
+  .pruvodce:hover {
+    border-color: var(--cyan);
+  }
+
+  .pruvodce :global(.cap),
+  .pruvodce :global(.badge) {
+    display: none;
+  }
+
+  .pruvodce b {
+    display: block;
+    font-size: 13px;
+    line-height: 1.25;
+  }
+
+  .pruvodce small {
+    color: var(--muted);
+    font-size: 12px;
+  }
+
+  .pod {
+    font-size: 20px;
+    margin: 28px 0 14px;
   }
 
   .duo {
@@ -468,6 +553,10 @@ const pocetSerialu = tituly.length - pocetFilmu;
   }
 
   @media (max-width: 520px) {
+    .serialy-blok {
+      padding: 18px;
+    }
+
     .collage {
       grid-template-columns: repeat(4, 1fr);
       max-height: 160px;

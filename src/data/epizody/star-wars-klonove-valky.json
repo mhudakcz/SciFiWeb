@@ -1,0 +1,978 @@
+{
+ "tmdb": 4194,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2008",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Léčka",
+     "original": "Ambush",
+     "datum": "2008-10-03",
+     "popis": "Mistr Jedi Yoda a tři klonovaní vojáci se utkají s obávanou agentkou hraběte Dookua, Ventress, a její armádou droidů, aby dokázali, že Jediové jsou schopni ubránit strategickou planetu, a uzavírají dohodu jménem Republiky."
+    },
+    {
+     "c": 2,
+     "nazev": "Malevolence útočí",
+     "original": "Rising Malevolence",
+     "datum": "2008-10-03",
+     "popis": "Mistr Jedi Plo Koon a jeho klonovaní vojáci musejí po útoku novou ničivou zbraní separatistů bojovat o své životy, dokud je nenajdou Anakin a Ahsoka."
+    },
+    {
+     "c": 3,
+     "nazev": "Stín Malevolence",
+     "original": "Shadow of Malevolence",
+     "datum": "2008-10-10",
+     "popis": "Anakin s pomocí své padawanky Ahsoky a mistra Ploa Koona využije nové bombardéry Y-wing s dlouhým doletem ke smělému úderu na válečnou loď generála Grievouse, Malevolence, a její ničivou zbraň."
+    },
+    {
+     "c": 4,
+     "nazev": "Zkáza Malevolence",
+     "original": "Destroy Malevolence",
+     "datum": "2008-10-17",
+     "popis": "Padmé Amidala s C-3PO jsou zajati generálem Grievousem. Anakin a Obi-Wan musejí senátorku zachránit a dokončit zničení Malevolence."
+    },
+    {
+     "c": 5,
+     "nazev": "Nováčci",
+     "original": "Rookies",
+     "datum": "2008-10-24",
+     "popis": "Klonovaní důstojníci Rex a Cody musejí na vzdálené základně povzbudit jednotku nováčků k větší sebejistotě, aby společně odrazili invazi droidího komanda."
+    },
+    {
+     "c": 6,
+     "nazev": "Ztracený droid",
+     "original": "Downfall of a Droid",
+     "datum": "2008-11-07",
+     "popis": "R2-D2 se ztratí během zběsilé vesmírné bitvy. Anakin ho musí najít, než separatisté objeví jediská vojenská tajemství uložená v jeho paměťových bankách."
+    },
+    {
+     "c": 7,
+     "nazev": "Droid proti droidu",
+     "original": "Duel of the Droids",
+     "datum": "2008-11-14",
+     "popis": "Jakmile se Anakin, Ahsoka a náhradní droid R3 dozvědí, že generál Grievous drží R2-D2 na tajné nepřátelské odposlouchávací stanici, vyrazí na dvojitou záchrannou a diverzní misi."
+    },
+    {
+     "c": 8,
+     "nazev": "Bombácký Jedi",
+     "original": "Bombad Jedi",
+     "datum": "2008-11-21",
+     "popis": "Jar Jar Binks je rytíř Jedi? To si myslí separatisté, když komicky hrdinný Gungan a C-3PO bojují, aby zachránili Padmé Amidalu z nebezpečí v rukou zlého místokrále Nutea Gunraye."
+    },
+    {
+     "c": 9,
+     "nazev": "Pod příkrovem temnoty",
+     "original": "Cloak of Darkness",
+     "datum": "2008-12-05",
+     "popis": "Ahsoka a mistryně Jedi Luminara převážejí zajatého místokrále Nutea Gunraye k soudu, aniž tuší, že hrabě Dooku vyslal svou smrtonosnou učednici Asajj Ventress, aby osvobodila vězně a zlikvidovala obě Jedi."
+    },
+    {
+     "c": 10,
+     "nazev": "Grievousovo doupě",
+     "original": "Lair of Grievous",
+     "datum": "2008-12-12",
+     "popis": "Když hrabě Dooku zavede mistra Jedi Kita Fista a jeho bývalého padawana, Mon Calamariana Nahdara Vebba, do zlotřilého sídla generála Grievouse, musí Grievous separatistům prokázat svůj přínos."
+    },
+    {
+     "c": 11,
+     "nazev": "Dooku v zajetí",
+     "original": "Dooku Captured",
+     "datum": "2009-01-02",
+     "popis": "Anakin a Obi-Wan při pokusu zajmout hraběte Dookua zjistí, že sithský lord byl již unesen piráty."
+    },
+    {
+     "c": 12,
+     "nazev": "Gunganský generál",
+     "original": "The Gungan General",
+     "datum": "2009-01-09",
+     "popis": "Anakin a Obi-Wan jsou při vyjednávání o výkupné za hraběte Dookua zajati. Aby unikli, Jediové a Sith musí protentokrát spojit své síly v situaci, kdy je jejich jedinou nadějí Jar Jar Binks."
+    },
+    {
+     "c": 13,
+     "nazev": "Pád Jedie",
+     "original": "Jedi Crash",
+     "datum": "2009-01-16",
+     "popis": "Když je Anakin vážně zraněn v bitvě, jediská generálka Aayla Secura musí poučit Ahsoku o jediské filozofii zákazu osobních vazeb – zatímco na nepřátelské planetě pátrají po lékařské pomoci pro rytíře Jedi."
+    },
+    {
+     "c": 14,
+     "nazev": "Obránci míru",
+     "original": "Defenders of Peace",
+     "datum": "2009-01-23",
+     "popis": "Zatímco Jediové bojují proti nové separatistické zbrani, pacifističtí Lurmeni se musejí rozhodnout, zda se podvolí útlaku separatistů, nebo budou bojovat po boku Anakina, Ahsoky a jediské generálky Aayly Secury."
+    },
+    {
+     "c": 15,
+     "nazev": "Protektorát",
+     "original": "Trespass",
+     "datum": "2009-01-30",
+     "popis": "Anakin a Obi-Wan se při vyšetřování zmizení posádky klonů zapletou do konfliktu mezi teritoriálními srstnatými obyvateli pustého ledového světa a chamtivými zástupci blízkého měsíce."
+    },
+    {
+     "c": 16,
+     "nazev": "Nepřítel ve vlastních řadách",
+     "original": "The Hidden Enemy",
+     "datum": "2009-02-06",
+     "popis": "Když se Anakin a Obi-Wan pokoušejí s republikovými jednotkami osvobodit planetu Christophsis ze separatistického obležení, objeví důkazy o zrádci ve vlastních řadách."
+    },
+    {
+     "c": 17,
+     "nazev": "Virus Modrý stín",
+     "original": "Blue Shadow Virus",
+     "datum": "2009-02-13",
+     "popis": "Padmé a Jar Jar jsou zajati při pátrání po tajné separatistické laboratoři na výrobu biologických zbraní. Anakin, Obi-Wan a Ahsoka spěchají osvobodit své přátele a zastavit vypuštění smrtícího viru."
+    },
+    {
+     "c": 18,
+     "nazev": "Tajemství tisíce měsíců",
+     "original": "Mystery of a Thousand Moons",
+     "datum": "2009-02-13",
+     "popis": "Fatální virus Modrý stín je vypuštěn a zasáhne Ahsoku, Padmé a mnoho klonovaných vojáků. Anakin a Obi-Wan musejí urychleně najít protijed na záhadné planetě, z níž se už dlouho nikdo nevrátil."
+    },
+    {
+     "c": 19,
+     "nazev": "Boj o Ryloth",
+     "original": "Storm Over Ryloth",
+     "datum": "2009-02-27",
+     "popis": "Ahsoka neuposlechne Anakinova rozkazu a přijde o většinu své eskadry, což Anakina vede k tomu, že své padawance udělí lekci o úctě k autoritám a dá jí příležitost k nápravě."
+    },
+    {
+     "c": 20,
+     "nazev": "Nevinní z Rylothu",
+     "original": "Innocents of Ryloth",
+     "datum": "2009-03-06",
+     "popis": "Aby zničili mocnou separatistickou zbraň, musí Obi-Wan a malá jednotka klonů vstoupit do okupovaného města, kde zjistí, že jeho obyvatelé jsou využíváni jako živý štít."
+    },
+    {
+     "c": 21,
+     "nazev": "Svoboda pro Ryloth",
+     "original": "Liberty on Ryloth",
+     "datum": "2009-03-13",
+     "popis": "Když se jeho jednotky tenčí, Mace Windu musí přesvědčit twi’leckého bojovníka za svobodu, Chama Syndullu, aby mu pomohl zachránit hlavní město před zničením droidy."
+    },
+    {
+     "c": 22,
+     "nazev": "Záchrana rukojmích",
+     "original": "Hostage Crisis",
+     "datum": "2009-03-20",
+     "popis": "Aby osvobodili zločineckého vládce Zira Hutta, nájemní lovci převezmou kontrolu nad budovou Senátu a senátory zajmou jako rukojmí – netuší však, že uvnitř je také rytíř Jedi Anakin Skywalker."
+    }
+   ]
+  },
+  {
+   "cislo": 2,
+   "rok": "2009",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Krádež Holokronu",
+     "original": "Holocron Heist",
+     "datum": "2009-10-02",
+     "popis": "Cad Bane se pokouší ukrást z Chrámu Jediů prastarý jediský holokron."
+    },
+    {
+     "c": 2,
+     "nazev": "Zásilka zkázy",
+     "original": "Cargo of Doom",
+     "datum": "2009-10-02",
+     "popis": "Anakin a Ahsoka vniknou na válečnou loď Cada Banea ve snaze získat zpět ukradený holokron. Nájemný lovec je však mnohem zákeřnější než Jediové tuší."
+    },
+    {
+     "c": 3,
+     "nazev": "Děti Síly",
+     "original": "Children of the Force",
+     "datum": "2009-10-09",
+     "popis": "Cad Bane má nový, zkázonosný úkol: unášet ze všech koutů galaxie děti citlivé k Síle a dopravit je na Mustafar, kde mají prodělat sithský výcvik."
+    },
+    {
+     "c": 4,
+     "nazev": "Senátorka špionkou",
+     "original": "Senate Spy",
+     "datum": "2009-10-16",
+     "popis": "Na žádost Rady Jediů vyšetřuje Padmé Amidala separatistické spiknutí v Senátu."
+    },
+    {
+     "c": 5,
+     "nazev": "Přistání na Deštivém bodu",
+     "original": "Landing at Point Rain",
+     "datum": "2009-11-04",
+     "popis": "Anakin, Ahsoka a Ki-Adi-Mundi vedou výsadek na Geonosis s cílem zničit továrnu na droidy. Vyřadit jsi musí dříve, než bude uvedena do provozu."
+    },
+    {
+     "c": 6,
+     "nazev": "Továrna na zbraně",
+     "original": "Weapons Factory",
+     "datum": "2009-11-13",
+     "popis": "Luminara a Anakin se snaží odlákat nepřátelské supertanky, zatímco se padawanky Barriss Offee a Ahsoka snaží zničit separatistickou továrnu na droidy. Zvládnou padawanky takovou výzvu?"
+    },
+    {
+     "c": 7,
+     "nazev": "Děsivý odkaz",
+     "original": "Legacy of Terror",
+     "datum": "2009-11-20",
+     "popis": "Když se Luminara ztratí, Obi-Wan a Ki-Adi Mundi se ji vydají s četou klonovaných vojáků hledat. Pátrání je zavede do záhadného doupěte, kde se proti Jediům vyrojí horda nemrtvých válečníků."
+    },
+    {
+     "c": 8,
+     "nazev": "Únosci mozků",
+     "original": "Brain Invaders",
+     "datum": "2009-12-04",
+     "popis": "Posádku zásobovací lodi, ve které cestují Ahsoka a Barriss, ovládnou geonosianští mozkoví červi. Padawanky musí červům zabránit v dalším šíření."
+    },
+    {
+     "c": 9,
+     "nazev": "Grievousovy intriky",
+     "original": "Grievous Intrigue",
+     "datum": "2010-01-01",
+     "popis": "Mistr Jedi Eeth Koth je zajat a mučen generálem Grievousem. Anakin, Obi-Wan a Adi Gallia naplánují, jak mistra Kotha zachránit. Jediové však brzy zjistí, že mazaný generál má svůj vlastní plán."
+    },
+    {
+     "c": 10,
+     "nazev": "Dezertér",
+     "original": "The Deserter",
+     "datum": "2010-01-01",
+     "popis": "Při pátrání po generálu Grievousovi na Saleucami se Rex a Jediové setkají s klonovaným dezertérem."
+    },
+    {
+     "c": 11,
+     "nazev": "Ztracený světelný meč",
+     "original": "Lightsaber Lost",
+     "datum": "2010-01-22",
+     "popis": "Mazaný kapsář ukradne Ahsoce světelný meč. Ta spojí síly s prastarým Jediem, aby získala zpět nejen svoji zbraň, ale i čest."
+    },
+    {
+     "c": 12,
+     "nazev": "Spiknutí na Mandaloru",
+     "original": "The Mandalore Plot",
+     "datum": "2010-01-29",
+     "popis": "Při vyšetřování záhadných událostí kolem vévodkyně Satine z Mandaloru odhalí Obi-Wan pravdu o takzvaném „Spiknutí na Mandaloru“."
+    },
+    {
+     "c": 13,
+     "nazev": "Cesta pokušení",
+     "original": "Voyage of Temptation",
+     "datum": "2010-02-05",
+     "popis": "Zatímco Jediové a jejich klonovaní vojáci brání vévodkyni Satine před zavražděním, Anakin zjistí, že Obi-Wan a vévodkyně mají společnou minulost."
+    },
+    {
+     "c": 14,
+     "nazev": "Vévodkyně Mandaloru",
+     "original": "Duchess of Mandalore",
+     "datum": "2010-02-12",
+     "popis": "Coruscant chce vyslat republikové síly, aby zakročily na Mandaloru proti Umrlčí hlídce. Satine s Obi-Wanem prchají před republikovými úřady a snaží se celou věc vyřešit."
+    },
+    {
+     "c": 15,
+     "nazev": "Vraždy v Senátu",
+     "original": "Senate Murders",
+     "datum": "2010-03-19",
+     "popis": "Senátor Onaconda Farr zemře za záhadných okolností a Padmé Amidala vyšetřuje, kdo jejího oblíbeného „strýčka“ zavraždil."
+    },
+    {
+     "c": 16,
+     "nazev": "Kočka a myš",
+     "original": "Cat and Mouse",
+     "datum": "2010-03-26",
+     "popis": "Obi-Wan a Anakin se snaží dostat klonované vojáky na Christophsis. Tam se bohužel střetnou se separatistickým admirálem Trenchem, který je mnohem nebezpečnější, než si Jediové mysleli."
+    },
+    {
+     "c": 17,
+     "nazev": "Nájemní lovci",
+     "original": "Bounty Hunters",
+     "datum": "2010-04-02",
+     "popis": "Anakin, Obi-Wan a Ahsoka uzavřou křehké spojenectví se čtyřmi nebezpečnými nájemnými lovci, aby ochránili farmáře před Hondo Onakou a jeho bandou pirátů."
+    },
+    {
+     "c": 18,
+     "nazev": "Netvor Zillo",
+     "original": "The Zillo Beast",
+     "datum": "2010-04-09",
+     "popis": "Nová republiková superzbraň probudí na Malastaru netvora Zilla. Jediové musí vymyslet, jak zkázonosného tvora zkrotit."
+    },
+    {
+     "c": 19,
+     "nazev": "Netvor Zillo vrací úder",
+     "original": "The Zillo Beast Strikes Back",
+     "datum": "2010-04-16",
+     "popis": "Když netvor Zillo uprchne, musí se Jediové rozhodnout, zda vzácné zvíře, poslední svého druhu, zabít, aby ochránili miliony životů."
+    },
+    {
+     "c": 20,
+     "nazev": "Smrtonosná past",
+     "original": "Death Trap",
+     "datum": "2010-04-23",
+     "popis": "Malý hoch vyhlásí válku rytířům Jedi, kteří z něj udělali zahořklého a osamělého sirotka."
+    },
+    {
+     "c": 21,
+     "nazev": "R2 se vrací",
+     "original": "R2 Come Home",
+     "datum": "2010-04-30",
+     "popis": "Boba Fett a jeho banda nájemných lovců vlákají Anakina a Mace do smrtonosné pasti na Vanqoru. R2-D2 se musí probojovat zpět na Coruscant a varovat Radu Jediů."
+    },
+    {
+     "c": 22,
+     "nazev": "Stopy do záhuby",
+     "original": "Lethal Trackdown",
+     "datum": "2010-04-30",
+     "popis": "Plo Koon a Ahsoka pročesávají podsvětí Coruscantu s cílem nalézt Bobu Fetta. Následně se vydávají na Florrum, aby ho i s jeho bandou nájemných lovců zajali."
+    }
+   ]
+  },
+  {
+   "cislo": 3,
+   "rok": "2010",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Klonovaní kadeti",
+     "original": "Clone Cadets",
+     "datum": "2010-09-17",
+     "popis": "Pět svéhlavých klonovaných kadetů – Hevy, Sekáč, Vábdroidd, Pěťák a Echo – se snaží dokončit svůj výcvik na planetě oceánů Kamino."
+    },
+    {
+     "c": 2,
+     "nazev": "Vojáci ARK",
+     "original": "ARC Troopers",
+     "datum": "2010-09-17",
+     "popis": "Když se republikové síly dozvědí o blížícím se útoku na planetu Kamino, Anakin Skywalker a Obi-Wan Kenobi spěchají na pomoc."
+    },
+    {
+     "c": 3,
+     "nazev": "Zásobovací cesty",
+     "original": "Supply Lines",
+     "datum": "2010-09-24",
+     "popis": "Senátor Bail Organa a zastupitel Jar Jar Binks se vydávají na planetu Toydaria, kde musí přesvědčit krále Katunka, aby pomohl obyvatelům Rylothu."
+    },
+    {
+     "c": 4,
+     "nazev": "Sféra vlivu",
+     "original": "Sphere of Influence",
+     "datum": "2010-10-01",
+     "popis": "Ahsoka Tano zachraňuje dcery pantoranského předsedy ze zajetí."
+    },
+    {
+     "c": 5,
+     "nazev": "Korupce",
+     "original": "Corruption",
+     "datum": "2010-10-08",
+     "popis": "Během diplomatické mise na Mandalore odhalí senátorka Padmé Amidala zákeřný plán."
+    },
+    {
+     "c": 6,
+     "nazev": "Akademie",
+     "original": "The Academy",
+     "datum": "2010-10-15",
+     "popis": "Ahsoka Tano dostane za úkol poučit studenty mandalorské akademie o korupci."
+    },
+    {
+     "c": 7,
+     "nazev": "Vražedkyně",
+     "original": "Assassin",
+     "datum": "2010-10-22",
+     "popis": "Ahsoku Tano sužují vize, ve kterých hrozí senátorce Padmé Amidale smrt."
+    },
+    {
+     "c": 8,
+     "nazev": "Zlé plány",
+     "original": "Evil Plans",
+     "datum": "2010-11-05",
+     "popis": "Během rutinního nákupu na Coruscantu je C-3PO unesen nájemným lovcem Cadem Banem."
+    },
+    {
+     "c": 9,
+     "nazev": "Hon na Zira",
+     "original": "Hunt for Ziro",
+     "datum": "2010-11-12",
+     "popis": "Po osvobození z republikové věznice nájemným lovcem Cadem Banem se Ziro Hutt ocitá ve spárech nechvalně proslulé Huttské rady."
+    },
+    {
+     "c": 10,
+     "nazev": "Hrdinové na obou stranách",
+     "original": "Heroes on Both Sides",
+     "datum": "2010-11-19",
+     "popis": "Padmé Amidala a Ahsoka Tano cestují na planetu Raxus s úmyslem dohodnout mír se separatisty."
+    },
+    {
+     "c": 11,
+     "nazev": "Hledání míru",
+     "original": "Pursuit of Peace",
+     "datum": "2010-12-03",
+     "popis": "Senátoři Padmé Amidala, Bail Organa a Onaconda Farr se pokouší zabránit schválení zákona, který by umožnil profinancovat pořízení dalších klonovaných vojáků,"
+    },
+    {
+     "c": 12,
+     "nazev": "Sestry noci",
+     "original": "Nightsisters",
+     "datum": "2011-01-07",
+     "popis": "Darth Sidious nařídí hraběti Dookuovi likvidaci Asajj Ventress. Ta přísahá pomstu."
+    },
+    {
+     "c": 13,
+     "nazev": "Monstrum",
+     "original": "Monster",
+     "datum": "2011-01-14",
+     "popis": "Hrabě Dooku navštíví Sestry noci, neboť potřebuje nahradit Asajj Ventress novým smrtonosným učedníkem."
+    },
+    {
+     "c": 14,
+     "nazev": "Čarodějnice z mlh",
+     "original": "Witches of the Mist",
+     "datum": "2011-01-21",
+     "popis": "Anakin Skywalker a Obi-Wan Kenobi stíhají nového učedníka hraběte Dookua, Savage Opresse."
+    },
+    {
+     "c": 15,
+     "nazev": "Vládci",
+     "original": "Overlords",
+     "datum": "2011-01-28",
+     "popis": "Anakin Skywalker, Obi-Wan Kenobi a Ahsoka Tano jsou vtaženi záhadnou silou na vzdálenou planetu Mortis, kde se Anakin dozví o svém předurčení od rodiny mocných Vládců Síly."
+    },
+    {
+     "c": 16,
+     "nazev": "Mortiský oltář",
+     "original": "Altar of Mortis",
+     "datum": "2011-02-04",
+     "popis": "Dříve než se Jediům podaří opustit Mortis, Ahsoka Tano je zajata a Anakin Skywalker je sváděn na temnou stranu Síly."
+    },
+    {
+     "c": 17,
+     "nazev": "Duchové Mortisu",
+     "original": "Ghosts of Mortis",
+     "datum": "2011-02-11",
+     "popis": "Jediové zůstávají v pasti na Mortisu, kdy je Anakin ve středu epického boje mezi světlou a temnou stranou Síly."
+    },
+    {
+     "c": 18,
+     "nazev": "Citadela",
+     "original": "The Citadel",
+     "datum": "2011-02-18",
+     "popis": "Elitní záchranný tým vedený Obi-Wanem Kenobim a Anakinem Skywalkerem se pokouší osvobodit zajatého jediského generála z nedobytné separatistické věznice."
+    },
+    {
+     "c": 19,
+     "nazev": "Protiútok",
+     "original": "Counterattack",
+     "datum": "2011-03-04",
+     "popis": "Obi-Wan Kenobi a Anakin Skywalker po osvobození vězňů hledají cestu ven z nedobytné věznice Citadela."
+    },
+    {
+     "c": 20,
+     "nazev": "Záchrana z Citadely",
+     "original": "Citadel Rescue",
+     "datum": "2011-03-11",
+     "popis": "Poté, co je jejich loď zničena, musejí Anakin Skywalker a Obi-Wan Kenobi nový způsob úniku z Citadely."
+    },
+    {
+     "c": 21,
+     "nazev": "Ztracená padawanka",
+     "original": "Padawan Lost",
+     "datum": "2011-03-18",
+     "popis": "Ahsoka Tano a skupina unesených ratolestí jsou na útěku před smrtící trandoshanskou loveckou družinou."
+    },
+    {
+     "c": 22,
+     "nazev": "Wookieeský hon",
+     "original": "Wookiee Hunt",
+     "datum": "2011-03-25",
+     "popis": "Prchající Ahsoce Tano a ratolestem nečekaně přispěchá na pomoc přátelský spoluzajatec – Wookiee Chewbacca."
+    }
+   ]
+  },
+  {
+   "cislo": 4,
+   "rok": "2011",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Vodní válka",
+     "original": "Water War",
+     "datum": "2011-09-16",
+     "popis": "Republika musí pomoci mladému princi získat zpět jeho trůn a porazit spojence separatistů, který chce v podvodním království rozpoutat občanskou válku."
+    },
+    {
+     "c": 2,
+     "nazev": "Gunganský útok",
+     "original": "Gungan Attack",
+     "datum": "2011-09-16",
+     "popis": "Jediové a princ planety Mon Cala unikají před zajetím. Rada Jediů vysílá na pomoc armádu obojživelných Gunganů z Naboo."
+    },
+    {
+     "c": 3,
+     "nazev": "Zajatci",
+     "original": "Prisoners",
+     "datum": "2011-09-23",
+     "popis": "Princ Lee-Char se pokouší sjednotit znesvářené národy planety Mon Cala a pomoci Jediům vyhnat z mořského světa separatistické okupanty."
+    },
+    {
+     "c": 4,
+     "nazev": "Stínový válečník",
+     "original": "Shadow Warrior",
+     "datum": "2011-09-30",
+     "popis": "Jar Jar Binks se vydává za vůdce svého lidu, aby zabránil gunganské armádě uzavřít spojenectví s generálem Grievousem."
+    },
+    {
+     "c": 5,
+     "nazev": "Mise dobré vůle",
+     "original": "Mercy Mission",
+     "datum": "2011-10-07",
+     "popis": "C-3PO a R2-D2 se během humanitární mise vydávají do nitra planety Aleen sužované zemětřesením."
+    },
+    {
+     "c": 6,
+     "nazev": "Potulní droidi",
+     "original": "Nomad Droids",
+     "datum": "2011-10-14",
+     "popis": "Po vesmírné bitvě prožijí C-3PO a R2-D2 řadu nečekaných dobrodružství na prazvláštních, cizích světech."
+    },
+    {
+     "c": 7,
+     "nazev": "Temnota na Umbaře",
+     "original": "Darkness on Umbara",
+     "datum": "2011-10-28",
+     "popis": "Rex a jeho klonovaní vojáci jsou svým novým dočasným velitelem, generálem Krellem, posláni na obtížnou misi na stínové planetě Umbara."
+    },
+    {
+     "c": 8,
+     "nazev": "Generál",
+     "original": "The General",
+     "datum": "2011-11-04",
+     "popis": "Generál Krell poručí kapitánu Rexovi a klonovaným vojákům z 501. legie dobýt těžce opevněnou umbaranskou leteckou základnu a nespokojí s ničím jiným než s vítězstvím."
+    },
+    {
+     "c": 9,
+     "nazev": "Plán vzpoury",
+     "original": "Plan of Dissent",
+     "datum": "2011-11-11",
+     "popis": "Pár klonovaných vojáků neuposlechne rozkaz a provede tajnou odvážnou operaci, aby zajistili vítězství v bitvě."
+    },
+    {
+     "c": 10,
+     "nazev": "Krellův masakr",
+     "original": "Carnage of Krell",
+     "datum": "2011-11-18",
+     "popis": "Rex čelí těžkému rozhodnutí, zda se vzbouřit proti svému veliteli, nebo dovolit popravu dvou svých mužů za neuposlechnutí rozkazů."
+    },
+    {
+     "c": 11,
+     "nazev": "Únos",
+     "original": "Kidnapped",
+     "datum": "2011-11-25",
+     "popis": "Z planety Kiros zmizí všichni kolonisté. Obi-Wan, Anakin a Ahsoka zjistí, že za tím stojí zygerrianští otrokáři."
+    },
+    {
+     "c": 12,
+     "nazev": "Otroci Republiky",
+     "original": "Slaves of the Republic",
+     "datum": "2011-12-02",
+     "popis": "Anakin bojuje se svými emocemi. Společně s Obi-Wanem a Ahsokou hledají ztracené kolonisty na otrokářské planetě Zygerria."
+    },
+    {
+     "c": 13,
+     "nazev": "Útěk z Kadava",
+     "original": "Escape from Kadavo",
+     "datum": "2012-01-06",
+     "popis": "Zatímco se Anakin snaží přesvědčit zygerrianskou královnu, že i ona je otrokyní, Obi-Wan otročí v těžebním táboře na Kadavu."
+    },
+    {
+     "c": 14,
+     "nazev": "Přítel v nesnázích",
+     "original": "A Friend in Need",
+     "datum": "2012-01-13",
+     "popis": "Lux Bonteri zatáhne Ahsoku do svého nebezpečného hledání spravedlnosti za smrt své matky."
+    },
+    {
+     "c": 15,
+     "nazev": "Klam",
+     "original": "Deception",
+     "datum": "2012-01-20",
+     "popis": "Obi-Wan mění identitu, aby překazil separatistické spiknutí."
+    },
+    {
+     "c": 16,
+     "nazev": "Přátelé a nepřátelé",
+     "original": "Friends and Enemies",
+     "datum": "2012-01-27",
+     "popis": "Anakin a Ahsoka pronásledují Obi-Wana v přestrojení."
+    },
+    {
+     "c": 17,
+     "nazev": "Bedna",
+     "original": "The Box",
+     "datum": "2012-02-03",
+     "popis": "Obi-Wan v přestrojení se spolu s nájemnými lovci zúčastní brutálního klání."
+    },
+    {
+     "c": 18,
+     "nazev": "Krize na Naboo",
+     "original": "Crisis on Naboo",
+     "datum": "2012-02-10",
+     "popis": "Hrabě Dooku se pokusí s pomocí nájemných lovců unést kancléře Palpatina."
+    },
+    {
+     "c": 19,
+     "nazev": "Masakr",
+     "original": "Massacre",
+     "datum": "2012-02-24",
+     "popis": "Hrabě Dooku se chce pomstít Sestrám noci – zahajuje všeobecný droidí útok na Asajj Ventress a jejím kouzly vládnoucím soukmenovkyním."
+    },
+    {
+     "c": 20,
+     "nazev": "Odměna",
+     "original": "Bounty",
+     "datum": "2012-03-02",
+     "popis": "Bezradná a opuštěná Asajj Ventress se připojí k elitnímu týmu nájemných lovců pod vedením Boby Fetta v nebezpečném, ale výnosném úkolu."
+    },
+    {
+     "c": 21,
+     "nazev": "Bratři",
+     "original": "Brothers",
+     "datum": "2012-03-09",
+     "popis": "Savage Opress pokračuje ve své výpravě, při níž pátrá po svém dlouho ztraceném bratrovi, sithském lordovi Darthu Maulovi, který nějak unikl smrti."
+    },
+    {
+     "c": 22,
+     "nazev": "Pomsta",
+     "original": "Revenge",
+     "datum": "2012-03-16",
+     "popis": "Savage a Darth Maul se společně chtějí pomstít Obi-Wanovi, což Jedie vede ke spojení s překvapivým spojencem."
+    }
+   ]
+  },
+  {
+   "cislo": 5,
+   "rok": "2012",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Obroda",
+     "original": "Revival",
+     "datum": "2012-09-29",
+     "popis": "Sithští bratři Maul a Savage nátlakem získají pomoc pirátů, zatímco je pronásleduje Obi-Wan Kenobi."
+    },
+    {
+     "c": 2,
+     "nazev": "Válka na dvou frontách",
+     "original": "A War on Two Fronts",
+     "datum": "2012-10-06",
+     "popis": "Jediové cestují na Onderon, aby vycvičili skupinu povstalců, kteří chtějí získat svou planetu zpět."
+    },
+    {
+     "c": 3,
+     "nazev": "Kdo z koho",
+     "original": "Front Runners",
+     "datum": "2012-10-13",
+     "popis": "Ahsoka dohlíží na povstání na Onderonu. Povstalci si volí nového vůdce."
+    },
+    {
+     "c": 4,
+     "nazev": "Měkká síla",
+     "original": "The Soft War",
+     "datum": "2012-10-20",
+     "popis": "Na válkou zmítaném Onderonu se objeví nečekaný spojenec, který pomůže povstalcům."
+    },
+    {
+     "c": 5,
+     "nazev": "Body zvratu",
+     "original": "Tipping Points",
+     "datum": "2012-10-27",
+     "popis": "Na Onderonu vypukne celoplanetární povstání. Povstalci za vítězství zaplatí vysokou cenu."
+    },
+    {
+     "c": 6,
+     "nazev": "Shromáždění",
+     "original": "The Gathering",
+     "datum": "2012-11-03",
+     "popis": "Jediské ratolesti musí při výrobě svých světelných mečů podstoupit posvátký rituál."
+    },
+    {
+     "c": 7,
+     "nazev": "Zkouška síly",
+     "original": "A Test of Strength",
+     "datum": "2012-11-10",
+     "popis": "Ratolesti se vrací s Ahsokou z planety Ilum, ale zaútočí na ně Hondova pirátská banda. Nadané děti se musí proti pirátům vynalézavě bránit."
+    },
+    {
+     "c": 8,
+     "nazev": "Záchrana",
+     "original": "Bound for Rescue",
+     "datum": "2012-11-17",
+     "popis": "Jediské ratolesti se pokoušejí v přestrojení vniknout do tábora pirátů."
+    },
+    {
+     "c": 9,
+     "nazev": "Spojenectví z rozumu",
+     "original": "A Necessary Bond",
+     "datum": "2012-11-24",
+     "popis": "Piráti a ratolesti spojí síly proti útoku generála Grievouse."
+    },
+    {
+     "c": 10,
+     "nazev": "Tajné zbraně",
+     "original": "Secret Weapons",
+     "datum": "2012-12-01",
+     "popis": "R2-D2 je vyslán na droidí misi za nepřátelské linie."
+    },
+    {
+     "c": 11,
+     "nazev": "Slunečný den v Prázdnotě",
+     "original": "A Sunny Day in the Void",
+     "datum": "2012-12-08",
+     "popis": "R2-D2 a jeho tým droidů ztroskotají na bizarním pouštním světě."
+    },
+    {
+     "c": 12,
+     "nazev": "Ztracen v akci",
+     "original": "Missing in Action",
+     "datum": "2013-01-05",
+     "popis": "V téměř neobydleném městě objeví R2-D2 a jeho tým droidů klonovaného vojáka, který trpí ztrátou paměti."
+    },
+    {
+     "c": 13,
+     "nazev": "Už není návratu",
+     "original": "Point of No Return",
+     "datum": "2013-01-12",
+     "popis": "R2-D2 a jeho tým musí zastavit jediský křižník, který má zahubit účastníky klíčové republikové konference."
+    },
+    {
+     "c": 14,
+     "nazev": "Spolek stínů",
+     "original": "Eminence",
+     "datum": "2013-01-19",
+     "popis": "Savage a Maul uzavřou spojenectví s Umrlčí hlídkou, které je namířeno proti společnému nepříteli: Obi-Wanovi Kenobimu."
+    },
+    {
+     "c": 15,
+     "nazev": "Zákeřná volba",
+     "original": "Shades of Reason",
+     "datum": "2013-01-26",
+     "popis": "S podporou zločineckého podsvětí Sithové a Umrlčí hlídka zahajují útok na Mandalore."
+    },
+    {
+     "c": 16,
+     "nazev": "Bezpráví",
+     "original": "The Lawless",
+     "datum": "2013-02-02",
+     "popis": "Darth Maul s využitím vévodkyně Satine coby návnady vláká Obi-Wana do pasti."
+    },
+    {
+     "c": 17,
+     "nazev": "Sabotáž",
+     "original": "Sabotage",
+     "datum": "2013-02-09",
+     "popis": "Anakin a Ahsoka vyšetřují smrtící bombový útok v Chrámu Jediů."
+    },
+    {
+     "c": 18,
+     "nazev": "Jedi, která věděla příliš mnoho",
+     "original": "The Jedi Who Knew Too Much",
+     "datum": "2013-02-16",
+     "popis": "Ahsoce nařčené z nemyslitelného zločinu docházejí spojenci i možnosti."
+    },
+    {
+     "c": 19,
+     "nazev": "Chyťte Jedie",
+     "original": "To Catch a Jedi",
+     "datum": "2013-02-23",
+     "popis": "Uprchlice Ahsoka utíká do zločinných hlubin Coruscantu."
+    },
+    {
+     "c": 20,
+     "nazev": "Nepravá Jedi",
+     "original": "The Wrong Jedi",
+     "datum": "2013-03-02",
+     "popis": "Ahsoka souzená za vraždu je vyloučena z řádu Jedi."
+    }
+   ]
+  },
+  {
+   "cislo": 6,
+   "rok": "2014",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Útok z vlastních řad",
+     "original": "The Unknown",
+     "datum": "2014-03-07",
+     "popis": "Klonovaný voják trpí záhadnou duševní poruchou a během bitvy zabije mistryni Jedi."
+    },
+    {
+     "c": 2,
+     "nazev": "Spiknutí",
+     "original": "Conspiracy",
+     "datum": "2014-03-07",
+     "popis": "Voják ARK, Pěťák, je rozhodnutý zjistit, co postihlo jeho přítele Tapa a odhalí tajemství pohřbené hluboko v kaminoanském klonovacím programu."
+    },
+    {
+     "c": 3,
+     "nazev": "Uprchlík",
+     "original": "Fugitive",
+     "datum": "2014-03-07",
+     "popis": "Pěťákovo neúnavné pátrání po odpovědích odhalí záhadný organický implantát neznámého účelu v mozku všech klonovaných vojáků."
+    },
+    {
+     "c": 4,
+     "nazev": "Rozkazy",
+     "original": "Orders",
+     "datum": "2014-03-07",
+     "popis": "Pátrání po odpovědích dovede Pěťáka na Coruscant, kde je nařčen z velezrady a pronásledován ostatními klonovanými vojáky."
+    },
+    {
+     "c": 5,
+     "nazev": "Starý přítel",
+     "original": "An Old Friend",
+     "datum": "2014-03-07",
+     "popis": "Padmé Amidala pomůže nedůvěryhodnému příteli z minulosti odhalit smrtící spiknutí."
+    },
+    {
+     "c": 6,
+     "nazev": "Vzestup Clovise",
+     "original": "The Rise of Clovis",
+     "datum": "2014-03-07",
+     "popis": "Vztah Anakina a Padmé je nedůvěrou okolo Clovise vystaven zkoušce až do bodu zlomu."
+    },
+    {
+     "c": 7,
+     "nazev": "Krize v srdci",
+     "original": "Crisis at the Heart",
+     "datum": "2014-03-07",
+     "popis": "Dohoda Rushe Clovise se separatisty se obrátí proti němu a přivede válku na bankovní svět Scipio."
+    },
+    {
+     "c": 8,
+     "nazev": "Zmizelí: Část 1",
+     "original": "The Disappeared (1)",
+     "datum": "2014-03-07",
+     "popis": "Jar Jar Binks a Mace Windu jsou povoláni na Bardottu, kde dávné a temné proroctví ohrožuje duchovní rovnováhu tohoto mystického světa."
+    },
+    {
+     "c": 9,
+     "nazev": "Zmizelí: Část 2",
+     "original": "The Disappeared (2)",
+     "datum": "2014-03-07",
+     "popis": "Jar Jar Binks a Mace Windu musejí najít zmizelou královnu, než krvelačný klan vyplní temné a starodávné proroctví o získání moci."
+    },
+    {
+     "c": 10,
+     "nazev": "Ztracený",
+     "original": "The Lost One",
+     "datum": "2014-03-07",
+     "popis": "Objev světelného meče Sifo-Dyase přiměje Jedie k obnovení vyšetřování záhadného zmizení tohoto mistra Jedi před více než deseti lety."
+    },
+    {
+     "c": 11,
+     "nazev": "Hlasy",
+     "original": "Voices",
+     "datum": "2014-03-07",
+     "popis": "Yoda je hluboce otřesen, když uslyší hlas Qui-Gona Jinna ze záhrobí, a je rozhodnut odhalit pravdu o tomto tajemství Síly."
+    },
+    {
+     "c": 12,
+     "nazev": "Osud",
+     "original": "Destiny",
+     "datum": "2014-03-07",
+     "popis": "Yoda se vydává do srdce galaxie na starobylý svět, který je zřídlem Síly. Tam podstoupí výcvik, aby odhalil tajemství nesmrtelnosti."
+    },
+    {
+     "c": 13,
+     "nazev": "Oběť",
+     "original": "Sacrifice",
+     "datum": "2014-03-07",
+     "popis": "Yoda na prastarém domovském světě Sithů, Morabandu, čelí sithskému zlu."
+    }
+   ]
+  },
+  {
+   "cislo": 7,
+   "rok": "2020",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Vadná várka",
+     "original": "The Bad Batch",
+     "datum": "2020-02-21",
+     "popis": "V obavě, že separatisté disponují informacemi, které jim umožní předvídat republikovou strategii, infiltrují Rex a Vadná várka separatistickou základnu na Anaxesu."
+    },
+    {
+     "c": 2,
+     "nazev": "Echo v dáli",
+     "original": "A Distant Echo",
+     "datum": "2020-02-28",
+     "popis": "Anakin Skywalker, Rex a Vadná várka sledují signál do zařízení Techno unie na planetě Skako Minor, kde je šokující objev dovede do pasti Wata Tambora."
+    },
+    {
+     "c": 3,
+     "nazev": "Na křídlech keeradaků",
+     "original": "On the Wings of Keeradaks",
+     "datum": "2020-03-06",
+     "popis": "Jedi Anakin Skywalker a klony uniknou z pasti Wata Tambora a pomáhají bránit místní vesnici proti útoku, který nařídil separatistický admirál Trench."
+    },
+    {
+     "c": 4,
+     "nazev": "Nevyřízená záležitost",
+     "original": "Unfinished Business",
+     "datum": "2020-03-13",
+     "popis": "Zatímco republiková armáda se snaží znovu dobýt Anaxes, Anakin Skywalker a Vadná várka pomáhají Echovi infiltrovat nepřátelskou loď a zajistit tak vítězství."
+    },
+    {
+     "c": 5,
+     "nazev": "Trace a její sestra",
+     "original": "Gone With a Trace",
+     "datum": "2020-03-20",
+     "popis": "V coruscantském podsvětí se Ahsoka Tano spřátelí s pilotkou, jejíž sestra pro ni má práci, opravování droidů. Když se však jeden z nich porouchá, musí ho Ahsoka zastavit aniž by odhalila svoji jediskou minulost."
+    },
+    {
+     "c": 6,
+     "nazev": "Dohoda nedohoda",
+     "original": "Deal No Deal",
+     "datum": "2020-03-27",
+     "popis": "Poté, co při letu v Traceině milované lodi se záhadnou zakázkou Rafa odhalí, že převážejí koření pro zlý Pykeský syndikát, učiní Trace zbrklé rozhodnutí, které je všechny ohrozí."
+    },
+    {
+     "c": 7,
+     "nazev": "Nebezpečný dluh",
+     "original": "Dangerous Debt",
+     "datum": "2020-04-03",
+     "popis": "Poté, co je uvězní Pykeové, se Ahsoka a sestry Martezovy odvážně pokoušejí uniknout z pykeské pevnosti na Traceinu loď."
+    },
+    {
+     "c": 8,
+     "nazev": "Opět spolu",
+     "original": "Together Again",
+     "datum": "2020-04-10",
+     "popis": "Ahsoka vyjedná propuštění sester Martezových. Když pak provádí vlastní plán útěku, odhalí identitu osoby, která stojí za pykeskými obchody s kořením."
+    },
+    {
+     "c": 9,
+     "nazev": "Staří, nikoli zapomenutí přátelé",
+     "original": "Old Friends Not Forgotten",
+     "datum": "2020-04-17",
+     "popis": "Ahsoka upozorní Anakina a Obi-Wana na Maulovu skrýš, avšak zpráva Palpatinově zajetí při Grievousově útoku na Coruscant přinutí Jedie k rozhodnutí."
+    },
+    {
+     "c": 10,
+     "nazev": "Skrytý učedník",
+     "original": "The Phantom Apprentice",
+     "datum": "2020-04-24",
+     "popis": "Ahsoka vede republikové klony ve střetu s Maulovými silami na Mandaloru. Maul cítí nadcházející chaos a v zájmu vlastního přežití rozjede vykalkulovaný plán."
+    },
+    {
+     "c": 11,
+     "nazev": "Zhroucení",
+     "original": "Shattered",
+     "datum": "2020-05-01",
+     "popis": "Po úspěšném zajetí Maula na Mandaloru je Ahsočina cesta k Radě Jediů přerušena vydáním rozkazu 66 a její život se obrátí vzhůru nohama."
+    },
+    {
+     "c": 12,
+     "nazev": "Vítězství a smrt",
+     "original": "Victory and Death",
+     "datum": "2020-05-04",
+     "popis": "Ahsoka a Rex musejí využít všechen svůj důvtip i schopnosti, aby přežili turbulentní konec klonových válek."
+    }
+   ]
+  }
+ ]
+}

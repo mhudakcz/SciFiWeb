@@ -1,0 +1,408 @@
+{
+ "tmdb": 202998,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2023",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Mladí Jediové / Yodova mise",
+     "original": "The Young Jedi / Yoda's Mission",
+     "datum": "2023-05-04",
+     "popis": "Jediské ratolesti Kai, Lys a Nubs vyrážejí za prvním dobrodružstvím. Yoda vyšle ratolesti na misi."
+    },
+    {
+     "c": 2,
+     "nazev": "Nashin závod / Ztracená loď Jediů",
+     "original": "Nash's Race Day / The Lost Jedi Ship",
+     "datum": "2023-05-04",
+     "popis": "Nashini jediští přátelé jí pomáhají závodit. Mladí Jediové objeví dlouho ztracenou jediskou loď."
+    },
+    {
+     "c": 3,
+     "nazev": "Uzdrav se, Nubsi / ŠrotObr",
+     "original": "Get Well Nubs / The Junk Giant",
+     "datum": "2023-05-04",
+     "popis": "Kai a Lys hledají lék na Nubsovu nemoc. Mladí Jediové vyrazí chytat zloděje."
+    },
+    {
+     "c": 4,
+     "nazev": "Lys a záchrana na sněžné hoře  / Útok cvičných droidů",
+     "original": "Lys and the Snowy Mountain Rescue / Attack of the Training Droids",
+     "datum": "2023-05-04",
+     "popis": "Ratolesti pomáhají s honáctvím. Kai způsobí problémy, když se pokusí naprogramovat droidy, aby uklidili chrám."
+    },
+    {
+     "c": 5,
+     "nazev": "Hon za želéňkami / Safari",
+     "original": "The Jellyfruit Pursuit / Creature Safari",
+     "datum": "2023-05-04",
+     "popis": "Nash a mladí Jediové hledají ukradené želéňky. Ratolesti narazí na podivného ptáka."
+    },
+    {
+     "c": 6,
+     "nazev": "Eskadra / Obránci lesa",
+     "original": "Squadron / Forest Defenders",
+     "datum": "2023-05-04",
+     "popis": "Jediové otestují své letecké schopnosti. Kai s přáteli hájí domovy lesních stvoření."
+    },
+    {
+     "c": 7,
+     "nazev": "Jedi a zlodějka / Která štěrbina skrývá kibbina",
+     "original": "The Jedi and the Thief / The Missing Kibbin",
+     "datum": "2023-05-04",
+     "popis": "Kai a mistryně Zia musejí získat zpět její ukradenou loď. Mladí Jediové pomohou nájemnému lovci najít ztraceného mazlíčka."
+    },
+    {
+     "c": 8,
+     "nazev": "Dívka a její gargantua / Show musí pokračovat",
+     "original": "The Girl and Her Gargantua / The Show Must Go On",
+     "datum": "2023-08-02",
+     "popis": "Ratolesti stopují uprchlé zvíře. Nashini jediští přátelé pomůžou znovusjednotit její oblíbenou kapelu."
+    },
+    {
+     "c": 9,
+     "nazev": "Princezna a Jediové / Kaiův špatný den",
+     "original": "The Princess and the Jedi / Kai's Bad Day",
+     "datum": "2023-08-02",
+     "popis": "Nash a mladí Jediové přepravují princeznu. Kaiův špatný den ještě zhorší nevydařená mise."
+    },
+    {
+     "c": 10,
+     "nazev": "Návštěvní den / Rostoucí zelené nebezpečí",
+     "original": "Visitor's Day / The Growing Green Danger",
+     "datum": "2023-08-02",
+     "popis": "Jediové hledají artefakt ukradený z městské pouti. Nubs zasadí semínko, které nekontrolovatelně roste."
+    },
+    {
+     "c": 11,
+     "nazev": "Gangulové / Z divokých vajec",
+     "original": "The Ganguls / Bad Eggs",
+     "datum": "2023-08-02",
+     "popis": "Nashini jediští přátelé hledají její ztracený spídr. Hapovy kuchyně se zmocní zvířata."
+    },
+    {
+     "c": 12,
+     "nazev": "Vykolejený padouch / Zloději z Tharnaky",
+     "original": "Off the Rails / The Thieves of Tharnaka",
+     "datum": "2023-08-02",
+     "popis": "Kai a Jediové musejí zastavit Taborrovu vlakovou loupež. Jediové zachraňují záhadný artefakt."
+    },
+    {
+     "c": 13,
+     "nazev": "Strom má potíže / Bráchova kořist",
+     "original": "Tree Troubles / Big Brother's Bounty",
+     "datum": "2023-08-02",
+     "popis": "Jediové chrání Nubsův oblíbený strom. Jediové pomáhají mladé nájemné lovkyni najít jejího bratra."
+    },
+    {
+     "c": 14,
+     "nazev": "Honička s ožehařkou / Kmáni tvorstva",
+     "original": "Charhound Chase / Creature Comforts",
+     "datum": "2023-11-08",
+     "popis": "Kai pomáhá Bellovi s hledáním zaběhlé ožehařky. Lys si oblíbí ztraceného divokého tvora."
+    },
+    {
+     "c": 15,
+     "nazev": "Dobrodružství s Yodou / Pařát v cizích pařátech",
+     "original": "An Adventure with Yoda / The Talon Takeover",
+     "datum": "2023-11-08",
+     "popis": "Yoda se s pomocí mladých Jediů snaží zastavit piráty. Jediové musejí zachránit Taborra před Ganguly."
+    },
+    {
+     "c": 16,
+     "nazev": "Tajemství opálové jeskyně / Střet",
+     "original": "Mystery of the Opal Cave / Clash",
+     "datum": "2023-11-08",
+     "popis": "Mladí Jediové prověřují strašidelnou jeskyni. Kai a jeho jediský rival Djovi spolupracují na misi."
+    },
+    {
+     "c": 17,
+     "nazev": "Drahně v bahně / Přespání na šrotišti",
+     "original": "Stuck in the Muck / Junkyard Sleepover",
+     "datum": "2023-11-08",
+     "popis": "Jediové reagují na nouzové volání. Ratolesti prověřují podivné zvuky na šrotišti."
+    },
+    {
+     "c": 18,
+     "nazev": "Vítr do listových plachet / Tykvobraní",
+     "original": "The Great Leaf Glide / The Harvest Feast",
+     "datum": "2023-11-08",
+     "popis": "Mladí Jediové se učí surfovat na nebi. Kai a jeho přátelé pomůžou rodině se usmířit kvůli hostině."
+    },
+    {
+     "c": 19,
+     "nazev": "Den života / Raxlo vrací úder",
+     "original": "Life Day / Raxlo Strikes Back",
+     "datum": "2023-11-08",
+     "popis": "Jediové pomáhají Wookieeům s přípravou na Den života. Ratolesti chrání wellagriní vejce před Raxlem."
+    },
+    {
+     "c": 20,
+     "nazev": "Dotřes / Na ptáky jsme krátký",
+     "original": "Aftershock / Feather Frenzy",
+     "datum": "2024-02-14",
+     "popis": "Jediové pomáhají princi. Nashinu garáž obsadí velcí tvorové."
+    },
+    {
+     "c": 21,
+     "nazev": "Nejlepší přátelé / Šťastnou cestu, Nubsi",
+     "original": "Best Friends / Happy Trails, Nubs",
+     "datum": "2024-02-14",
+     "popis": "Kai a Nubs spojují síly. Nubse zajmou Gangulové."
+    },
+    {
+     "c": 22,
+     "nazev": "O zkrácených věžích / Spojení sil",
+     "original": "The Tale of Short Spire / The Team Up",
+     "datum": "2024-02-14",
+     "popis": "Jediové pomáhají na Batuu. Taborr a Jediové spolupracují."
+    },
+    {
+     "c": 23,
+     "nazev": "Batuuské jeskyně / Kdo to najde, ten to má",
+     "original": "The Caves of Batuu / Finders Keepers",
+     "datum": "2024-02-14",
+     "popis": "Kai prozkoumává mystickou jeskyni. Jediové pomáhají šrotařce."
+    },
+    {
+     "c": 24,
+     "nazev": "Výstava hvězdných lodí / Nashin hektický den",
+     "original": "The Starship Show / Nash's Super Busy Day",
+     "datum": "2024-02-14",
+     "popis": "Draiven ukradne loď. Kai nabídne pomoc zaneprázdněné Nash."
+    },
+    {
+     "c": 25,
+     "nazev": "Princ a pirát",
+     "original": "The Prince and the Pirate",
+     "datum": "2024-02-14",
+     "popis": "Jediové musí Taborrovi překazit plány na Majáku Hvězdosvit."
+    }
+   ]
+  },
+  {
+   "cislo": 2,
+   "rok": "2024",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Hrdinové a borci / Jedi, nebo pirát",
+     "original": "Heroes and Hotshots / A Jedi or a Pirate",
+     "datum": "2024-08-14",
+     "popis": "Na Tenoo dorazí nový padawan. Kai pomáhá ratolesti."
+    },
+    {
+     "c": 2,
+     "nazev": "Zloději dobytka / Nový objev",
+     "original": "The Rustler Roundup / A New Discovery",
+     "datum": "2024-08-14",
+     "popis": "Kai shání dohromady nerfy. Lys stopuje vzácného tvora."
+    },
+    {
+     "c": 3,
+     "nazev": "Pirátův mazlíček / Tajná loď",
+     "original": "A Pirate's Pet / The Secret Ship",
+     "datum": "2024-08-14",
+     "popis": "Taborr uvězní tvora. Nash se proletí v Inayině lodi."
+    },
+    {
+     "c": 4,
+     "nazev": "Nubsova velká chyba / Záchrana Jedie",
+     "original": "Nubs's Big Mistake / The Jedi Rescue",
+     "datum": "2024-08-14",
+     "popis": "Yoda se připojí k Nubsovi na misi. Wes je zajat."
+    },
+    {
+     "c": 5,
+     "nazev": "Postrach Tenoo / Princ dvojí tváře",
+     "original": "The Terror of Tenoo / The Prince of Masks",
+     "datum": "2024-08-14",
+     "popis": "Je objevena pirátská loď. Cyrusova vesnice potřebuje pomoc."
+    },
+    {
+     "c": 6,
+     "nazev": "Boj o kapelu / Vykořenění",
+     "original": "Battle for the Band / Uprooted",
+     "datum": "2024-08-14",
+     "popis": "Hap se připojí k Jediům na misi. Nubs hledá rostlinu."
+    },
+    {
+     "c": 7,
+     "nazev": "Sobectví v dole / Andravenský okruh",
+     "original": "Mine and Ours / The Andraven Circuit",
+     "datum": "2024-08-14",
+     "popis": "Jediové zachraňují večírek. Přítel Jediů potřebuje pomoc."
+    },
+    {
+     "c": 8,
+     "nazev": "Velká honba za patykvemi / V síti strachu",
+     "original": "The Great Gomgourd Quest / A Sticky Situation",
+     "datum": "2024-08-14",
+     "popis": "Nubs zízkává zpět ukradenou sklizeň. Kai musí čelit strachu."
+    },
+    {
+     "c": 9,
+     "nazev": "Hostina ke Dni života ohrožena / Ztracený poklad Tenoo",
+     "original": "The Missing Life Day Feast / The Lost Treasure of Tenoo",
+     "datum": "2024-08-14",
+     "popis": "Jediové zachraňují Den života. Kai a Djovi čelí Černošroubovi."
+    },
+    {
+     "c": 10,
+     "nazev": "Divoký aklyrr / Lys a ztracený světelný meč",
+     "original": "The Wild Aklyrr / Lys' Lost Lightsaber",
+     "datum": "2024-08-14",
+     "popis": "Jediové pomáhají svému příteli. Lys někdo ukradne její světelný meč."
+    },
+    {
+     "c": 11,
+     "nazev": "Útěk z věže / Splašený tryskový batoh",
+     "original": "Tower Run / The Jumping Jetpack",
+     "datum": "2024-08-14",
+     "popis": "Jediové prchají z Yarrumské věže. Maz Kanat navštíví Tenoo."
+    },
+    {
+     "c": 12,
+     "nazev": "Odmaskován",
+     "original": "Unmasked",
+     "datum": "2025-03-19",
+     "popis": "Jediové pomáhají Cyrusovi bránit domov před piráty."
+    },
+    {
+     "c": 13,
+     "nazev": "Zrovna jako Wes / Raxlo zasahuje",
+     "original": "Just Like Wes / Raxlo to the Rescue",
+     "datum": "2025-03-19",
+     "popis": "Piráti naruší misi. Raxlův harvestor je ukraden."
+    },
+    {
+     "c": 14,
+     "nazev": "Harvestor pomáhá / Malá ztracená droidka",
+     "original": "The Helpful Harvester / Little Lost Droid",
+     "datum": "2025-03-19",
+     "popis": "Raxlo pomáhá se záchranou. Jediové hledají droida."
+    },
+    {
+     "c": 15,
+     "nazev": "Nejrychlejší na Tenoo / Můj chrám, můj hrad",
+     "original": "Tenoo's Fastest / Home Sweet Temple",
+     "datum": "2025-03-19",
+     "popis": "Nash pomáhá závodníkovi. Kai musí spojit síly se zlodějkou."
+    },
+    {
+     "c": 16,
+     "nazev": "Na pomoc ohnistřábům / Poprask v dílně",
+     "original": "The Firehawk Feud / The Chop Shop Calamity",
+     "datum": "2025-03-19",
+     "popis": "Lys pomáhá protivníkovi. Nash a droidi získávají zpět součástku."
+    },
+    {
+     "c": 17,
+     "nazev": "Pooba s velkými problémy / Nejlepší lovečtí parťáci",
+     "original": "Big Pooba Problems / Best Bounty Buddies",
+     "datum": "2025-03-19",
+     "popis": "Nubs potkává dospělého Poobu. Nájemní lovci spojí své síly."
+    },
+    {
+     "c": 18,
+     "nazev": "Zvířata za deštivých dnů / Vylepšení",
+     "original": "The Rainy Day Beast / Upgraded",
+     "datum": "2025-03-19",
+     "popis": "Jediové hledají legendárního tvora. Kai musí zastavit zloděje."
+    },
+    {
+     "c": 19,
+     "nazev": "Cesta do Braccských pustin / Hledání ztracených dunnelů",
+     "original": "Journey to the Bracca Badlands / The Search for the Missing Dunnels",
+     "datum": "2025-03-19",
+     "popis": "Jediové pomáhají s hledáním. Lys nahání uprchlé tvory."
+    },
+    {
+     "c": 20,
+     "nazev": "Potíže v přístavu / Prohození misí",
+     "original": "The Spaceport Setback / The Mission Mixup",
+     "datum": "2025-03-19",
+     "popis": "Kaiův odpočinkový den se zvrtne. Jediové dostanou dvě mise."
+    },
+    {
+     "c": 21,
+     "nazev": "Yodova záchrana / Honba za zkamenělinami",
+     "original": "Yoda Rescue / Fossil Hunt",
+     "datum": "2025-03-19",
+     "popis": "Mladí Jediové zachraňují mistra Yodu. Kai chrání zkameněliny."
+    },
+    {
+     "c": 22,
+     "nazev": "Pamětihodná mise / Nájemný lovec a zlodějka",
+     "original": "A Mission to Remember / The Bounty Hunter and the Thief",
+     "datum": "2025-03-19",
+     "popis": "Jediové pomáhají droidovi. Dojde k nezvyklé spolupráci."
+    },
+    {
+     "c": 23,
+     "nazev": "Bitva o Tenoo",
+     "original": "The Battle of Tenoo",
+     "datum": "2025-03-19",
+     "popis": "Piráti vpadnou na Tenoo a Jediové se brání."
+    }
+   ]
+  },
+  {
+   "cislo": 3,
+   "rok": "2025",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Noví droidí přátelé / Bonanza na Batuu",
+     "original": "The New Droid Friends / Batuu Bonanza",
+     "datum": "2025-12-08",
+     "popis": "Jediové čelí novému protivníkovi. Kai ztratí balíček na Batuu."
+    },
+    {
+     "c": 2,
+     "nazev": "Hudební mela / Noční světla Tenoo",
+     "original": "Music Mayhem / The Night Lights of Tenoo",
+     "datum": "2025-12-08",
+     "popis": "Jediové zachraňují koncert. Táboření se zvrtne."
+    },
+    {
+     "c": 3,
+     "nazev": "Cesta na dno Naboo / Spídrové překvapení",
+     "original": "Journey to the Bottom of Naboo / Speeder Surprise",
+     "datum": "2025-12-08",
+     "popis": "Jediové se snaží předehnat zloděje. Kai pomůže zaběhnutému mláděti."
+    },
+    {
+     "c": 4,
+     "nazev": "Písničky do šrotu / Bell s kapelou",
+     "original": "Scrapping for a Song / Bell and the Band",
+     "datum": "2025-12-08",
+     "popis": "Jediové hledají dárek. Kai a Bell musí zachránit Ember."
+    },
+    {
+     "c": 5,
+     "nazev": "Konat dobro / Nubs a nemotorní bandité",
+     "original": "To Do Good / Nubs and the Bumbling Bandits",
+     "datum": "2025-12-08",
+     "popis": "Taborr má potíže. Nubs se snaží dostihnout bandity."
+    },
+    {
+     "c": 6,
+     "nazev": "Apexx se probouzí / Harvestorové šílenství",
+     "original": "Apexx Awakens / Harvester Madness",
+     "datum": "2025-12-08",
+     "popis": "Rek postaví nového droida. Raxlo vylepší svůj harvestor."
+    },
+    {
+     "c": 7,
+     "nazev": "Získání přátel",
+     "original": "Making Friends",
+     "datum": "2025-12-08",
+     "popis": "Jediové se v boji s Apexxem spojí s Rekem."
+    }
+   ]
+  }
+ ]
+}

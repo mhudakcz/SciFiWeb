@@ -1,0 +1,67 @@
+{
+ "tmdb": 202879,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2024",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Může to bejt dobrodružství",
+     "original": "This Could Be a Real Adventure",
+     "datum": "2024-12-02",
+     "popis": "Děti z obyčejné planety objeví překvapivé tajemství."
+    },
+    {
+     "c": 2,
+     "nazev": "Daleko za Bariérou",
+     "original": "Way, Way Out Past the Barrier",
+     "datum": "2024-12-02",
+     "popis": "Ukvapená zastávka znamená začátek neočekávané cesty."
+    },
+    {
+     "c": 3,
+     "nazev": "Zajímavý astronavigační problém",
+     "original": "Very Interesting, as an Astrogation Problem",
+     "datum": "2024-12-10",
+     "popis": "Záhadný cizinec nabídne našim hrdinům pomoc."
+    },
+    {
+     "c": 4,
+     "nazev": "Nemůžu říct, že bych znal At Attin",
+     "original": "Can't Say I Remember No At Attin",
+     "datum": "2024-12-17",
+     "popis": "Mladí hrdinové čelí překvapení v povědomém prostředí."
+    },
+    {
+     "c": 5,
+     "nazev": "Ty se máš o pirátech hodně co učit",
+     "original": "You Have a Lot to Learn About Pirates",
+     "datum": "2024-12-24",
+     "popis": "Zdánlivě příjemný svět otestuje naše hrdiny jako nic jiného."
+    },
+    {
+     "c": 6,
+     "nazev": "Zase nula kamarádů",
+     "original": "Zero Friends Again",
+     "datum": "2024-12-31",
+     "popis": "Pod tíhou náročné cesty se vzájemné vztahy rozpadají."
+    },
+    {
+     "c": 7,
+     "nazev": "Budeme mít obrovský malér",
+     "original": "We're Gonna Be in So Much Trouble",
+     "datum": "2025-01-07",
+     "popis": "Mladí hrdinové si ještě nikdy nepřipadali tak daleko od domova."
+    },
+    {
+     "c": 8,
+     "nazev": "Praví správňáci",
+     "original": "The Real Good Guys",
+     "datum": "2025-01-14",
+     "popis": "Cesta plná dobrodružství dospěje k překvapivému konci."
+    }
+   ]
+  }
+ ]
+}

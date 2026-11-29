@@ -1,0 +1,58 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import TitleCard from '../../components/TitleCard.astro';
+import { eraTitulu, ery, jeSerial, tituly } from '../../data';
+
+const filmy = tituly.filter((t) => !jeSerial(t));
+const podleEry = ery.map((e) => ({ era: e, list: filmy.filter((t) => eraTitulu(t).slug === e.slug) })).filter((x) => x.list.length);
+---
+
+<Layout title="Filmy" description={`${filmy.length} sci-fi filmů od němé Metropolis po současnost, rozdělených podle ér.`}>
+  <div class="wrap page-head">
+    <p class="hud">🎬 Kino</p>
+    <h1>Filmy</h1>
+    <p>{filmy.length} sci-fi filmů včetně animovaných, od Cesty na Měsíc z roku 1902 po letošní premiéry. Seřazené podle ér, od nejstarších.</p>
+    <nav class="chips era-nav" aria-label="Éry">
+      {
+        podleEry.map(({ era, list }) => (
+          <a class="chip" href={`#${era.slug}`}>
+            {era.nazev} <span class="n">{list.length}</span>
+          </a>
+        ))
+      }
+      <a class="chip" href="/tituly/?druh=film">🔍 Filtrovat filmy</a>
+    </nav>
+  </div>
+
+  <div class="wrap">
+    {
+      podleEry.map(({ era, list }) => (
+        <section class="section" id={era.slug}>
+          <div class="section-head">
+            <div>
+              <p class="hud">{era.roky}</p>
+              <h2>{era.nazev}</h2>
+              <p>{era.popis}</p>
+            </div>
+            <span class="muted">{list.length} filmů</span>
+          </div>
+          <div class="grid">
+            {list.map((t) => (
+              <TitleCard titul={t} />
+            ))}
+          </div>
+        </section>
+      ))
+    }
+  </div>
+</Layout>
+
+<style>
+  .era-nav {
+    margin-top: 22px;
+  }
+
+  .section {
+    scroll-margin-top: 72px;
+  }
+</style>

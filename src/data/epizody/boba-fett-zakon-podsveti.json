@@ -1,0 +1,60 @@
+{
+ "tmdb": 115036,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2021",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Kapitola 1: Cizinec v cizí zemi",
+     "original": "Chapter 1: Stranger in a Strange Land",
+     "datum": "2021-12-29",
+     "popis": "Boba Fett uděluje audienci."
+    },
+    {
+     "c": 2,
+     "nazev": "Kapitola 2: Kmeny Tatooinu",
+     "original": "Chapter 2: The Tribes of Tatooine",
+     "datum": "2022-01-05",
+     "popis": "Boba Fett čelí na Tatooinu novým protivníkům."
+    },
+    {
+     "c": 3,
+     "nazev": "Kapitola 3: Ulice Mos Espy",
+     "original": "Chapter 3: The Streets of Mos Espa",
+     "datum": "2022-01-12",
+     "popis": "Boba Fett se musí vypořádat s dvěma velmi rozdílnými hrozbami."
+    },
+    {
+     "c": 4,
+     "nazev": "Kapitola 4: Bouře se blíží",
+     "original": "Chapter 4: The Gathering Storm",
+     "datum": "2022-01-19",
+     "popis": "Boba Fett se spřáhne s Fennec Shand."
+    },
+    {
+     "c": 5,
+     "nazev": "Kapitola 5: Návrat Mandaloriana",
+     "original": "Chapter 5: Return of the Mandalorian",
+     "datum": "2022-01-26",
+     "popis": "Objevuje se nečekaný spojenec."
+    },
+    {
+     "c": 6,
+     "nazev": "Kapitola 6: Z pouště přichází cizinec",
+     "original": "Chapter 6: From the Desert Comes a Stranger",
+     "datum": "2022-02-02",
+     "popis": "Tajemství jsou odhalena a Boba Fett se dozví novou informaci."
+    },
+    {
+     "c": 7,
+     "nazev": "Kapitola 7: Ve jménu cti",
+     "original": "Chapter 7: In the Name of Honor",
+     "datum": "2022-02-09",
+     "popis": "Boba Fett a Fennec Shand čelí eskalujícímu konfliktu."
+    }
+   ]
+  }
+ ]
+}

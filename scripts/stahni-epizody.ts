@@ -22,6 +22,32 @@ const SERIALY = [
   'cerveny-trpaslik',
   'battlestar-galactica',
   'hvezdna-brana',
+  'star-trek-animovany-serial',
+  'star-trek-enterprise',
+  'star-trek-lower-decks',
+  'star-trek-fenomen',
+  'star-trek-short-treks',
+  'star-trek-akademie-hvezdne-flotily',
+  'mandalorian',
+  'andor',
+  'star-wars-clone-wars-2003',
+  'star-wars-klonove-valky',
+  'star-wars-povstalci',
+  'star-wars-odboj',
+  'star-wars-vadna-varka',
+  'star-wars-vize',
+  'boba-fett-zakon-podsveti',
+  'obi-wan-kenobi',
+  'star-wars-pribehy-rytiru-jedi',
+  'ahsoka',
+  'star-wars-dobrodruzstvi-mladych-jediu',
+  'akolytka',
+  'star-wars-pribehy-z-imperia',
+  'star-wars-bludna-banda',
+  'hvezdna-brana-atlantida',
+  'hvezdna-brana-hluboky-vesmir',
+  'battlestar-galactica-1978',
+  'caprica',
 ];
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -66,7 +92,10 @@ async function stahni(slug: string) {
       api(`tv/${id}/season/${s.season_number}?language=en-US`),
     ]);
     const enPodleCisla = new Map(en.episodes.map((e: { episode_number: number }) => [e.episode_number, e]));
-    const epizody: Epizoda[] = cs.episodes.map((e: any) => {
+    // Jen odvysílané díly – ohlášené budoucí řady by byly prázdné
+    const dnes = new Date().toISOString().slice(0, 10);
+    const odvysilane = cs.episodes.filter((e: any) => e.air_date && e.air_date <= dnes);
+    const epizody: Epizoda[] = odvysilane.map((e: any) => {
       const anglicky: any = enPodleCisla.get(e.episode_number) ?? {};
       const csNazev = zastupny(e.name) ? undefined : e.name.trim();
       const enNazev = zastupny(anglicky.name) ? undefined : anglicky.name?.trim();

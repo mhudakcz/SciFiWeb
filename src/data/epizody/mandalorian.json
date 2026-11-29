@@ -1,0 +1,191 @@
+{
+ "tmdb": 82856,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2019",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Kapitola 1: Mandalorian",
+     "original": "Chapter 1: The Mandalorian",
+     "datum": "2019-11-12",
+     "popis": "Po pádu galaktického Galaktického impéria, ve světě plném bezpráví, přijímá osamělý nájemný lovec oděný v beskarové zbroji lukrativní, leč velmi záhadnou zakázku."
+    },
+    {
+     "c": 2,
+     "nazev": "Kapitola 2: Dítě",
+     "original": "Chapter 2: The Child",
+     "datum": "2019-11-15",
+     "popis": "Mandalorian našel, co hledal, avšak jeho loď rozebrali pouštní sběrači a její díly si odvezli. Chce-li se nájemný lovec dostat z planety, bude muset uzavřít velmi nebezpečný obchod."
+    },
+    {
+     "c": 3,
+     "nazev": "Kapitola 3: Hřích",
+     "original": "Chapter 3: The Sin",
+     "datum": "2019-11-22",
+     "popis": "Bojem znavený Mandalorian se vrací za svým klientem, aby si převzal odměnu a uzdravil své rány. Situace se však zkomplikuje a to, co mělo být jednoduchou zakázkou, se stane mnohem nebezpečnějším podnikem, než by kdokoli čekal."
+    },
+    {
+     "c": 4,
+     "nazev": "Kapitola 4: Útočiště",
+     "original": "Chapter 4: Sanctuary",
+     "datum": "2019-11-29",
+     "popis": "Po téměř nevydařeném útěku se Mandalorian skrývá na odlehlé planetě. Setkává se s bývalou výsadkářkou, se kterou vycvičí místní farmáře tak, aby dokázali čelit nájezdníkům."
+    },
+    {
+     "c": 5,
+     "nazev": "Kapitola 5: Pistolník",
+     "original": "Chapter 5: The Gunslinger",
+     "datum": "2019-12-06",
+     "popis": "Mandalorianovi zkříží cestu novopečený nájemný lovec. Sebevědomý mladý muž si troufá na kořist, která je nad jeho síly, a tak požádá ostříleného Mandaloriana o pomoc."
+    },
+    {
+     "c": 6,
+     "nazev": "Kapitola 6: Vězeň",
+     "original": "Chapter 6: The Prisoner",
+     "datum": "2019-12-13",
+     "popis": "Mandalorian se přidá k různorodé partičce nemilosrdných žoldáků. Jejich mise je velmi nebezpečná a navíc mnohem obtížnější, než se na první pohled zdálo."
+    },
+    {
+     "c": 7,
+     "nazev": "Kapitola 7: Zúčtování",
+     "original": "Chapter 7: The Reckoning",
+     "datum": "2019-12-18",
+     "popis": "Starý rival nabídne Mandalorianovi smír. S nadějí, že se mu podaří vyřešit spory bez dalšího krveprolévání, Mandalorian nabídku přijímá. Některé scény mohou mít negativní vliv na diváky citlivější na světlo."
+    },
+    {
+     "c": 8,
+     "nazev": "Kapitola 8: Vykoupení",
+     "original": "Chapter 8: Redemption",
+     "datum": "2019-12-27",
+     "popis": "Mandalorian a jeho spojenci jsou obklíčeni. Jejich mocný nepřítel je obeznámen s minulostí každého z nich a hodlá se postarat, aby neměli žádnou budoucnost."
+    }
+   ]
+  },
+  {
+   "cislo": 2,
+   "rok": "2020",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Kapitola 9: Šerif",
+     "original": "Chapter 9: The Marshal",
+     "datum": "2020-10-30",
+     "popis": "Nájemný lovec putuje na Vnější okraj, aby našel jiné Mandaloriany."
+    },
+    {
+     "c": 2,
+     "nazev": "Kapitola 10: Pasažérka",
+     "original": "Chapter 10: The Passenger",
+     "datum": "2020-11-06",
+     "popis": "Mandalorian musí podniknout riskantní cestu se zvláštní pasažérkou a drahocenným nákladem."
+    },
+    {
+     "c": 3,
+     "nazev": "Kapitola 11: Dědička",
+     "original": "Chapter 11: The Heiress",
+     "datum": "2020-11-13",
+     "popis": "Mandalorian se odvažuje na rozbouřené moře a získává nečekané spojence."
+    },
+    {
+     "c": 4,
+     "nazev": "Kapitola 12: Infiltrace",
+     "original": "Chapter 12: The Siege",
+     "datum": "2020-11-20",
+     "popis": "Mandalorian spojuje síly se starými spojenci a pomáhá jim podniknout nebezpečnou misi."
+    },
+    {
+     "c": 5,
+     "nazev": "Kapitola 13: Jedi",
+     "original": "Chapter 13: The Jedi",
+     "datum": "2020-11-27",
+     "popis": "Mandalorian cestuje na planetu, které vládne krutá místodržící. Ta má však velice mocnou nepřítelkyni."
+    },
+    {
+     "c": 6,
+     "nazev": "Kapitola 14: Tragédie",
+     "original": "Chapter 14: The Tragedy",
+     "datum": "2020-12-04",
+     "popis": "Mandalorian a Dítě cestují na místo, kde stával prastarý chrám."
+    },
+    {
+     "c": 7,
+     "nazev": "Kapitola 15: Přesvědčení",
+     "original": "Chapter 15: The Believer",
+     "datum": "2020-12-11",
+     "popis": "Aby mohl bojovat proti zbytkům Impéria, musí Mandalorian vyhledat pomoc starého nepřítele."
+    },
+    {
+     "c": 8,
+     "nazev": "Kapitola 16: Záchrana",
+     "original": "Chapter 16: The Rescue",
+     "datum": "2020-12-18",
+     "popis": "Mandalorian a jeho spojenci podnikají nebezpečnou záchrannou misi."
+    }
+   ]
+  },
+  {
+   "cislo": 3,
+   "rok": "2023",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Kapitola 17: Odpadlík",
+     "original": "Chapter 17: The Apostate",
+     "datum": "2023-03-01",
+     "popis": "Mandalorian se vydává na důležitou cestu."
+    },
+    {
+     "c": 2,
+     "nazev": "Kapitola 18: Doly na Mandaloru",
+     "original": "Chapter 18: The Mines of Mandalore",
+     "datum": "2023-03-08",
+     "popis": "Mandalorian a Grogu prozkoumávají zničenou planetu."
+    },
+    {
+     "c": 3,
+     "nazev": "Kapitola 19: Obrácení",
+     "original": "Chapter 19: The Convert",
+     "datum": "2023-03-15",
+     "popis": "Na Coruscantu podstupují bývalí imperiálové probační program Nové republiky."
+    },
+    {
+     "c": 4,
+     "nazev": "Kapitola 20: Nalezenec",
+     "original": "Chapter 20: The Foundling",
+     "datum": "2023-03-22",
+     "popis": "Din Djarin se vrací k utajené mandalorianské buňce."
+    },
+    {
+     "c": 5,
+     "nazev": "Kapitola 21: Pirát",
+     "original": "Chapter 21: The Pirate",
+     "datum": "2023-03-29",
+     "popis": "Obyvatelé planety Nevarro potřebují ochránit před útokem pirátského krále."
+    },
+    {
+     "c": 6,
+     "nazev": "Kapitola 22: Žoldnéři",
+     "original": "Chapter 22: Guns for Hire",
+     "datum": "2023-04-05",
+     "popis": "Mandalorian navštíví svět plný blahobytu."
+    },
+    {
+     "c": 7,
+     "nazev": "Kapitola 23: Spiknutí",
+     "original": "Chapter 23: The Spies",
+     "datum": "2023-04-12",
+     "popis": "Přeživší vycházejí z úkrytu."
+    },
+    {
+     "c": 8,
+     "nazev": "Kapitola 24: Návrat",
+     "original": "Chapter 24: The Return",
+     "datum": "2023-04-19",
+     "popis": "Mandalorian a jeho spojenci čelí nepřátelům."
+    }
+   ]
+  }
+ ]
+}

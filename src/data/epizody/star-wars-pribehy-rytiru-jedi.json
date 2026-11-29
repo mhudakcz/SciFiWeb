@@ -1,0 +1,53 @@
+{
+ "tmdb": 203085,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2022",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Život a smrt",
+     "original": "Life and Death",
+     "datum": "2022-10-26",
+     "popis": "Dítě projde přechodovým rituálem s nečekaným výsledkem."
+    },
+    {
+     "c": 2,
+     "nazev": "Spravedlnost",
+     "original": "Justice",
+     "datum": "2022-10-26",
+     "popis": "Dva Jediové jsou nasazeni k vyřešení situace s rukojmím na vzdálené planetě."
+    },
+    {
+     "c": 3,
+     "nazev": "Volba",
+     "original": "Choices",
+     "datum": "2022-10-26",
+     "popis": "Rytíři Jedi vyšetřují záhadnou smrt jednoho z nich."
+    },
+    {
+     "c": 4,
+     "nazev": "Sithský lord",
+     "original": "The Sith Lord",
+     "datum": "2022-10-26",
+     "popis": "Mistryně Jedi provede znepokojivé odhalení."
+    },
+    {
+     "c": 5,
+     "nazev": "Cvičení dělá mistra",
+     "original": "Practice Makes Perfect",
+     "datum": "2022-10-26",
+     "popis": "Jediskou padawanku čeká zdánlivě nezvládnutelné cvičení."
+    },
+    {
+     "c": 6,
+     "nazev": "Rozhodnutí",
+     "original": "Resolve",
+     "datum": "2022-10-26",
+     "popis": "Bývalá členka řádu Jedi čelí pravdě, podle které nemůže být něčím, čím není."
+    }
+   ]
+  }
+ ]
+}

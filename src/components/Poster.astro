@@ -1,5 +1,5 @@
 ---
-import { hashSlug, subzanrBySlug, typy } from '../data';
+import { hashSlug, subzanrBySlug, zkratkaTypu } from '../data';
 import type { Titul } from '../data';
 import plakaty from '../data/plakaty.json';
 
@@ -206,7 +206,7 @@ const svetla2 = `hsl(${hue2} 100% 70%)`;
   </svg>)}
   {naSirku && <img class="blur" src={foto} alt="" aria-hidden="true" loading="lazy" decoding="async" />}
   {foto && <img src={foto} alt={`Plakát: ${titul.nazev}`} loading="lazy" decoding="async" width="500" height="750" />}
-  <span class="badge">{typy[titul.typ].zkratka}</span>
+  <span class="badge">{zkratkaTypu(titul)}</span>
   <div class="cap">
     <span class="nazev">{titul.nazev}</span>
     <span class="rok">{titul.rok}</span>

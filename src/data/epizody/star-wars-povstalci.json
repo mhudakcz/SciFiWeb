@@ -1,0 +1,513 @@
+{
+ "tmdb": 60554,
+ "rady": [
+  {
+   "cislo": 1,
+   "rok": "2014",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Droidi v nesnázích",
+     "original": "Droids in Distress",
+     "datum": "2014-10-13",
+     "popis": "Povstalci zachytí dodávku zbraní určenou pro Impérium a omylem nalodí dvojici droidů."
+    },
+    {
+     "c": 2,
+     "nazev": "Ukradená stíhačka",
+     "original": "Fighter Flight",
+     "datum": "2014-10-20",
+     "popis": "Dva členové povstalecké posádky na běžné pochůzce ukradnou imperiální vozidlo."
+    },
+    {
+     "c": 3,
+     "nazev": "Tajemství starých mistrů",
+     "original": "Rise of the Old Masters",
+     "datum": "2014-10-27",
+     "popis": "Povstalecká posádka podnikne smělou záchrannou misi a musí čelit silnému protivníkovi."
+    },
+    {
+     "c": 4,
+     "nazev": "Imperiální akademie",
+     "original": "Breaking Ranks",
+     "datum": "2014-11-03",
+     "popis": "Ezra infiltruje lothalskou akademii pro mladé Imperiály, kde Impérium identifikuje děti citlivé na Sílu a indoktrinuje mládež Lothalu. Ezra získá informace, které jsou zásadní pro činnost povstalců."
+    },
+    {
+     "c": 5,
+     "nazev": "Útok z temnot",
+     "original": "Out of Darkness",
+     "datum": "2014-11-10",
+     "popis": "Dva členové posádky ztroskotají během dodávky zásob na zdánlivě opuštěném místě, kde ale nejsou sami."
+    },
+    {
+     "c": 6,
+     "nazev": "Den Impéria",
+     "original": "Empire Day",
+     "datum": "2014-11-17",
+     "popis": "Tseebo, starý přítel Ezrových rodičů, požádá posádku o pomoc s únikem z planety. Tseebo odhalil informace týkající se plánu, který Impérium chystá pro Lothal, a možná má i informace o Ezrových rodičích."
+    },
+    {
+     "c": 7,
+     "nazev": "Síla v temnotách",
+     "original": "Gathering Forces",
+     "datum": "2014-11-24",
+     "popis": "Dva členové povstalecké posádky chrání imperiálního dezertéra a jeho informace. Pokusí se rozptýlit vojáky Impéria, kteří je pronásledují, což vyústí v konflikt."
+    },
+    {
+     "c": 8,
+     "nazev": "Cesta Jediů",
+     "original": "Path of the Jedi",
+     "datum": "2015-01-05",
+     "popis": "Jeden člen povstalecké posádky musí čelit velké výzvě, aby se mohl stát lepším členem týmu."
+    },
+    {
+     "c": 9,
+     "nazev": "Idiotův šik",
+     "original": "Idiot's Array",
+     "datum": "2015-01-19",
+     "popis": "Posádce se nevyplatí hazardní hra, kvůli které musí přepravit nezvyklý náklad."
+    },
+    {
+     "c": 10,
+     "nazev": "Vize a naděje",
+     "original": "Vision of Hope",
+     "datum": "2015-02-02",
+     "popis": "Během setkání těch, kteří se chtějí postavit Impériu, zjistí posádka něco nečekaného."
+    },
+    {
+     "c": 11,
+     "nazev": "Hlas svobody",
+     "original": "Call to Action",
+     "datum": "2015-02-09",
+     "popis": "Povstalci cílí na důležitou síť Impéria, v důsledku čehož stoupá povědomí o jejich činech."
+    },
+    {
+     "c": 12,
+     "nazev": "Povstalec povstal",
+     "original": "Rebel Resolve",
+     "datum": "2015-02-23",
+     "popis": "Povstalci zaútočí na kurýra Impéria, aby získali informace, které by jim pomohly s nebezpečným pokusem o záchranu."
+    },
+    {
+     "c": 13,
+     "nazev": "Požár napříč galaxií",
+     "original": "Fire Across the Galaxy",
+     "datum": "2015-03-02",
+     "popis": "Poté, co se povstalcům povede odvážná záchrana, zvýší se zabezpečení Impéria. Posádka je kvůli tomu nucena volat o pomoc."
+    }
+   ]
+  },
+  {
+   "cislo": 2,
+   "rok": "2015",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Ztracení velitelé",
+     "original": "The Lost Commanders",
+     "datum": "2015-10-14",
+     "popis": "Ahsoka pošle posádku rebelů, aby našla válečného hrdinu a rekrutovala ho pro jejich věc, ale když zjistí, že je to kapitán Rex, ohrozí misi nedůvěra."
+    },
+    {
+     "c": 2,
+     "nazev": "Relikvie Staré republiky",
+     "original": "Relics of the Old Republic",
+     "datum": "2015-10-21",
+     "popis": "Ezra a posádka se začínají přátelit s kapitánem Rexem a jeho kolegy a společně se snaží odrazit útok agenta Kalluse."
+    },
+    {
+     "c": 3,
+     "nazev": "Vždy jsou dva",
+     "original": "Always Two There Are",
+     "datum": "2015-10-28",
+     "popis": "Ezra, Sabine, Zeb a Chopper se vydají na opuštěnou lékařskou stanici, aby zachránili zásoby, ale přeruší je přílet inkvizitorů."
+    },
+    {
+     "c": 4,
+     "nazev": "Bratři na Zlomeném rohu",
+     "original": "Brothers of the Broken Horn",
+     "datum": "2015-11-04",
+     "popis": "Ezra a Chopper letí na Phantomovi prošetřit nouzové volání z pašerácké lodi, kde je Ezra v pokušení přidat se k posádce Hondy Ohnaky."
+    },
+    {
+     "c": 5,
+     "nazev": "Křídla mistrovství",
+     "original": "Wings of the Master",
+     "datum": "2015-11-11",
+     "popis": "Hera se vydá na nebezpečnou misi, aby získala novou loď, B-Wing, pomocí které by prolomila blokádu a zvrátila průběh rozhodujícího boje proti Impériu."
+    },
+    {
+     "c": 6,
+     "nazev": "Pokrevní sestry",
+     "original": "Blood Sisters",
+     "datum": "2015-11-18",
+     "popis": "Sabine doprovází kurýra s tajnými informacemi zásadními pro povstání na místo setkání. Na misi musí bojovat proti staré kamarádce a parťačce."
+    },
+    {
+     "c": 7,
+     "nazev": "Gravitační past",
+     "original": "Stealth Strike",
+     "datum": "2015-11-25",
+     "popis": "Nová imperiální loď zajme Ezru, velitele Sata a jeho posádku, takže se Kanan a klon musí přestrojit za stormtroopery, aby povstalce osvobodili."
+    },
+    {
+     "c": 8,
+     "nazev": "Budoucnost Síly",
+     "original": "The Future of the Force",
+     "datum": "2015-12-02",
+     "popis": "Ezra s Kananem mají za úkol prošetřit, co inkvizitoři provádí. Zjistí, že unášejí nemluvňata citlivá na Sílu."
+    },
+    {
+     "c": 9,
+     "nazev": "Odkaz",
+     "original": "Legacy",
+     "datum": "2015-12-09",
+     "popis": "Ezra obdrží vizi Síly o svých rodičích a společně s Kananem se vydá na Lothal, aby to prošetřil. Flotila povstalců mezitím unikne imperiálnímu útoku na Garel."
+    },
+    {
+     "c": 10,
+     "nazev": "Princezna na Lothalu",
+     "original": "A Princess on Lothal",
+     "datum": "2016-01-20",
+     "popis": "Na Lothal je poslána pomoc Bailu Organovi s loděmi pro povstaleckou flotilu, ale imperiální uzávěra přinutí povstalce vytvořit nový plán, jak vozidla ukrást."
+    },
+    {
+     "c": 11,
+     "nazev": "Protektor z Concord Dawn",
+     "original": "The Protector of Concord Dawn",
+     "datum": "2016-01-27",
+     "popis": "Povstalci potřebují kvůli nátlaku Impéria nové cesty v hyperprostoru a najdou zkratku, ale nejdřív musí získat svolení od vůdce blízké soustavy."
+    },
+    {
+     "c": 12,
+     "nazev": "Legendy Lasatů",
+     "original": "Legends of the Lasat",
+     "datum": "2016-02-03",
+     "popis": "Povstalce překvapí, když objeví dva lasatské uprchlíky, a společně se musí vyhnout Impériu, aby lasaty dostali na jejich předpovězenou novou domovskou planetu."
+    },
+    {
+     "c": 13,
+     "nazev": "Volání",
+     "original": "The Call",
+     "datum": "2016-02-10",
+     "popis": "Posádka se vydá na misi, aby získala palivo pro flotilu povstalců a ochránila vesmírné bytosti z důlního provozu, který ohrožuje jejich životy."
+    },
+    {
+     "c": 14,
+     "nazev": "Návrat domů",
+     "original": "Homecoming",
+     "datum": "2016-02-17",
+     "popis": "Když se povstalci spojí s bojovníkem za svobodu, aby ukradli imperiální transportér bombardující jeho planetu, zjistí, že má onen bojovník za svobodu možná jiné úmysly."
+    },
+    {
+     "c": 15,
+     "nazev": "Válečnická čest",
+     "original": "The Honorable Ones",
+     "datum": "2016-02-24",
+     "popis": "Po nevydařeném přepadení Impéria spolu Zeb a agent Kallus uvíznou na izolované ledové planetě a musí se rozhodnout, jestli budou spolupracovat, nebo čelit jisté smrti."
+    },
+    {
+     "c": 16,
+     "nazev": "Závoj Temnoty",
+     "original": "Shroud of Darkness",
+     "datum": "2016-03-02",
+     "popis": "Kanan, Ezra a Ahsoka se vrátí do Chrámu Jediů na Lothalu, kde chtějí od Yody zjistit, jak je inkvizitoři dokážou vždy vystopovat."
+    },
+    {
+     "c": 17,
+     "nazev": "Zapomenutý droid",
+     "original": "The Forgotten Droid",
+     "datum": "2016-03-16",
+     "popis": "Chopper zůstane sám na imperiální základně a k velkému překvapení se spřátelí s imperiálním droidem, díky čemuž objeví základnu pro povstalce."
+    },
+    {
+     "c": 18,
+     "nazev": "Záhada Chopperovy základny",
+     "original": "The Mystery of Chopper Base",
+     "datum": "2016-03-23",
+     "popis": "Kanan, Ezra a Ahsoka se připravují na odlet, aby zjistili Vaderovo tajemství. Povstalci mezitím najdou způsob, jak odrazit útoky predátorů obývajících planetu."
+    },
+    {
+     "c": 19,
+     "nazev": "Soumrak učedníka – 1+2. část",
+     "original": "Twilight of the Apprentice",
+     "datum": "2016-03-30",
+     "popis": "Poté, co Kanan, Ezra a Ahsoka získají informace o Sithu, bojují s pomocí nového spojence proti inkvizitorům, ale po příchodu Vadera jsou přemoženi."
+    }
+   ]
+  },
+  {
+   "cislo": 3,
+   "rok": "2016",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Krůčky do temnoty- Část 1+2",
+     "original": "Steps Into Shadow",
+     "datum": "2016-09-24",
+     "popis": "Ezra, Sabine, Zeb, Sekáč a Hera se vydávají zachránit Hondo Ohnaka, zatímco Kanan najde prastarou silovou bytost známou jako Bendu."
+    },
+    {
+     "c": 2,
+     "nazev": "Holokrony osudu",
+     "original": "The Holocrons of Fate",
+     "datum": "2016-10-01",
+     "popis": "Maul zajme posádku lodi zvané Stín. Zachránit ji mohou jen Ezra s Kananem a to tak, že pro Maula získají prastarý sithský artefakt."
+    },
+    {
+     "c": 3,
+     "nazev": "Záchrana Wedge Antillese",
+     "original": "The Antilles Extraction",
+     "datum": "2016-10-08",
+     "popis": "Sabine se v přestrojení vetře na Imperiální akademii, aby pomohla několika mladým pilotům zběhnout k povstalcům."
+    },
+    {
+     "c": 4,
+     "nazev": "Hrdinové Hery",
+     "original": "Hera's Heroes",
+     "datum": "2016-10-15",
+     "popis": "Hera se vrací na svou rodnou planetu Ryloth, aby spolu s posádkou lodi zvané Stín získala důležitý rodinný talisman."
+    },
+    {
+     "c": 5,
+     "nazev": "Poslední bitva",
+     "original": "The Last Battle",
+     "datum": "2016-10-22",
+     "popis": "Kapitán Rex, Ezra, Kanan, Zeb a Chopper jsou zajati bitevními droidy, kteří stále čekají na svou poslední bitvu klonových válek."
+    },
+    {
+     "c": 6,
+     "nazev": "Imperiální superkomanda",
+     "original": "Imperial Supercommandos",
+     "datum": "2016-11-05",
+     "popis": "Povstalci ztratí spojení s protektory z planety Concord Dawn. Ezra, Sabine a Fenn Rau se vypraví zjistit, co se stalo. V základně však narazí na Mandaloriany věrné Impériu."
+    },
+    {
+     "c": 7,
+     "nazev": "Železná skvadra",
+     "original": "Iron Squadron",
+     "datum": "2016-11-19",
+     "popis": "Ezra a Sabine se pokusí navázat přátelství s posádkou dospívajících válečníků, kteří bezhlavě riskují své životy při obraně svého domova."
+    },
+    {
+     "c": 8,
+     "nazev": "Mise na Wynkahthu",
+     "original": "The Wynkahthu Job",
+     "datum": "2016-11-26",
+     "popis": "Povstalci se spojí s prohnanými pašeráky a vydají se s nimi na opuštěný imperiální frachťák plný zbraní. Záhy však zjistí, že jejich mise je mnohem nebezpečnější, než očekávali."
+    },
+    {
+     "c": 9,
+     "nazev": "Tajný spojenec",
+     "original": "An Inside Man",
+     "datum": "2016-12-03",
+     "popis": "Ezra a Kanan se vplíží do imperiální továrny na Lothalu, aby získali informace o nové zbrani Impéria. Z továrny se však mohou dostat pouze za pomoci nečekaného tajného spojence."
+    },
+    {
+     "c": 10,
+     "nazev": "Vize a hlasy",
+     "original": "Visions and Voices",
+     "datum": "2016-12-10",
+     "popis": "Ezru sužují vize, ve kterých je Maul. A tak se spolu s Maulem vydá přes celou galaxii, aby pomocí tajemného rituálu své pouto k Maulovi přeťal."
+    },
+    {
+     "c": 11,
+     "nazev": "Tajemství Geonosis: Část 1",
+     "original": "Ghosts of Geonosis (1)",
+     "datum": "2017-01-07",
+     "popis": "Povstalci se vrací na planetu Geonosis, kde mají najít ztracenou četu vojáků, která měla prošetřit podezřelou aktivitu. Hrdinové učiní překvapivý objev."
+    },
+    {
+     "c": 12,
+     "nazev": "Tajemství Geonosis: Část 2",
+     "original": "Ghosts of Geonosis (2)",
+     "datum": "2017-01-07",
+     "popis": "Poté, co posádka lodi zvané Stín nalezne ztraceného povstalce, odhalí na Geonosis i další tajemství, které musí skrýt před Impériem."
+    },
+    {
+     "c": 13,
+     "nazev": "Vyzvědač",
+     "original": "Warhead",
+     "datum": "2017-01-14",
+     "popis": "Zeb a Chopper přinesou z antallonské divočiny do základny povstalců porouchaného droida. Brzy však zjistí, že je to imperiální vyzvědač, naprogramovaný k likvidaci povstalců."
+    },
+    {
+     "c": 14,
+     "nazev": "Odkaz Temného meče",
+     "original": "Trials of the Darksaber",
+     "datum": "2017-01-21",
+     "popis": "Sabine se musí proti své vůli ujmout prastaré mandalorianské zbraně, aby mohla sjednotit svůj lid a získat ho na stranu povstalců. Je to však náročnější úkol, než čekala."
+    },
+    {
+     "c": 15,
+     "nazev": "Návrat na Mandalore",
+     "original": "Legacy of Mandalore",
+     "datum": "2017-02-18",
+     "popis": "Sabine se spolu s Kananem a Ezrou vrací na svou domovskou planetu Mandalore s cílem získat Mandaloriany pro Povstání. Brzy však zjistí, že doma není vítána."
+    },
+    {
+     "c": 16,
+     "nazev": "Zrádce Impéria",
+     "original": "Through Imperial Eyes",
+     "datum": "2017-02-25",
+     "popis": "Povstalci se snaží zachránit svého tajného agenta z imperiální flotily dřív, než zákeřný velkoadmirál Thrawn odhalí jeho skutečnou totožnost."
+    },
+    {
+     "c": 17,
+     "nazev": "Tajný náklad",
+     "original": "Secret Cargo",
+     "datum": "2017-03-04",
+     "popis": "Posádka lodi zvané Stín musí přes celou galaxii převézt osobu důležitou pro Povstání. V patách jim však jsou imperiálové v čele s velkoadmirálem Thrawnem."
+    },
+    {
+     "c": 18,
+     "nazev": "Droidí dvojitý agent",
+     "original": "Double Agent Droid",
+     "datum": "2017-03-11",
+     "popis": "Povstalecký astromech Chopper a AP-5 spolu vniknou na imperiální stanici, aby získali potřebné přístupové kódy. Tam však imperiálové jednoho z droidů přeprogramují na svoji stranu."
+    },
+    {
+     "c": 19,
+     "nazev": "Dvě slunce",
+     "original": "Twin Suns",
+     "datum": "2017-03-18",
+     "popis": "Ezru opět sužují vize s Maulem a tak se navzdory Heře a Kananovi vypraví na odlehlou pouštní planetu, aby se s bývalým sithským lordem jednou provždy vypořádal."
+    },
+    {
+     "c": 20,
+     "nazev": "Poslední hodina: Část 1",
+     "original": "Zero Hour (1)",
+     "datum": "2017-03-25",
+     "popis": "Během posledních příprav útoku na Lothal je povstalecká eskadra Fénixů zaskočena imperiálním velkoadmirálem Thrawnem, který odhalí jejich tajnou základnu."
+    },
+    {
+     "c": 21,
+     "nazev": "Poslední hodina: Část 2",
+     "original": "Zero Hour (2)",
+     "datum": "2017-03-25",
+     "popis": "Povstalci vedení Herou a Kananem čelí imperiálnímu útoku na Atollonu. Ezra se mezitím pokouší sehnat pomoc odjinud."
+    }
+   ]
+  },
+  {
+   "cislo": 4,
+   "rok": "2017",
+   "epizody": [
+    {
+     "c": 1,
+     "nazev": "Hrdinové Mandaloru – 1. část",
+     "original": "Heroes of Mandalore (1)",
+     "datum": "2017-10-16",
+     "popis": "Sabine vede Ezru, Kanana a armádu dalších Mandalorianů na svou domovskou planetu, aby zachránila svého otce ze spárů Impéria."
+    },
+    {
+     "c": 2,
+     "nazev": "Hrdinové Mandaloru – 2. část",
+     "original": "Heroes of Mandalore (2)",
+     "datum": "2017-10-16",
+     "popis": "Když Sabine zjistí, že Impérium vzkřísilo ničivou zbraň, kterou ona vytvořila, a chce ji použít proti jejímu lidu, musí se rozhodnout, jestli ji zničí, nebo sama použije."
+    },
+    {
+     "c": 3,
+     "nazev": "Ve jménu povstání – 1. část",
+     "original": "In the Name of the Rebellion (1)",
+     "datum": "2017-10-23",
+     "popis": "Ezra a posádka lodi Ghost musí jako členové Povstalecké aliance přijmout misi špehovat imperiální základnu, kterou by raději zničili."
+    },
+    {
+     "c": 4,
+     "nazev": "Ve jménu povstání – 2. část",
+     "original": "In the Name of the Rebellion (2)",
+     "datum": "2017-10-23",
+     "popis": "Ezra a Sabine jsou rozděleni od Hery a Kanana. Připojí se k zoufalé misi Sawa Gerrery najít nepolapitelnou tajnou superzbraň Impéria."
+    },
+    {
+     "c": 5,
+     "nazev": "Okupace",
+     "original": "The Occupation",
+     "datum": "2017-10-30",
+     "popis": "Ezra a posádka Ghostu jsou zavoláni zpátky na Lothal, když se objeví nová imperiální hrozba."
+    },
+    {
+     "c": 6,
+     "nazev": "Let defenderu",
+     "original": "Flight of the Defender",
+     "datum": "2017-10-30",
+     "popis": "Ezra a Sabine ukradnou imperiální prototyp stíhačky TIE, ale musí se spolehnout na nečekanou pomoc, aby Thrawnovi unikli."
+    },
+    {
+     "c": 7,
+     "nazev": "Spřízněné duše",
+     "original": "Kindred",
+     "datum": "2017-11-06",
+     "popis": "Záhadný imperiální agent vystopuje povstalce zpět do skryté základny, a tak musí povstalci důvěřovat zdánlivě nebezpečným domorodým tvorům, kteří jsou ale jiní, než se na první pohled zdá."
+    },
+    {
+     "c": 8,
+     "nazev": "Pavoučí velitelé",
+     "original": "Crawler Commandeers",
+     "datum": "2017-11-06",
+     "popis": "Posádka Ghostu se zoufale snaží dostat do kontaktu s velením povstalců, a tak ukradne těžební vozidlo s vybavením na dálkovou komunikaci."
+    },
+    {
+     "c": 9,
+     "nazev": "Útok rebelů",
+     "original": "Rebel Assault",
+     "datum": "2017-11-13",
+     "popis": "Hera vede odvážný útok proti jednotkám velkoadmirála Thrawna, ale když ten nevyjde podle plánu, musí Hera podniknout troufalý útěk, aby přežila."
+    },
+    {
+     "c": 10,
+     "nazev": "Noc Jediů",
+     "original": "Jedi Night",
+     "datum": "2018-02-19",
+     "popis": "Posádka lodi Ghost infiltruje centrálu Impéria na Lothalu, aby zachránila jednoho ze svých členů."
+    },
+    {
+     "c": 11,
+     "nazev": "Dume",
+     "original": "DUME",
+     "datum": "2018-02-19",
+     "popis": "Posádka lodi Ghost se snaží vzpamatovat po drtivé ztrátě a společně hledají nový cíl a odhodlání."
+    },
+    {
+     "c": 12,
+     "nazev": "Vlci a dveře",
+     "original": "Wolves and a Door",
+     "datum": "2018-02-26",
+     "popis": "Ezra vede posádku Ghostu zpět do Chrámu Jediů na Lothalu, kde zjistí, že Impérium osnuje pro mocná tajemství, jež se v Chrámu ukrývají, ďábelské plány."
+    },
+    {
+     "c": 13,
+     "nazev": "Svět mezi světy",
+     "original": "A World Between Worlds",
+     "datum": "2018-02-26",
+     "popis": "Ostatní povstalci bojují proti jednotkám Impéria mimo zdi Chrámu Jediů, zatímco Ezra získá přístup dovnitř a zažije ohromující zjevení."
+    },
+    {
+     "c": 14,
+     "nazev": "Bláznova naděje",
+     "original": "A Fool's Hope",
+     "datum": "2018-03-05",
+     "popis": "Ezra si vybere každou laskavost, kterou může, aby shromáždil sebranku pro zdánlivě nemožný boj proti guvernérce Pryce a jejím imperiálním jednotkám."
+    },
+    {
+     "c": 15,
+     "nazev": "Rodinné shledání – a rozloučení",
+     "original": "Family Reunion - and Farewell (1)",
+     "datum": "2018-03-05",
+     "popis": "Ezra s jeho povstalecká sebranka získá přístup k centrále Impéria, ale když se Thrawn vrátí, aby je zastavil, musí se Ezra vzdát a čelit většímu zlu."
+    },
+    {
+     "c": 16,
+     "nazev": "16. epizoda",
+     "original": "Family Reunion - and Farewell (2)",
+     "datum": "2018-03-05",
+     "popis": "Ezra and the Ghost crew look to complete their ultimate mission: to liberate Lothal from the clutches of the Empire.",
+     "jazyk": "en"
+    }
+   ]
+  }
+ ]
+}

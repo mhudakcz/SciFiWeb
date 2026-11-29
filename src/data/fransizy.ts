@@ -78,6 +78,50 @@ export const fransizy: Fransiza[] = [
     ],
     hue: 35,
   },
+  {
+    slug: 'hvezdna-brana',
+    nazev: 'Hvězdná brána',
+    od: 1994,
+    kratce: 'Prastarý prstenec, červí díry a tisíce planet za jediným krokem.',
+    popis: [
+      'Film Rolanda Emmericha z roku 1994 přišel s jednoduchým, ale geniálním nápadem: Egypťané nestavěli pyramidy sami, pomohli jim mimozemšťané, a v Gíze leží zařízení, které otevírá cestu ke hvězdám.',
+      'Z filmu vyrostla jedna z nejdelších televizních sci-fi ság. Seriál SG-1 vydržel deset řad a navázaly na něj Atlantida a Universe. Dohromady přes 350 dílů dobrodružství, humoru a vojenského sci-fi.',
+    ],
+    hue: 200,
+  },
+  {
+    slug: 'doctor-who',
+    nazev: 'Doctor Who',
+    od: 1963,
+    kratce: 'Pán času, TARDIS a vesmír Britské televize, který se rozrůstá přes šedesát let.',
+    popis: [
+      'Doctor Who začal v roce 1963 jako vzdělávací pořad pro děti a stal se nejdéle vysílaným sci-fi seriálem světa. Doktor díky regeneraci střídá tváře, a tak může seriál pokračovat celé generace.',
+      'Z hlavního seriálu vzešly i spin-offy: dospělejší Torchwood a dětské Dobrodružství Sarah Jane. Sdílejí stejný vesmír, postavy i nepřátele.',
+    ],
+    hue: 215,
+  },
+  {
+    slug: 'battlestar-galactica',
+    nazev: 'Battlestar Galactica',
+    od: 1978,
+    kratce: 'Kyloni, poslední lidé a pátrání po bájné Zemi.',
+    popis: [
+      'Původní Battlestar Galactica z roku 1978 byla odpovědí televize na Star Wars: drahé efekty, vesmírné bitvy a lidstvo na útěku před robotickými Kylony.',
+      'Remake Ronalda D. Moora z roku 2004 vzal stejnou premisu a udělal z ní temné válečné drama o víře, politice a přežití. Prequel Caprica pak ukázal, jak Kyloni vůbec vznikli.',
+    ],
+    hue: 0,
+  },
+  {
+    slug: 'matrix',
+    nazev: 'Matrix',
+    od: 1999,
+    kratce: 'Simulovaná realita, červená pilulka a války strojů s lidmi.',
+    popis: [
+      'Matrix sourozenců Wachowských v roce 1999 změnil akční kino a vnesl do mainstreamu otázku, jestli nežijeme v simulaci. Bullet time, kožené kabáty a zelený kód se staly ikonami přelomu tisíciletí.',
+      'Svět se rozrostl o pokračování, animovanou antologii Animatrix i videohry. Každá část rozšiřuje mytologii o válce lidí se stroji.',
+    ],
+    hue: 130,
+  },
 ];
 
 export const fransizaBySlug = Object.fromEntries(fransizy.map((f) => [f.slug, f]));
