@@ -37,7 +37,9 @@ export const autorBySlug: Record<string, Autor> = Object.fromEntries(autori.map(
 
 /** Příjmení pro abecední řazení (poslední slovo jména, u dvojic první autor). */
 export function prijmeni(a: Autor) {
-  const prvni = a.jmeno.split(/ a | & /)[0].replace(/\s+(Jr\.|ml\.|st\.|starší|mladší)$/i, '');
+  let prvni = a.jmeno.split(/ a | & /)[0].replace(/\s+(Jr\.|ml\.|st\.|starší|mladší)$/i, '');
+  // „Arkadij a Boris Strugačtí“: první část je jen křestní jméno, příjmení je na konci
+  if (!prvni.includes(' ')) prvni = a.jmeno;
   const slova = prvni.split(/\s+/);
   return slova[slova.length - 1];
 }
@@ -79,7 +81,68 @@ export function oblastAutora(a: Autor): Oblast {
 
 export const oblastKnihy = (k: Kniha): Oblast => oblastAutora(autorBySlug[k.autor]);
 
-export const dekadaKnihy = (k: Kniha) => (k.rok < 1900 ? 1800 : Math.floor(k.rok / 10) * 10);
+// ——— Období dějin sci-fi literatury ———
+export interface EraKnih {
+  slug: string;
+  nazev: string;
+  roky: string;
+  od: number;
+  do: number;
+  ikona: string;
+  popis: string;
+}
+
+export const eryKnih: EraKnih[] = [
+  {
+    slug: 'prukopnici',
+    nazev: 'Průkopníci',
+    roky: 'do 1925',
+    od: 0,
+    do: 1925,
+    ikona: '⚙',
+    popis: 'Frankenstein, Verne, Wells a Čapkovi roboti. Vědecké romance, které žánr teprve vymýšlely.',
+  },
+  {
+    slug: 'zlaty-vek',
+    nazev: 'Zlatý věk',
+    roky: '1926–1959',
+    od: 1926,
+    do: 1959,
+    ikona: '🚀',
+    popis: 'Éra pulpových magazínů: Asimov, Heinlein, Clarke a Bradbury. Na východě Jefremov a mladý Lem.',
+  },
+  {
+    slug: 'nova-vlna',
+    nazev: 'Nová vlna',
+    roky: '1960–1979',
+    od: 1960,
+    do: 1979,
+    ikona: '🌀',
+    popis: 'Sci-fi dospívá: Duna, Dick, Le Guin, Lemova Solaris a Strugačtí. Méně raket, víc psychologie a experimentu.',
+  },
+  {
+    slug: 'kyberpunk',
+    nazev: 'Kyberpunk a nová space opera',
+    roky: '1980–1999',
+    od: 1980,
+    do: 1999,
+    ikona: '💾',
+    popis: 'Neuromancer, Hyperion, Kultura Iaina M. Bankse. Počítačové sítě, korporace a návrat velkých vesmírných ság.',
+  },
+  {
+    slug: 'nove-tisicileti',
+    nazev: 'Nové tisíciletí',
+    roky: '2000–dnes',
+    od: 2000,
+    do: 9999,
+    ikona: '🛰',
+    popis: 'Liou Cch’-sin, Expanze, Marťan i Murderbot. Klima, umělá inteligence a sci-fi z celého světa.',
+  },
+];
+
+export const eraKnihy = (k: Kniha) => eryKnih.find((e) => k.rok >= e.od && k.rok <= e.do)!;
+
+export const dekadaKnihy =(k: Kniha) => (k.rok < 1900 ? 1800 : Math.floor(k.rok / 10) * 10);
 export const nazevDekady = (d: number) => (d === 1800 ? '19. století' : `${d}. léta`);
 
 /** Filmy a seriály z katalogu, které knihu adaptují (neexistující slugy se vynechají). */

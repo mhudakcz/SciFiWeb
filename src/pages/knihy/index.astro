@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import KnihaCard from '../../components/KnihaCard.astro';
 import KnihaObalka from '../../components/KnihaObalka.astro';
 import { subzanry } from '../../data';
-import { autori, dekadaKnihy, knihy, nazevDekady, oblastKnihy, oblasti, prijmeni } from '../../data/knihy';
+import { autori, dekadaKnihy, eraKnihy, eryKnih, knihy, nazevDekady, oblastKnihy, oblasti, prijmeni } from '../../data/knihy';
 import type { Kniha, Oblast } from '../../data/knihy';
 
 const pocet = (fn: (k: Kniha) => boolean) => knihy.filter(fn).length;
@@ -52,6 +52,20 @@ const autoriAz = [...autori].sort((a, b) => prijmeni(a).localeCompare(prijmeni(b
       }
     </div>
     <p class="obl-popis" id="obl-popis" hidden></p>
+
+    <div class="ery" role="group" aria-label="Období">
+      {
+        eryKnih.map((e, i) => (
+          <button class="era" data-era-btn={e.slug} aria-pressed="false" style={`--i:${i}`}>
+            <span class="era-ikona" aria-hidden="true">{e.ikona}</span>
+            <strong>{e.nazev}</strong>
+            <span class="era-roky">{e.roky}</span>
+            <span class="era-n">{pocet((k) => eraKnihy(k).slug === e.slug)} knih</span>
+          </button>
+        ))
+      }
+    </div>
+    <p class="obl-popis" id="era-popis" hidden></p>
 
     <div class="filters panel">
       <div class="row">
@@ -127,6 +141,9 @@ const autoriAz = [...autori].sort((a, b) => prijmeni(a).localeCompare(prijmeni(b
   const razeni = $<HTMLSelectElement>('f-razeni');
   const flags = [...document.querySelectorAll<HTMLButtonElement>('[data-flag]')];
   const oblBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-oblast-btn]')];
+  const eraBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-era-btn]')];
+  const eraPopisy: Record<string, string> = JSON.parse(document.getElementById('era-popisy')!.textContent!);
+  let era = '';
   const popisy: Record<string, string> = JSON.parse(document.getElementById('popisy')!.textContent!);
   let oblast = '';
 
@@ -134,6 +151,7 @@ const autoriAz = [...autori].sort((a, b) => prijmeni(a).localeCompare(prijmeni(b
 
   const params = new URLSearchParams(location.search);
   oblast = params.get('oblast') ?? '';
+  era = params.get('era') ?? '';
   for (const [el, k] of [
     [autor, 'autor'],
     [sub, 'sub'],
@@ -154,6 +172,7 @@ const autoriAz = [...autori].sort((a, b) => prijmeni(a).localeCompare(prijmeni(b
       const ok =
         (!v || norm(d.nazev!).includes(v)) &&
         (!oblast || d.oblast === oblast) &&
+        (!era || d.era === era) &&
         (!autor.value || d.autor === autor.value) &&
         (!sub.value || d.sub!.split(' ').includes(sub.value)) &&
         (!zeme.value || d.zeme === zeme.value) &&
@@ -167,9 +186,13 @@ const autoriAz = [...autori].sort((a, b) => prijmeni(a).localeCompare(prijmeni(b
     oblBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.oblastBtn === oblast)));
     $('obl-popis').hidden = !oblast;
     $('obl-popis').textContent = popisy[oblast] ?? '';
+    eraBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.eraBtn === era)));
+    $('era-popis').hidden = !era;
+    $('era-popis').textContent = eraPopisy[era] ?? '';
 
     const u = new URLSearchParams();
     if (oblast) u.set('oblast', oblast);
+    if (era) u.set('era', era);
     if (autor.value) u.set('autor', autor.value);
     if (sub.value) u.set('sub', sub.value);
     if (zeme.value) u.set('zeme', zeme.value);
@@ -192,8 +215,15 @@ const autoriAz = [...autori].sort((a, b) => prijmeni(a).localeCompare(prijmeni(b
       apply();
     }),
   );
+  eraBtns.forEach((b) =>
+    b.addEventListener('click', () => {
+      era = era === b.dataset.eraBtn ? '' : b.dataset.eraBtn!;
+      apply();
+    }),
+  );
   $('f-reset').addEventListener('click', () => {
     oblast = '';
+    era = '';
     q.value = autor.value = sub.value = zeme.value = dek.value = '';
     razeni.value = 'rok';
     flags.forEach((f) => f.setAttribute('aria-pressed', 'false'));
@@ -201,6 +231,7 @@ const autoriAz = [...autori].sort((a, b) => prijmeni(a).localeCompare(prijmeni(b
   });
   apply();
 </script>
+<script type="application/json" id="era-popisy" set:html={JSON.stringify(Object.fromEntries(eryKnih.map((e) => [e.slug, `${e.nazev} (${e.roky}): ${e.popis}`])))} />
 <script type="application/json" id="popisy" set:html={JSON.stringify(Object.fromEntries(Object.entries(oblasti).map(([k, v]) => [k, v.popis])))} />
 
 <style>
@@ -280,6 +311,87 @@ const autoriAz = [...autori].sort((a, b) => prijmeni(a).localeCompare(prijmeni(b
     margin: 0 0 14px;
     color: var(--muted);
     font-size: 15px;
+  }
+
+  /* Časová osa období */
+  .ery {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+    margin: 6px 0 14px;
+    position: relative;
+  }
+
+  .ery::before {
+    content: '';
+    position: absolute;
+    left: 10%;
+    right: 10%;
+    top: 21px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--amber), var(--cyan), var(--magenta), var(--lime));
+    opacity: 0.45;
+  }
+
+  .era {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    gap: 2px;
+    padding: 0 6px 10px;
+    background: none;
+    border: 0;
+    color: var(--text);
+    font: inherit;
+    cursor: pointer;
+    text-align: center;
+  }
+
+  .era-ikona {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin-bottom: 6px;
+    border-radius: 50%;
+    background: var(--panel-solid);
+    border: 1px solid var(--line-strong);
+    font-size: 19px;
+    transition:
+      border-color 0.2s,
+      box-shadow 0.2s,
+      transform 0.2s;
+  }
+
+  .era strong {
+    font-size: 14px;
+    line-height: 1.25;
+  }
+
+  .era-roky {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .era-n {
+    font-size: 12px;
+    color: var(--dim);
+  }
+
+  .era:hover .era-ikona {
+    border-color: var(--cyan);
+    transform: translateY(-2px);
+  }
+
+  .era[aria-pressed='true'] .era-ikona {
+    border-color: var(--cyan);
+    box-shadow: var(--glow-cyan);
+    background: radial-gradient(rgba(62, 240, 255, 0.25), var(--panel-solid));
+  }
+
+  .era[aria-pressed='true'] strong {
+    color: var(--cyan);
   }
 
   .filters {
@@ -362,6 +474,22 @@ const autoriAz = [...autori].sort((a, b) => prijmeni(a).localeCompare(prijmeni(b
   }
 
   @media (max-width: 760px) {
+    .ery {
+      display: flex;
+      overflow-x: auto;
+      scrollbar-width: none;
+      margin-inline: -16px;
+      padding-inline: 8px;
+    }
+
+    .ery::before {
+      display: none;
+    }
+
+    .era {
+      flex: 0 0 120px;
+    }
+
     .oblasti {
       grid-template-columns: 1fr;
       gap: 10px;

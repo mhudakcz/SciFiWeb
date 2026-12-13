@@ -11,7 +11,10 @@
     "id": 12993656,
     "dilo": "/works/OL103123W"
   },
-  "a-jovo-szazad-regenye": null,
+  "a-jovo-szazad-regenye": {
+    "id": 15747033,
+    "dilo": "/works/OL47089483W"
+  },
   "a-memory-called-empire": {
     "id": 8802134,
     "dilo": "/works/OL20157046W"
@@ -250,7 +253,10 @@
     "id": 12356249,
     "dilo": "/works/OL450063W"
   },
-  "futu-re": null,
+  "futu-re": {
+    "id": 7278012,
+    "dilo": "/works/OL16817126W"
+  },
   "galactic-patrol": {
     "id": 929105,
     "dilo": "/works/OL3292452W"
@@ -275,7 +281,10 @@
     "id": 13759207,
     "dilo": "/works/OL34937426W"
   },
-  "hlava-profesora-dowella": null,
+  "hlava-profesora-dowella": {
+    "id": 4401073,
+    "dilo": "/works/OL265752W"
+  },
   "hodina-byka": null,
   "hominids": {
     "id": 183505,
@@ -379,7 +388,10 @@
     "id": 210200,
     "dilo": "/works/OL17415W"
   },
-  "konec-sveta-a-hardboiled-wonderland": null,
+  "konec-sveta-a-hardboiled-wonderland": {
+    "id": 14558822,
+    "dilo": "/works/OL25435388W"
+  },
   "konec-vecnosti": {
     "id": 6622699,
     "dilo": "/works/OL46108W"
@@ -417,7 +429,10 @@
     "id": 116079,
     "dilo": "/works/OL2683553W"
   },
-  "kys": null,
+  "kys": {
+    "id": 393373,
+    "dilo": "/works/OL8066879W"
+  },
   "l-oeil-du-purgatoire": {
     "id": 13158660,
     "dilo": "/works/OL34307663W"
@@ -580,7 +595,10 @@
     "id": 420452,
     "dilo": "/works/OL2172403W"
   },
-  "my-zamjatin": null,
+  "my-zamjatin": {
+    "id": 15476498,
+    "dilo": "/works/OL46877482W"
+  },
   "mycelium": null,
   "na-dvou-planetach": {
     "id": 11764872,
@@ -620,7 +638,10 @@
     "id": 283860,
     "dilo": "/works/OL27258W"
   },
-  "newtonuv-mozek": null,
+  "newtonuv-mozek": {
+    "id": 15615185,
+    "dilo": "/works/OL46979626W"
+  },
   "novy-epochalni-vylet-pana-broucka": null,
   "obojzivelnik": null,
   "obydleny-ostrov": {
@@ -660,7 +681,10 @@
     "id": 8447768,
     "dilo": "/works/OL19336151W"
   },
-  "osudna-vejce": null,
+  "osudna-vejce": {
+    "id": 568506,
+    "dilo": "/works/OL3293886W"
+  },
   "pad-hyperionu": {
     "id": 484900,
     "dilo": "/works/OL1963251W"
@@ -769,7 +793,10 @@
     "id": 8081288,
     "dilo": "/works/OL52260W"
   },
-  "psi-srdce": null,
+  "psi-srdce": {
+    "id": 4040630,
+    "dilo": "/works/OL675940W"
+  },
   "qualityland": {
     "id": 8596360,
     "dilo": "/works/OL19792034W"
@@ -890,7 +917,10 @@
     "id": 7369961,
     "dilo": "/works/OL17202418W"
   },
-  "starosc-aksolotla": null,
+  "starosc-aksolotla": {
+    "id": 11943650,
+    "dilo": "/works/OL25011992W"
+  },
   "startide-rising": {
     "id": 12384344,
     "dilo": "/works/OL58710W"
@@ -942,7 +972,10 @@
     "id": 7436634,
     "dilo": "/works/OL17358795W"
   },
-  "temny-les": null,
+  "temny-les": {
+    "id": 10526598,
+    "dilo": "/works/OL16314245W"
+  },
   "temny-obraz": {
     "id": 911131,
     "dilo": "/works/OL2172433W"
@@ -1016,7 +1049,10 @@
     "id": 408133,
     "dilo": "/works/OL15331302W"
   },
-  "trol": null,
+  "trol": {
+    "id": 10128298,
+    "dilo": "/works/OL20824674W"
+  },
   "tunel": {
     "id": 1016827,
     "dilo": "/works/OL1443584W"
@@ -1069,8 +1105,14 @@
     "dilo": "/works/OL24493929W"
   },
   "vyprava-opacnym-smerem": null,
-  "vzpominka-na-zemi": null,
-  "waste-tide": null,
+  "vzpominka-na-zemi": {
+    "id": 7893958,
+    "dilo": "/works/OL17610507W"
+  },
+  "waste-tide": {
+    "id": 8804529,
+    "dilo": "/works/OL20159299W"
+  },
   "who-goes-there": {
     "id": 4745562,
     "dilo": "/works/OL3892381W"

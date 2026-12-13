@@ -4,7 +4,7 @@ import KnihaObalka from '../../components/KnihaObalka.astro';
 import KnihaCard from '../../components/KnihaCard.astro';
 import TitleCard from '../../components/TitleCard.astro';
 import { subzanrBySlug } from '../../data';
-import { adaptaceKnihy, autorBySlug, knihy, knihyAutora, oblastKnihy, oblasti, obalka, podobneKnihy } from '../../data/knihy';
+import { adaptaceKnihy, autorBySlug, eraKnihy, knihy, knihyAutora, oblastKnihy, oblasti, obalka, podobneKnihy } from '../../data/knihy';
 import type { Kniha } from '../../data/knihy';
 
 export function getStaticPaths() {
@@ -24,6 +24,7 @@ const { kniha, prev, next } = Astro.props;
 const autor = autorBySlug[kniha.autor];
 const sub = subzanrBySlug[kniha.subzanry[0]];
 const oblast = oblastKnihy(kniha);
+const era = eraKnihy(kniha);
 const filmy = adaptaceKnihy(kniha);
 const odAutora = knihyAutora(autor.slug).filter((k) => k.slug !== kniha.slug);
 const podobne = podobneKnihy(kniha, 8);
@@ -60,6 +61,7 @@ const zivot = autor.narozen ? `${autor.narozen}–${autor.zemrel ?? ''}` : '';
         <div class="chips facts">
           <a class="tag autor" href={`/autori/${autor.slug}/`}>✒ {autor.jmeno}</a>
           <span class="tag">📅 {kniha.rok}</span>
+          <a class="tag" href={`/knihy/?era=${era.slug}`} title={era.popis}>{era.ikona} {era.nazev}</a>
           <a class="tag" href={`/knihy/?zeme=${encodeURIComponent(kniha.zeme)}`}>🌐 {kniha.zeme}</a>
         </div>
         <div class="chips">

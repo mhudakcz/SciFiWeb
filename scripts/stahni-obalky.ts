@@ -35,11 +35,11 @@ const cisty = (s: string) =>
     .trim();
 const pauza =(ms: number) => new Promise((r) => setTimeout(r, ms));
 
-async function hledej(params: Record<string, string>) {
+async function hledej(params: Record<string, string>, limit = 25) {
   const u = new URL('https://openlibrary.org/search.json');
   for (const [k, v] of Object.entries(params)) u.searchParams.set(k, v);
-  u.searchParams.set('fields', 'key,title,cover_i,author_name,first_publish_year,edition_count');
-  u.searchParams.set('limit', '25');
+  u.searchParams.set('fields', 'key,title,cover_i,author_name,author_alternative_name,first_publish_year,edition_count');
+  u.searchParams.set('limit', String(limit));
   for (let pokus = 0; pokus < 3; pokus++) {
     const r = await fetch(u, { headers: { 'User-Agent': UA } });
     if (r.ok) return ((await r.json()) as { docs: any[] }).docs;
@@ -69,21 +69,57 @@ for (const { k, autor } of knihy) {
   const sedi = (t: string) => {
     const c = cisty(t);
     const hlavni = cisty(t.split(/[:(]/)[0]);
-    return nazvy.some((n) => n.length > 1 && (c.startsWith(n) || n.startsWith(hlavni) || hlavni === n));
+    return nazvy.some((n) => n.length > 1 && (c.startsWith(n) || (hlavni.length > 2 && n.startsWith(hlavni)) || hlavni === n));
   };
+  // Autor sedí, když obsahuje příjmení; jména v cizím písmu (čínsky, rusky…) přijmeme a spoléháme na shodu názvu
+  const autorSedi = (x: any) =>
+    [...(x.author_name ?? []), ...(x.author_alternative_name ?? [])].some(
+      (a: string) => bezDiakritiky(a).includes(prijmeni) || !/[a-z]/.test(bezDiakritiky(a)),
+    );
   // Jen díla, kde sedí příjmení autora i název; z nich to s nejvíc vydáními (obvykle správné dílo, ne studijní příručka)
   const vyber = (docs: any[]) =>
     docs
-      .filter((d) => d.cover_i && sedi(d.title ?? '') && (d.author_name ?? []).some((a: string) => bezDiakritiky(a).includes(prijmeni)))
+      .filter((d) => d.cover_i && sedi(d.title ?? '') && autorSedi(d))
       .sort((a, b) => (b.edition_count ?? 0) - (a.edition_count ?? 0))[0];
 
-  let d = vyber(await hledej({ title, author }));
-  for (const p of [{ title, author: prijmeni }, { q: `${title} ${prijmeni}` }, ...(k.original && k.original !== title ? [{ title: k.original, author: prijmeni }] : [])]) {
+  // 1) hledání díla podle všech variant názvu (anglický, původní, český)
+  const varianty = [...new Set([title, k.original, k.nazev].filter(Boolean) as string[])];
+  const dotazy: Record<string, string>[] = [
+    ...varianty.flatMap((t) => [{ title: t, author }, { title: t, author: prijmeni }]),
+    { q: `${title} ${prijmeni}` },
+  ];
+  let d: any;
+  for (const p of dotazy) {
+    d = vyber(await hledej(p));
     if (d) break;
     await pauza(400);
-    d = vyber(await hledej(p));
   }
-  obalky[k.slug] = d ? { id: d.cover_i, dilo: d.key } : null;
+  let vysledek: Zaznam = d ? { id: d.cover_i, dilo: d.key } : null;
+
+  // 2) všechna díla autora: dílo se shodným názvem, a když nemá obálku, obálka některého z jeho vydání
+  if (!vysledek) {
+    const dila = (await hledej({ author: prijmeni }, 200)).filter(
+      (x) => sedi(x.title ?? '') && autorSedi(x),
+    );
+    dila.sort((a, b) => (b.edition_count ?? 0) - (a.edition_count ?? 0));
+    for (const dilo of dila.slice(0, 3)) {
+      if (dilo.cover_i) {
+        vysledek = { id: dilo.cover_i, dilo: dilo.key };
+        d = dilo;
+        break;
+      }
+      await pauza(400);
+      const r = await fetch(`https://openlibrary.org${dilo.key}/editions.json?limit=100`, { headers: { 'User-Agent': UA } });
+      if (!r.ok) continue;
+      const vyd = ((await r.json()) as { entries: any[] }).entries.find((e) => (e.covers ?? []).some((c: number) => c > 0));
+      if (vyd) {
+        vysledek = { id: vyd.covers.find((c: number) => c > 0), dilo: dilo.key };
+        d = { title: `${dilo.title} – vydání ${vyd.key}`, key: dilo.key };
+        break;
+      }
+    }
+  }
+  obalky[k.slug] = vysledek;
   if (d) nove++;
   else nic++;
   console.log(`${d ? '✓' : '✗'} ${k.slug}  ←  ${title} / ${author}${d ? `  (${d.title}, ${d.key})` : ''}`);

@@ -1,7 +1,7 @@
 ---
 import KnihaObalka from './KnihaObalka.astro';
 import { subzanrBySlug } from '../data';
-import { autorBySlug, dekadaKnihy, oblastKnihy } from '../data/knihy';
+import { autorBySlug, dekadaKnihy, eraKnihy, oblastKnihy } from '../data/knihy';
 import type { Kniha } from '../data/knihy';
 
 interface Props {
@@ -21,6 +21,7 @@ const autor = autorBySlug[kniha.autor];
   data-autor={kniha.autor}
   data-sub={kniha.subzanry.join(' ')}
   data-dekada={dekadaKnihy(kniha)}
+  data-era={eraKnihy(kniha).slug}
   data-oblast={oblastKnihy(kniha)}
   data-zeme={kniha.zeme}
   data-rok={kniha.rok}
