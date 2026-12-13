@@ -1,0 +1,294 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import KomiksCard from '../../components/KomiksCard.astro';
+import KomiksObalka from '../../components/KomiksObalka.astro';
+import { subzanry } from '../../data';
+import { dekadaKomiksu, formy, komiksy, scenaKomiksu, sceny, tvurci } from '../../data/komiksy';
+import type { Forma, Scena } from '../../data/komiksy';
+
+const klice = Object.keys(sceny) as Scena[];
+const podleSceny = klice.map((s) => ({ s, list: komiksy.filter((k) => scenaKomiksu(k) === s) }));
+const dekady = [...new Set(komiksy.map(dekadaKomiksu))].sort((a, b) => a - b);
+const pouziteFormy = (Object.keys(formy) as Forma[]).filter((f) => komiksy.some((k) => k.forma === f));
+const pocet = (fn: (k: (typeof komiksy)[number]) => boolean) => komiksy.filter(fn).length;
+---
+
+<Layout title="Komiksy" description={`${komiksy.length} nejlepších sci-fi komiksů: frankobelgická alba, britský a americký komiks, japonská manga i česká klasika.`}>
+  <div class="wrap page-head">
+    <p class="hud magenta">💥 Bubliny a panely</p>
+    <h1>Komiksy</h1>
+    <p>
+      {komiksy.length} sci-fi komiksů od {tvurci.length} tvůrců. Od novinových stripů Flash Gordona přes Moebia a Soudce Dredda po Akiru a českou Muriel. Mnohé z nich se dočkaly filmové podoby.
+    </p>
+  </div>
+
+  <div class="wrap">
+    <div class="sceny">
+      {
+        podleSceny.map(({ s, list }) => (
+          <button class="scena panel" data-scena-btn={s} aria-pressed="false">
+            <span class="hud">
+              {sceny[s].ikona} {list.length} komiksů
+            </span>
+            <b>{sceny[s].nazev}</b>
+            <small>{sceny[s].kratce}</small>
+            <span class="mini">
+              {list
+                .filter((k) => k.mustRead)
+                .concat(list.filter((k) => !k.mustRead))
+                .slice(0, 3)
+                .map((k) => (
+                  <KomiksObalka komiks={k} />
+                ))}
+            </span>
+          </button>
+        ))
+      }
+    </div>
+
+    <div class="filters panel">
+      <div class="row">
+        <input id="f-q" type="search" placeholder="🔍 Hledat název nebo tvůrce…" aria-label="Hledat" />
+        <select id="f-tvurce" aria-label="Tvůrce">
+          <option value="">Všichni tvůrci</option>
+          {tvurci.map((t) => <option value={t.slug}>{t.jmeno}</option>)}
+        </select>
+        <select id="f-sub" aria-label="Subžánr">
+          <option value="">Všechny subžánry</option>
+          {
+            subzanry
+              .filter((s) => pocet((k) => k.subzanry.includes(s.slug)))
+              .map((s) => (
+                <option value={s.slug}>
+                  {s.nazev} ({pocet((k) => k.subzanry.includes(s.slug))})
+                </option>
+              ))
+          }
+        </select>
+        <select id="f-forma" aria-label="Forma">
+          <option value="">Všechny formy</option>
+          {pouziteFormy.map((f) => <option value={f}>{formy[f]} ({pocet((k) => k.forma === f)})</option>)}
+        </select>
+        <select id="f-dekada" aria-label="Desetiletí">
+          <option value="">Všechna desetiletí</option>
+          {dekady.map((d) => <option value={d}>{d}. léta</option>)}
+        </select>
+      </div>
+      <div class="chips">
+        <button class="chip" data-flag="must" aria-pressed="false">⭐ Povinná četba</button>
+        <button class="chip" data-flag="film" aria-pressed="false">🎬 Má filmovou či seriálovou podobu</button>
+        <button class="chip" data-flag="deti" aria-pressed="false">🧸 Pro děti</button>
+        <a class="chip" href="/komiksy/tvurci/">✍ Všichni tvůrci</a>
+      </div>
+    </div>
+
+    <p class="count"><span id="count">{komiksy.length}</span> komiksů</p>
+    <div class="grid" id="grid">{komiksy.map((k) => <KomiksCard komiks={k} />)}</div>
+    <p id="empty" class="empty" hidden>🗯 Tady je prázdná bublina. Zkuste uvolnit filtry.</p>
+
+    <p class="zdroj muted">Obálky: <a href="https://www.wikipedia.org/" rel="noopener">Wikipedie</a>. Obálky patří jejich vlastníkům.</p>
+  </div>
+</Layout>
+
+<script>
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const karty = [...document.querySelectorAll<HTMLElement>('#grid .card')];
+  const q = $<HTMLInputElement>('f-q');
+  const tvurce = $<HTMLSelectElement>('f-tvurce');
+  const sub = $<HTMLSelectElement>('f-sub');
+  const forma = $<HTMLSelectElement>('f-forma');
+  const dek = $<HTMLSelectElement>('f-dekada');
+  const flags = [...document.querySelectorAll<HTMLButtonElement>('[data-flag]')];
+  const scenyBtn = [...document.querySelectorAll<HTMLButtonElement>('[data-scena-btn]')];
+  let scena = '';
+  const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+  const params = new URLSearchParams(location.search);
+  scena = params.get('scena') ?? '';
+  if (params.get('tvurce')) tvurce.value = params.get('tvurce')!;
+  if (params.get('sub')) sub.value = params.get('sub')!;
+  flags.forEach((f) => f.setAttribute('aria-pressed', String(params.get(f.dataset.flag!) === '1')));
+
+  function apply() {
+    const v = norm(q.value.trim());
+    const on = flags.filter((f) => f.getAttribute('aria-pressed') === 'true').map((f) => f.dataset.flag!);
+    scenyBtn.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.scenaBtn === scena)));
+    let n = 0;
+    for (const k of karty) {
+      const d = k.dataset;
+      const ok =
+        (!v || norm(d.nazev!).includes(v)) &&
+        (!scena || d.scena === scena) &&
+        (!tvurce.value || d.tvurci!.split(' ').includes(tvurce.value)) &&
+        (!sub.value || d.sub!.split(' ').includes(sub.value)) &&
+        (!forma.value || d.forma === forma.value) &&
+        (!dek.value || d.dekada === dek.value) &&
+        on.every((f) => d[f] === '1');
+      k.hidden = !ok;
+      if (ok) n++;
+    }
+    $('count').textContent = String(n);
+    $('empty').hidden = n > 0;
+
+    const u = new URLSearchParams();
+    if (scena) u.set('scena', scena);
+    if (tvurce.value) u.set('tvurce', tvurce.value);
+    if (sub.value) u.set('sub', sub.value);
+    on.forEach((f) => u.set(f, '1'));
+    history.replaceState(null, '', u.size ? `?${u}` : location.pathname);
+  }
+
+  [q, tvurce, sub, forma, dek].forEach((el) => el.addEventListener('input', apply));
+  flags.forEach((f) =>
+    f.addEventListener('click', () => {
+      f.setAttribute('aria-pressed', String(f.getAttribute('aria-pressed') !== 'true'));
+      apply();
+    }),
+  );
+  scenyBtn.forEach((b) =>
+    b.addEventListener('click', () => {
+      scena = scena === b.dataset.scenaBtn ? '' : b.dataset.scenaBtn!;
+      apply();
+    }),
+  );
+  apply();
+</script>
+
+<style>
+  .sceny {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .scena {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto 1fr;
+    gap: 4px 12px;
+    padding: 16px;
+    text-align: left;
+    color: var(--text);
+    font: inherit;
+    cursor: pointer;
+    transition:
+      border-color 0.2s,
+      transform 0.2s;
+  }
+
+  .scena:hover {
+    border-color: var(--cyan);
+    transform: translateY(-2px);
+  }
+
+  .scena[aria-pressed='true'] {
+    border-color: var(--magenta);
+    box-shadow: var(--glow-magenta);
+  }
+
+  .scena b {
+    font-size: 17px;
+    line-height: 1.2;
+  }
+
+  .scena small {
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  .mini {
+    grid-column: 2;
+    grid-row: 1 / 4;
+    display: flex;
+    align-self: center;
+  }
+
+  .mini :global(.obalka) {
+    width: 46px;
+    margin-left: -14px;
+  }
+
+  .mini :global(.obalka:first-child) {
+    margin-left: 0;
+  }
+
+  .mini :global(.txt) {
+    display: none;
+  }
+
+  .filters {
+    padding: 16px;
+    display: grid;
+    gap: 14px;
+  }
+
+  .row {
+    display: grid;
+    grid-template-columns: 2fr repeat(4, 1fr);
+    gap: 10px;
+  }
+
+  input,
+  select {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--line-strong);
+    background: rgba(0, 0, 0, 0.35);
+    color: var(--text);
+    font: inherit;
+    font-size: 14px;
+  }
+
+  select option {
+    background: var(--panel-solid);
+  }
+
+  input:focus,
+  select:focus {
+    outline: none;
+    border-color: var(--cyan);
+  }
+
+  .count {
+    margin: 22px 0 16px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  .count span {
+    font-family: var(--font-hud);
+    color: var(--cyan);
+  }
+
+  .empty {
+    padding: 60px 0;
+    text-align: center;
+    color: var(--muted);
+    font-size: 18px;
+  }
+
+  .grid :global(.card[hidden]) {
+    display: none;
+  }
+
+  .zdroj {
+    margin-top: 32px;
+    font-size: 13px;
+  }
+
+  .zdroj a {
+    color: var(--cyan);
+  }
+
+  @media (max-width: 900px) {
+    .row {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .row input {
+      grid-column: 1 / -1;
+    }
+  }
+</style>

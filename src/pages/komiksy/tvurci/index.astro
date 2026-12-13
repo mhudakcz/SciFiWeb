@@ -1,0 +1,128 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import KomiksObalka from '../../../components/KomiksObalka.astro';
+import { komiksyTvurce, scenaKomiksu, sceny, tvurci } from '../../../data/komiksy';
+import type { Scena } from '../../../data/komiksy';
+
+// Tvůrce zařadíme do scény podle jeho prvního komiksu v katalogu
+const klice = Object.keys(sceny) as Scena[];
+const skupiny = klice.map((s) => ({
+  s,
+  tvurci: tvurci.filter((t) => scenaKomiksu(komiksyTvurce(t.slug)[0]) === s),
+}));
+---
+
+<Layout title="Tvůrci komiksů" description={`${tvurci.length} scenáristů a kreslířů sci-fi komiksu: Moebius, Alan Moore, Osamu Tezuka, Kája Saudek a další.`}>
+  <div class="wrap page-head">
+    <p class="hud">✍ Scenáristé a kreslíři</p>
+    <h1>Tvůrci komiksů</h1>
+    <p>{tvurci.length} lidí, kteří kreslili budoucnost. <a class="cyan" href="/komiksy/">Zpět na komiksy →</a></p>
+  </div>
+
+  <div class="wrap">
+    <nav class="chips skoky">
+      {skupiny.map((g) => <a class="chip" href={`#${g.s}`}>{sceny[g.s].ikona} {sceny[g.s].nazev} <span class="n">{g.tvurci.length}</span></a>)}
+    </nav>
+    {
+      skupiny.map((g) => (
+        <section class="section" id={g.s}>
+          <div class="section-head">
+            <div>
+              <p class="hud">
+                {sceny[g.s].ikona} {sceny[g.s].kratce}
+              </p>
+              <h2>{sceny[g.s].nazev}</h2>
+            </div>
+          </div>
+          <div class="tvurci">
+            {g.tvurci.map((t) => {
+              const km = komiksyTvurce(t.slug);
+              return (
+                <a class="tvurce panel" href={`/komiksy/tvurci/${t.slug}/`}>
+                  <span class="mini">
+                    <KomiksObalka komiks={km.find((k) => k.mustRead) ?? km[0]} />
+                  </span>
+                  <span class="txt">
+                    <strong>{t.jmeno}</strong>
+                    <span class="muted">
+                      {t.zeme}
+                      {t.narozen && ` · ${t.narozen}–${t.zemrel ?? ''}`}
+                    </span>
+                    <span class="pocet">
+                      {km.length} {km.length === 1 ? 'komiks' : km.length < 5 ? 'komiksy' : 'komiksů'}
+                    </span>
+                  </span>
+                </a>
+              );
+            })}
+          </div>
+        </section>
+      ))
+    }
+  </div>
+</Layout>
+
+<style>
+  .cyan {
+    color: var(--cyan);
+  }
+
+  .skoky {
+    margin-bottom: 8px;
+  }
+
+  .tvurci {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 12px;
+  }
+
+  .tvurce {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    padding: 10px 14px 10px 10px;
+    transition:
+      border-color 0.2s,
+      transform 0.2s;
+  }
+
+  .tvurce:hover {
+    border-color: var(--cyan);
+    transform: translateY(-2px);
+  }
+
+  .mini {
+    width: 46px;
+    flex-shrink: 0;
+  }
+
+  .mini :global(.txt) {
+    display: none;
+  }
+
+  .txt {
+    display: grid;
+    gap: 2px;
+    min-width: 0;
+  }
+
+  .txt strong {
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  .tvurce:hover strong {
+    color: var(--cyan);
+  }
+
+  .txt .muted {
+    font-size: 13px;
+  }
+
+  .pocet {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--amber);
+  }
+</style>

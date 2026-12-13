@@ -1,0 +1,69 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import KomiksCard from '../../../components/KomiksCard.astro';
+import TitleCard from '../../../components/TitleCard.astro';
+import { adaptaceKomiksu, komiksyTvurce, tvurci } from '../../../data/komiksy';
+import type { Tvurce } from '../../../data/komiksy';
+
+export function getStaticPaths() {
+  return tvurci.map((tvurce) => ({ params: { slug: tvurce.slug }, props: { tvurce } }));
+}
+
+interface Props {
+  tvurce: Tvurce;
+}
+
+const { tvurce } = Astro.props;
+const km = komiksyTvurce(tvurce.slug);
+const filmy = [...new Map(km.flatMap(adaptaceKomiksu).map((t) => [t.slug, t])).values()];
+const zivot = tvurce.narozen ? `${tvurce.narozen}–${tvurce.zemrel ?? ''}` : '';
+---
+
+<Layout title={tvurce.jmeno} description={tvurce.medailon}>
+  <div class="wrap page-head">
+    <nav class="crumbs">
+      <a href="/komiksy/">Komiksy</a> / <a href="/komiksy/tvurci/">Tvůrci</a>
+    </nav>
+    <p class="hud">✍ {tvurce.zeme}{zivot && ` · ${zivot}`}</p>
+    <h1>{tvurce.jmeno}</h1>
+    <p class="medailon">{tvurce.medailon}</p>
+  </div>
+
+  <div class="wrap">
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <p class="hud">💥 V naší sbírce</p>
+          <h2>{km.length} {km.length === 1 ? 'komiks' : km.length < 5 ? 'komiksy' : 'komiksů'}</h2>
+        </div>
+      </div>
+      <div class="grid">{km.map((k) => <KomiksCard komiks={k} />)}</div>
+    </section>
+
+    {
+      filmy.length > 0 && (
+        <section class="section">
+          <div class="section-head">
+            <div>
+              <p class="hud">🎬 Zfilmované komiksy</p>
+              <h2>Filmy a seriály</h2>
+            </div>
+          </div>
+          <div class="rail">
+            {filmy.map((t) => (
+              <TitleCard titul={t} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+  </div>
+</Layout>
+
+<style>
+  .medailon {
+    max-width: 760px;
+    font-size: 18px;
+    line-height: 1.7;
+  }
+</style>

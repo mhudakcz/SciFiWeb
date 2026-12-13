@@ -1,0 +1,88 @@
+---
+import KomiksObalka from './KomiksObalka.astro';
+import { subzanrBySlug } from '../data';
+import { dekadaKomiksu, formy, jmenaTvurcu, roky, scenaKomiksu } from '../data/komiksy';
+import type { Komiks } from '../data/komiksy';
+
+interface Props {
+  komiks: Komiks;
+  /** Skrýt jména tvůrců (na stránce tvůrce). */
+  bezTvurcu?: boolean;
+}
+
+const { komiks, bezTvurcu = false } = Astro.props;
+const jmena = jmenaTvurcu(komiks);
+---
+
+<a
+  class="card komiks"
+  href={`/komiksy/${komiks.slug}/`}
+  data-nazev={`${komiks.nazev} ${komiks.original ?? ''} ${jmena}`.toLowerCase()}
+  data-tvurci={komiks.tvurci.join(' ')}
+  data-sub={komiks.subzanry.join(' ')}
+  data-dekada={dekadaKomiksu(komiks)}
+  data-scena={scenaKomiksu(komiks)}
+  data-forma={komiks.forma}
+  data-rok={komiks.rok}
+  data-must={komiks.mustRead ? '1' : ''}
+  data-deti={komiks.deti ? '1' : ''}
+  data-film={komiks.adaptace?.length ? '1' : ''}
+>
+  <KomiksObalka komiks={komiks} />
+  <div class="meta">
+    <h3>{komiks.nazev}</h3>
+    <p>
+      {!bezTvurcu && <>{jmena} · </>}{roky(komiks)}
+      {komiks.mustRead && <span class="must" title="Povinná četba">★</span>}
+    </p>
+    <p class="sub">{formy[komiks.forma]} · {subzanrBySlug[komiks.subzanry[0]].nazev}</p>
+  </div>
+</a>
+
+<style>
+  .card {
+    display: grid;
+    gap: 10px;
+    align-content: start;
+  }
+
+  .card :global(.obalka) {
+    transition:
+      transform 0.25s,
+      box-shadow 0.25s;
+  }
+
+  .card:hover :global(.obalka) {
+    transform: translateY(-4px) rotate(0.8deg);
+    box-shadow:
+      0 0 0 1px hsl(var(--h) 100% 70% / 0.6) inset,
+      0 18px 40px -12px hsl(var(--h) 100% 50% / 0.8);
+  }
+
+  h3 {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+
+  .card:hover h3 {
+    color: var(--cyan);
+  }
+
+  p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 3px;
+  }
+
+  .sub {
+    font-size: 12px;
+    color: var(--dim);
+    margin-top: 0;
+  }
+
+  .must {
+    color: var(--amber);
+    margin-left: 4px;
+  }
+</style>

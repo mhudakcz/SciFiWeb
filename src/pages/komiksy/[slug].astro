@@ -1,0 +1,368 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import KomiksObalka from '../../components/KomiksObalka.astro';
+import KomiksCard from '../../components/KomiksCard.astro';
+import TitleCard from '../../components/TitleCard.astro';
+import { subzanrBySlug } from '../../data';
+import {
+  adaptaceKomiksu,
+  formy,
+  jmenaTvurcu,
+  komiksy,
+  komiksyTvurce,
+  obalkaKomiksu,
+  podobneKomiksy,
+  roky,
+  scenaKomiksu,
+  sceny,
+  tvurceBySlug,
+} from '../../data/komiksy';
+import type { Komiks } from '../../data/komiksy';
+
+export function getStaticPaths() {
+  return komiksy.map((komiks, i) => ({
+    params: { slug: komiks.slug },
+    props: { komiks, prev: komiksy[i - 1], next: komiksy[i + 1] },
+  }));
+}
+
+interface Props {
+  komiks: Komiks;
+  prev?: Komiks;
+  next?: Komiks;
+}
+
+const { komiks, prev, next } = Astro.props;
+const sub = subzanrBySlug[komiks.subzanry[0]];
+const scena = scenaKomiksu(komiks);
+const lide = komiks.tvurci.map((s) => tvurceBySlug[s]);
+const filmy = adaptaceKomiksu(komiks);
+const odTvurcu = komiksy.filter((k) => k.slug !== komiks.slug && k.tvurci.some((t) => komiks.tvurci.includes(t)));
+const podobne = podobneKomiksy(komiks, 8).filter((k) => !odTvurcu.includes(k));
+const foto = obalkaKomiksu(komiks);
+const role = (i: number) => (lide.length === 1 ? 'scénář a kresba' : i === 0 ? 'scénář' : 'kresba');
+---
+
+<Layout title={`${komiks.nazev} (${jmenaTvurcu(komiks)})`} description={komiks.perex}>
+  <article class="wrap detail" style={`--h:${sub.hue}`}>
+    <nav class="crumbs top-crumbs">
+      <a href="/komiksy/">Komiksy</a> / <a href={`/komiksy/?scena=${scena}`}>{sceny[scena].nazev}</a> / <span>{komiks.nazev}</span>
+    </nav>
+
+    <div class="pager">
+      {prev ? <a href={`/komiksy/${prev.slug}/`}>← {prev.nazev}</a> : <span />}
+      {next && <a href={`/komiksy/${next.slug}/`}>{next.nazev} →</a>}
+    </div>
+
+    <header class="head">
+      <div class="poster-wrap">
+        <KomiksObalka komiks={komiks} velky />
+        {
+          foto && (
+            <p class="zdroj-obalky">
+              Obálka: <a href={foto.zdroj} rel="noopener">Wikipedie</a>
+            </p>
+          )
+        }
+      </div>
+      <div class="info">
+        <p class="hud">💥 {formy[komiks.forma]} · {komiks.zeme}</p>
+        <h1>{komiks.nazev}</h1>
+        {komiks.original && <p class="orig">{komiks.original}</p>}
+        <div class="chips facts">
+          {
+            lide.map((t, i) => (
+              <a class="tag tvurce" href={`/komiksy/tvurci/${t.slug}/`} title={role(i)}>
+                {i === 0 ? '✍' : '🖌'} {t.jmeno}
+              </a>
+            ))
+          }
+          <span class="tag">📅 {roky(komiks)}</span>
+          {komiks.vydavatel && <span class="tag">🏢 {komiks.vydavatel}</span>}
+          {komiks.rozsah && <span class="tag">📚 {komiks.rozsah}</span>}
+        </div>
+        <div class="chips">
+          {komiks.subzanry.map((s) => <a class="tag accent" href={`/komiksy/?sub=${s}`}>{subzanrBySlug[s].nazev}</a>)}
+        </div>
+        <div class="chips badges">
+          {komiks.mustRead && <span class="badge must">★ Povinná četba</span>}
+          {komiks.deti && <a class="badge kids" href="/komiksy/?deti=1">🧸 Pro děti</a>}
+          {scena === 'cz' && <a class="badge cz" href="/komiksy/?scena=cz">Střední Evropa</a>}
+        </div>
+        {komiks.ceskeVydani && <p class="vydani">🇨🇿 Česky: {komiks.ceskeVydani}</p>}
+        {
+          filmy.length > 0 && (
+            <div class="adaptace">
+              {filmy.map((t) => (
+                <a class="btn primary" href={`/tituly/${t.slug}/`}>
+                  🎬 Adaptace: {t.nazev} ({t.rok})
+                </a>
+              ))}
+            </div>
+          )
+        }
+      </div>
+    </header>
+
+    <div class="body">
+      <p class="perex">{komiks.perex}</p>
+      {komiks.text.map((p) => <p>{p}</p>)}
+      <aside class="proc panel">
+        <span class="hud magenta">▶ Proč číst</span>
+        <p>{komiks.proc}</p>
+      </aside>
+      {
+        lide.map((t, i) => (
+          <aside class="o-tvurci panel">
+            <span class="hud">{role(i)}</span>
+            <h2>
+              <a href={`/komiksy/tvurci/${t.slug}/`}>{t.jmeno}</a>
+              <small>
+                {t.zeme}
+                {t.narozen && ` · ${t.narozen}–${t.zemrel ?? ''}`}
+              </small>
+            </h2>
+            <p>{t.medailon}</p>
+          </aside>
+        ))
+      }
+    </div>
+
+    {
+      filmy.length > 0 && (
+        <section class="section">
+          <div class="section-head">
+            <div>
+              <p class="hud">🎬 Z panelů na plátno</p>
+              <h2>Filmové a seriálové adaptace</h2>
+            </div>
+          </div>
+          <div class="rail">
+            {filmy.map((t) => (
+              <TitleCard titul={t} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    {
+      odTvurcu.length > 0 && (
+        <section class="section">
+          <div class="section-head">
+            <div>
+              <p class="hud">✍ Od stejných tvůrců</p>
+              <h2>{jmenaTvurcu(komiks)}</h2>
+            </div>
+          </div>
+          <div class="rail">
+            {odTvurcu.map((k) => (
+              <KomiksCard komiks={k} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <p class="hud">⌬ Na stejné vlně</p>
+          <h2>Mohlo by se vám líbit</h2>
+        </div>
+        <a class="more" href="/komiksy/">Všechny komiksy →</a>
+      </div>
+      <div class="rail">{podobne.map((k) => <KomiksCard komiks={k} />)}</div>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  .detail {
+    padding-top: 28px;
+  }
+
+  .pager {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 14px 0 28px;
+    font-size: 13px;
+  }
+
+  .pager a {
+    padding: 6px 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--muted);
+    max-width: 48%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .pager a:hover {
+    color: var(--cyan);
+    border-color: var(--cyan);
+  }
+
+  .head {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 40px;
+    align-items: end;
+  }
+
+  .poster-wrap {
+    filter: drop-shadow(0 30px 50px hsl(var(--h) 100% 40% / 0.45));
+  }
+
+  .zdroj-obalky {
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--dim);
+  }
+
+  .zdroj-obalky a {
+    color: var(--cyan);
+  }
+
+  .info {
+    display: grid;
+    gap: 14px;
+  }
+
+  h1 {
+    font-size: clamp(32px, 5vw, 60px);
+  }
+
+  .orig {
+    color: var(--dim);
+    font-style: italic;
+    margin-top: -6px;
+  }
+
+  .tag.tvurce {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  .tag.accent {
+    border-color: hsl(var(--h) 100% 65% / 0.5);
+    color: hsl(var(--h) 100% 80%);
+  }
+
+  .badge {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 6px;
+  }
+
+  .badge.must {
+    background: rgba(255, 194, 74, 0.14);
+    color: var(--amber);
+    border: 1px solid rgba(255, 194, 74, 0.4);
+  }
+
+  .badge.kids {
+    background: rgba(255, 79, 216, 0.12);
+    color: var(--magenta);
+    border: 1px solid rgba(255, 79, 216, 0.4);
+  }
+
+  .badge.cz {
+    background: rgba(62, 120, 255, 0.14);
+    color: #9db8ff;
+    border: 1px solid rgba(62, 120, 255, 0.4);
+  }
+
+  .badges:empty {
+    display: none;
+  }
+
+  .vydani {
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .adaptace {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .body {
+    max-width: 760px;
+    margin: 48px 0 0;
+    display: grid;
+    gap: 18px;
+    font-size: 17px;
+    line-height: 1.75;
+    color: #cfd4f2;
+  }
+
+  .perex {
+    font-size: 22px;
+    line-height: 1.5;
+    color: var(--text);
+    font-weight: 500;
+    border-left: 3px solid hsl(var(--h) 100% 62%);
+    padding-left: 18px;
+  }
+
+  .proc,
+  .o-tvurci {
+    padding: 20px 22px;
+    display: grid;
+    gap: 6px;
+  }
+
+  .proc {
+    margin-top: 12px;
+    background:
+      linear-gradient(90deg, rgba(255, 79, 216, 0.12), transparent 70%),
+      var(--panel);
+    border-color: rgba(255, 79, 216, 0.35);
+  }
+
+  .proc p {
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  .o-tvurci {
+    font-size: 16px;
+  }
+
+  .o-tvurci h2 {
+    font-size: 20px;
+  }
+
+  .o-tvurci h2 a:hover {
+    color: var(--cyan);
+  }
+
+  .o-tvurci small {
+    font-family: var(--font);
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--dim);
+    margin-left: 6px;
+  }
+
+  @media (max-width: 760px) {
+    .head {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .poster-wrap {
+      width: min(220px, 60%);
+    }
+
+    .perex {
+      font-size: 19px;
+    }
+  }
+</style>

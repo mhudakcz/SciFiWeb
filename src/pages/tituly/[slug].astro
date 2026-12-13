@@ -8,6 +8,7 @@ import type { Titul } from '../../data';
 import { pocetEpizod, pruvodci } from '../../data/epizody';
 import fotky from '../../data/fotky.json';
 import { predlohyTitulu } from '../../data/knihy';
+import { komiksyTitulu } from '../../data/komiksy';
 
 export function getStaticPaths() {
   return tituly.map((titul, i) => ({
@@ -31,6 +32,7 @@ const sub = subzanrBySlug[titul.subzanry[0]];
 const pruvodce = pruvodci[titul.slug];
 const zabery: string[] = (fotky as Record<string, string[]>)[titul.slug] ?? [];
 const predlohy = predlohyTitulu(titul.slug);
+const komiksovePredlohy = komiksyTitulu(titul.slug);
 ---
 
 <Layout title={titul.nazev} description={titul.perex}>
@@ -82,6 +84,7 @@ const predlohy = predlohyTitulu(titul.slug);
           )
         }
         {predlohy.map((k) => <a class="btn epizody" href={`/knihy/${k.slug}/`}>📖 Knižní předloha: {k.nazev} ({k.rok})</a>)}
+        {komiksovePredlohy.map((k) => <a class="btn epizody" href={`/komiksy/${k.slug}/`}>💥 Komiksová předloha: {k.nazev} ({k.rok})</a>)}
       </div>
     </header>
 

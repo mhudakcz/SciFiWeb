@@ -1,0 +1,347 @@
+{
+  "20th-century-boys": {
+    "soubor": "/komiksy/20th-century-boys.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/20th_Century_Boys"
+  },
+  "adam-strange": {
+    "soubor": "/komiksy/adam-strange.png",
+    "zdroj": "https://en.wikipedia.org/wiki/Adam_Strange"
+  },
+  "akira": {
+    "soubor": "/komiksy/akira.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Akira_(manga)"
+  },
+  "aldebaran": null,
+  "appleseed": {
+    "soubor": "/komiksy/appleseed.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Appleseed_(manga)"
+  },
+  "arzach": {
+    "soubor": "/komiksy/arzach.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Arzach"
+  },
+  "asterix-nebe-mu-pada-na-hlavu": null,
+  "astro-boy": {
+    "soubor": "/komiksy/astro-boy.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Astro_Boy"
+  },
+  "barbarella": {
+    "soubor": "/komiksy/barbarella.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Barbarella_(comics)"
+  },
+  "black-science": {
+    "soubor": "/komiksy/black-science.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Black_Science_(comics)"
+  },
+  "blame": {
+    "soubor": "/komiksy/blame.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Blame!"
+  },
+  "bogowie-z-kosmosu": null,
+  "bojovy-andel-alita": {
+    "soubor": "/komiksy/bojovy-andel-alita.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Battle_Angel_Alita"
+  },
+  "buck-rogers": {
+    "soubor": "/komiksy/buck-rogers.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Buck_Rogers"
+  },
+  "bug": null,
+  "camelot-3000": {
+    "soubor": "/komiksy/camelot-3000.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Camelot_3000"
+  },
+  "cleopatra-in-space": {
+    "soubor": "/komiksy/cleopatra-in-space.png",
+    "zdroj": "https://en.wikipedia.org/wiki/Cleopatra_in_Space"
+  },
+  "cobra": {
+    "soubor": "/komiksy/cobra.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Cobra_(manga)"
+  },
+  "ctyrlistek": null,
+  "cyborg-009": {
+    "soubor": "/komiksy/cyborg-009.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Cyborg_009"
+  },
+  "dan-dare": {
+    "soubor": "/komiksy/dan-dare.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Dan_Dare"
+  },
+  "dani-futuro": null,
+  "descender": {
+    "soubor": "/komiksy/descender.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Descender_(comics)"
+  },
+  "digedagove": null,
+  "dmz": {
+    "soubor": "/komiksy/dmz.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/DMZ_(comics)"
+  },
+  "doraemon": {
+    "soubor": "/komiksy/doraemon.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Doraemon"
+  },
+  "dr-stone": {
+    "soubor": "/komiksy/dr-stone.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Dr._Stone"
+  },
+  "east-of-west": {
+    "soubor": "/komiksy/east-of-west.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/East_of_West"
+  },
+  "el-eternauta": {
+    "soubor": "/komiksy/el-eternauta.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/The_Eternaut"
+  },
+  "ex-machina-komiks": {
+    "soubor": "/komiksy/ex-machina-komiks.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Ex_Machina_(comics)"
+  },
+  "fear-agent": {
+    "soubor": "/komiksy/fear-agent.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Fear_Agent"
+  },
+  "flash-gordon": {
+    "soubor": "/komiksy/flash-gordon.png",
+    "zdroj": "https://en.wikipedia.org/wiki/Flash_Gordon"
+  },
+  "funky-koval": {
+    "soubor": "/komiksy/funky-koval.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Funky_Koval"
+  },
+  "galaxy-express-999": {
+    "soubor": "/komiksy/galaxy-express-999.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Galaxy_Express_999"
+  },
+  "gantz": {
+    "soubor": "/komiksy/gantz.png",
+    "zdroj": "https://en.wikipedia.org/wiki/Gantz"
+  },
+  "ghost-in-the-shell": {
+    "soubor": "/komiksy/ghost-in-the-shell.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(manga)"
+  },
+  "hard-boiled": {
+    "soubor": "/komiksy/hard-boiled.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Hard_Boiled_(comics)"
+  },
+  "hi-no-tori": {
+    "soubor": "/komiksy/hi-no-tori.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Phoenix_(manga)"
+  },
+  "incal": {
+    "soubor": "/komiksy/incal.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/The_Incal"
+  },
+  "inuyashiki": {
+    "soubor": "/komiksy/inuyashiki.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Inuyashiki"
+  },
+  "jeremiah": {
+    "soubor": "/komiksy/jeremiah.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Jeremiah_(comics)"
+  },
+  "kamandi": {
+    "soubor": "/komiksy/kamandi.png",
+    "zdroj": "https://en.wikipedia.org/wiki/Kamandi"
+  },
+  "kapitan-harlock": {
+    "soubor": "/komiksy/kapitan-harlock.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Captain_Harlock_(manga)"
+  },
+  "kasta-metabaronu": {
+    "soubor": "/komiksy/kasta-metabaronu.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Metabarons"
+  },
+  "kiseiju": {
+    "soubor": "/komiksy/kiseiju.png",
+    "zdroj": "https://en.wikipedia.org/wiki/Parasyte"
+  },
+  "knights-of-sidonia": {
+    "soubor": "/komiksy/knights-of-sidonia.png",
+    "zdroj": "https://en.wikipedia.org/wiki/Knights_of_Sidonia"
+  },
+  "la-trilogie-nikopol": {
+    "soubor": "/komiksy/la-trilogie-nikopol.png",
+    "zdroj": "https://en.wikipedia.org/wiki/The_Nikopol_Trilogy"
+  },
+  "lazarus-komiks": {
+    "soubor": "/komiksy/lazarus-komiks.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Lazarus_(comics)"
+  },
+  "le-garage-hermetique": {
+    "soubor": "/komiksy/le-garage-hermetique.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Airtight_Garage"
+  },
+  "le-monde-d-edena": null,
+  "le-piege-diabolique": null,
+  "ledova-archa": {
+    "soubor": "/komiksy/ledova-archa.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Snowpiercer_(graphic_novel_series)"
+  },
+  "les-cites-obscures": {
+    "soubor": "/komiksy/les-cites-obscures.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Les_Cit%C3%A9s_obscures"
+  },
+  "les-naufrages-du-temps": {
+    "soubor": "/komiksy/les-naufrages-du-temps.jpg",
+    "zdroj": "https://fr.wikipedia.org/wiki/Les_Naufrag%C3%A9s_du_temps"
+  },
+  "lone-sloane": {
+    "soubor": "/komiksy/lone-sloane.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Lone_Sloane"
+  },
+  "mort-cinder": {
+    "soubor": "/komiksy/mort-cinder.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Mort_Cinder"
+  },
+  "muriel-a-andele": {
+    "soubor": "/komiksy/muriel-a-andele.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Muriel_a_and%C4%9Bl%C3%A9"
+  },
+  "nathan-never": {
+    "soubor": "/komiksy/nathan-never.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Nathan_Never"
+  },
+  "nausicaa-z-vetrneho-udoli": {
+    "soubor": "/komiksy/nausicaa-z-vetrneho-udoli.png",
+    "zdroj": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(manga)"
+  },
+  "nemesis-the-warlock": {
+    "soubor": "/komiksy/nemesis-the-warlock.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Nemesis_the_Warlock"
+  },
+  "neon-genesis-evangelion": {
+    "soubor": "/komiksy/neon-genesis-evangelion.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Neon_Genesis_Evangelion_(manga)"
+  },
+  "orbital": {
+    "soubor": "/komiksy/orbital.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Orbital_(comics)"
+  },
+  "paper-girls": {
+    "soubor": "/komiksy/paper-girls.png",
+    "zdroj": "https://en.wikipedia.org/wiki/Paper_Girls"
+  },
+  "planetary": {
+    "soubor": "/komiksy/planetary.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Planetary_(comics)"
+  },
+  "planetes": {
+    "soubor": "/komiksy/planetes.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Planetes"
+  },
+  "pluto": {
+    "soubor": "/komiksy/pluto.png",
+    "zdroj": "https://en.wikipedia.org/wiki/Pluto%3A_Urasawa_x_Tezuka"
+  },
+  "prophet": null,
+  "ranxerox": {
+    "soubor": "/komiksy/ranxerox.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/RanXerox"
+  },
+  "rogue-trooper": {
+    "soubor": "/komiksy/rogue-trooper.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Rogue_Trooper"
+  },
+  "ronin": {
+    "soubor": "/komiksy/ronin.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Ronin_(DC_Comics)"
+  },
+  "saga": {
+    "soubor": "/komiksy/saga.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Saga_(comics)"
+  },
+  "shangri-la": null,
+  "sillage": {
+    "soubor": "/komiksy/sillage.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Wake_(comics)"
+  },
+  "soudce-dredd": {
+    "soubor": "/komiksy/soudce-dredd.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Judge_Dredd"
+  },
+  "space-brothers": {
+    "soubor": "/komiksy/space-brothers.png",
+    "zdroj": "https://en.wikipedia.org/wiki/Space_Brothers_(manga)"
+  },
+  "spirou-a-fantasio-z-jako-zorglub": null,
+  "star-wars-jedi-academy": null,
+  "star-wars-marvel": {
+    "soubor": "/komiksy/star-wars-marvel.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Star_Wars_comics"
+  },
+  "strazci-watchmen": {
+    "soubor": "/komiksy/strazci-watchmen.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Watchmen"
+  },
+  "strontium-dog": {
+    "soubor": "/komiksy/strontium-dog.png",
+    "zdroj": "https://en.wikipedia.org/wiki/Strontium_Dog"
+  },
+  "sweet-tooth": null,
+  "tank-girl": null,
+  "the-ballad-of-halo-jones": {
+    "soubor": "/komiksy/the-ballad-of-halo-jones.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/The_Ballad_of_Halo_Jones"
+  },
+  "the-private-eye": {
+    "soubor": "/komiksy/the-private-eye.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/The_Private_Eye"
+  },
+  "the-promised-neverland": {
+    "soubor": "/komiksy/the-promised-neverland.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/The_Promised_Neverland"
+  },
+  "thorgal": {
+    "soubor": "/komiksy/thorgal.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Thorgal"
+  },
+  "tintin-cil-mesic": {
+    "soubor": "/komiksy/tintin-cil-mesic.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Destination_Moon_(comics)"
+  },
+  "transmetropolitan": {
+    "soubor": "/komiksy/transmetropolitan.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Transmetropolitan"
+  },
+  "trigun": {
+    "soubor": "/komiksy/trigun.png",
+    "zdroj": "https://en.wikipedia.org/wiki/Trigun"
+  },
+  "tytus-romek-i-atomek": null,
+  "universal-war-one": {
+    "soubor": "/komiksy/universal-war-one.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Universal_War_One"
+  },
+  "utok-titanu": {
+    "soubor": "/komiksy/utok-titanu.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Attack_on_Titan"
+  },
+  "v-jako-vendeta": {
+    "soubor": "/komiksy/v-jako-vendeta.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/V_for_Vendetta"
+  },
+  "valerian-a-laureline": {
+    "soubor": "/komiksy/valerian-a-laureline.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Val%C3%A9rian_and_Laureline"
+  },
+  "we3": {
+    "soubor": "/komiksy/we3.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/We3"
+  },
+  "weird-science": {
+    "soubor": "/komiksy/weird-science.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Weird_Science_(comics)"
+  },
+  "y-posledni-muz": {
+    "soubor": "/komiksy/y-posledni-muz.jpg",
+    "zdroj": "https://en.wikipedia.org/wiki/Y%3A_The_Last_Man"
+  },
+  "yoko-tsuno": {
+    "soubor": "/komiksy/yoko-tsuno.png",
+    "zdroj": "https://en.wikipedia.org/wiki/Yoko_Tsuno"
+  },
+  "zita-the-spacegirl": null
+}

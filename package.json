@@ -10,7 +10,8 @@
     "plakaty": "tsx --env-file-if-exists=.env scripts/stahni-plakaty.ts",
     "epizody": "tsx --env-file-if-exists=.env scripts/stahni-epizody.ts",
     "fotky": "tsx --env-file-if-exists=.env scripts/stahni-fotky.ts",
-    "obalky": "tsx scripts/stahni-obalky.ts"
+    "obalky": "tsx scripts/stahni-obalky.ts",
+    "obalky-komiksu": "tsx scripts/stahni-obalky-komiksu.ts"
   },
   "dependencies": {
     "astro": "^7.4.7"
