@@ -2,6 +2,8 @@
 import Layout from '../../layouts/Layout.astro';
 import TitleCard from '../../components/TitleCard.astro';
 import { fransizy, tituly } from '../../data';
+import HraCard from '../../components/HraCard.astro';
+import { hryFransizy } from '../../data/hry';
 import type { Fransiza } from '../../data';
 
 export function getStaticPaths() {
@@ -10,6 +12,7 @@ export function getStaticPaths() {
 
 const { f } = Astro.props as { f: Fransiza };
 const list = tituly.filter((t) => t.fransiza === f.slug);
+const hry = hryFransizy(f.slug);
 ---
 
 <Layout title={f.nazev} description={f.kratce}>
@@ -30,6 +33,24 @@ const list = tituly.filter((t) => t.fransiza === f.slug);
       </div>
       <div class="grid">{list.map((t) => <TitleCard titul={t} />)}</div>
     </section>
+    {
+      hry.length > 0 && (
+        <section class="section">
+          <div class="section-head">
+            <div>
+              <p class="hud magenta">🎮 S klávesnicí v ruce</p>
+              <h2>Počítačové hry</h2>
+            </div>
+            <a class="more" href="/hry/">Všechny hry →</a>
+          </div>
+          <div class="grid">
+            {hry.map((h) => (
+              <HraCard hra={h} />
+            ))}
+          </div>
+        </section>
+      )
+    }
   </div>
 </Layout>
 

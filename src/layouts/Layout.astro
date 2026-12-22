@@ -15,6 +15,8 @@ const nav = [
   { href: '/serialy/', label: 'Seriály' },
   { href: '/knihy/', label: 'Knihy' },
   { href: '/komiksy/', label: 'Komiksy' },
+  { href: '/hry/', label: 'Hry' },
+  { href: '/hodnoceni/', label: 'Žebříčky' },
   { href: '/fransizy/', label: 'Franšízy' },
   { href: '/subzanry/', label: 'Subžánry' },
   { href: '/cesko-slovensko/', label: 'CZ / SK' },
@@ -80,8 +82,8 @@ const nav = [
       <div class="wrap foot-in">
         <div>
           <a href="/" class="logo small">SciFi<b class="grad">Web</b></a>
-          <p class="muted">Fan průvodce světem sci-fi filmů a seriálů. Neoficiální projekt z lásky k žánru.</p>
-          <p class="muted tmdb">Plakáty: <a href="https://en.wikipedia.org/" rel="noopener">Wikipedie</a> a <a href="https://www.themoviedb.org/" rel="noopener">TMDB</a>. Záběry z filmů a údaje o epizodách: <a href="https://www.themoviedb.org/" rel="noopener">TMDB</a>. Tento web používá TMDB API, ale není TMDB podporován ani certifikován. Plakáty patří jejich vlastníkům. Obálky knih: <a href="https://openlibrary.org/" rel="noopener">Open Library</a>. Obálky komiksů: <a href="https://www.wikipedia.org/" rel="noopener">Wikipedie</a>.</p>
+          <p class="muted">Fan průvodce světem sci-fi filmů, seriálů, knih, komiksů a her. Neoficiální projekt z lásky k žánru.</p>
+          <p class="muted tmdb">Plakáty: <a href="https://en.wikipedia.org/" rel="noopener">Wikipedie</a> a <a href="https://www.themoviedb.org/" rel="noopener">TMDB</a>. Záběry z filmů a údaje o epizodách: <a href="https://www.themoviedb.org/" rel="noopener">TMDB</a>. Tento web používá TMDB API, ale není TMDB podporován ani certifikován. Plakáty patří jejich vlastníkům. Obálky knih: <a href="https://openlibrary.org/" rel="noopener">Open Library</a>. Obálky a ukázky komiksů: <a href="https://www.wikipedia.org/" rel="noopener">Wikipedie</a> a Open Library. Hry: <a href="https://retroweb.eu/" rel="noopener">RetroWeb</a>. Hodnocení: TMDB.</p>
         </div>
         <div class="foot-links">
           {nav.map((n) => <a href={n.href}>{n.label}</a>)}
@@ -139,7 +141,7 @@ const nav = [
       });
 
       // ——— Rychlé vyhledávání ———
-      type Hit = { s: string; n: string; o: string; r: string; t: string };
+      type Hit = { u?: string; s: string; n: string; o: string; r: string; t: string };
       const q = document.getElementById('q') as HTMLInputElement;
       const box = document.getElementById('q-res')!;
       let index: Hit[] | null = null;
@@ -158,7 +160,7 @@ const nav = [
         }
         const hits = (await load()).filter((h) => norm(`${h.n} ${h.o}`).includes(v)).slice(0, 8);
         box.innerHTML = hits.length
-          ? hits.map((h) => `<a href="/tituly/${h.s}/"><b>${h.n}</b><span>${h.r} · ${h.t}</span></a>`).join('')
+          ? hits.map((h) => `<a href="/${h.u ?? 'tituly'}/${h.s}/"><b>${h.n}</b><span>${h.r} · ${h.t}</span></a>`).join('')
           : '<p>Nic jsme nenašli. Zkuste jiný název.</p>';
         box.hidden = false;
       });
@@ -212,12 +214,13 @@ const nav = [
 
       .nav {
         display: flex;
-        gap: 4px;
+        gap: 2px;
+        white-space: nowrap;
         flex: 1;
       }
 
       .nav a {
-        padding: 8px 12px;
+        padding: 8px 9px;
         border-radius: 8px;
         font-size: 14px;
         font-weight: 500;

@@ -10,7 +10,10 @@
     "plakaty": "tsx --env-file-if-exists=.env scripts/stahni-plakaty.ts",
     "epizody": "tsx --env-file-if-exists=.env scripts/stahni-epizody.ts",
     "fotky": "tsx --env-file-if-exists=.env scripts/stahni-fotky.ts",
+    "hodnoceni": "tsx --env-file-if-exists=.env scripts/stahni-hodnoceni.ts",
+    "hry": "tsx scripts/nacti-hry.ts",
     "obalky": "tsx scripts/stahni-obalky.ts",
+    "ukazky-komiksu": "tsx scripts/stahni-ukazky-komiksu.ts",
     "obalky-komiksu": "tsx scripts/stahni-obalky-komiksu.ts"
   },
   "dependencies": {

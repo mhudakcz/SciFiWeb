@@ -1,0 +1,238 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import HraCard from '../../components/HraCard.astro';
+import TitleCard from '../../components/TitleCard.astro';
+import Galerie from '../../components/Galerie.astro';
+import { fransizaBySlug, subzanrBySlug } from '../../data';
+import { eraHry, fransizaHry, hry, obalHry, podobneHry, snimkyHry, tituly } from '../../data/hry';
+import type { Hra } from '../../data/hry';
+
+export function getStaticPaths() {
+  return hry.map((hra, i) => ({ params: { slug: hra.slug }, props: { hra, prev: hry[i - 1], next: hry[i + 1] } }));
+}
+
+interface Props {
+  hra: Hra;
+  prev?: Hra;
+  next?: Hra;
+}
+
+const { hra, prev, next } = Astro.props;
+const sub = subzanrBySlug[hra.subzanry[0]];
+const era = eraHry(hra);
+const obal = obalHry(hra);
+const snimky = snimkyHry(hra);
+const fr = fransizaBySlug[fransizaHry(hra) ?? ''];
+const filmy = tituly(hra);
+---
+
+<Layout title={`${hra.nazev} (hra, ${hra.rok})`} description={hra.perex}>
+  <article class="wrap detail" style={`--h:${sub.hue}`}>
+    <nav class="crumbs top-crumbs">
+      <a href="/hry/">Hry</a> / <a href={`/hry/?era=${era.slug}`}>{era.nazev}</a> / <span>{hra.nazev}</span>
+    </nav>
+
+    <div class="pager">
+      {prev ? <a href={`/hry/${prev.slug}/`}>← {prev.nazev}</a> : <span />}
+      {next && <a href={`/hry/${next.slug}/`}>{next.nazev} →</a>}
+    </div>
+
+    <header class="head">
+      <div class="poster-wrap">{obal && <img class="obal" src={obal} alt={`Obal hry ${hra.nazev}`} />}</div>
+      <div class="info">
+        <p class="hud">🎮 {hra.zanr} · {hra.platforma}</p>
+        <h1>{hra.nazev}</h1>
+        <div class="chips facts">
+          <span class="tag">📅 {hra.rok}</span>
+          <span class="tag">🏢 {hra.studio}</span>
+        </div>
+        <div class="chips">
+          {hra.subzanry.map((s) => <a class="tag accent" href={`/hry/?sub=${s}`}>{subzanrBySlug[s].nazev}</a>)}
+        </div>
+        <div class="chips badges">{hra.mustPlay && <span class="badge must">★ Musíte si zahrát</span>}</div>
+        <div class="adaptace">
+          {fr && <a class="btn primary" href={`/fransizy/${fr.slug}/`}>◈ Franšíza {fr.nazev}</a>}
+          <a class="btn" href={hra.retroweb} rel="noopener">🕹 Hra na RetroWebu</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="body">
+      <p class="perex">{hra.perex}</p>
+      {hra.text.map((p) => <p>{p}</p>)}
+      <aside class="proc panel">
+        <span class="hud magenta">▶ Proč hrát</span>
+        <p>{hra.proc}</p>
+      </aside>
+    </div>
+
+    {
+      snimky.length > 0 && (
+        <Galerie nazev={hra.nazev} obrazky={snimky.map((s, i) => ({ maly: s, popis: `${hra.nazev}: snímek ze hry ${i + 1}` }))} hud="🕹 Snímky" nadpis="Ze hry">
+          Snímky: <a href={hra.retroweb} rel="noopener">RetroWeb</a>. Patří vlastníkům hry.
+        </Galerie>
+      )
+    }
+
+    {
+      filmy.length > 0 && (
+        <section class="section">
+          <div class="section-head">
+            <div>
+              <p class="hud">🎬 Ze stejného světa</p>
+              <h2>Filmy a seriály</h2>
+            </div>
+          </div>
+          <div class="rail">{filmy.map((t) => <TitleCard titul={t} />)}</div>
+        </section>
+      )
+    }
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <p class="hud">⌬ Na stejné vlně</p>
+          <h2>Mohlo by se vám líbit</h2>
+        </div>
+        <a class="more" href="/hry/">Všechny hry →</a>
+      </div>
+      <div class="rail">{podobneHry(hra).map((h) => <HraCard hra={h} />)}</div>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  .detail {
+    padding-top: 28px;
+  }
+
+  .pager {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 14px 0 28px;
+    font-size: 13px;
+  }
+
+  .pager a {
+    padding: 6px 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--muted);
+    max-width: 48%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .pager a:hover {
+    color: var(--cyan);
+    border-color: var(--cyan);
+  }
+
+  .head {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 40px;
+    align-items: end;
+  }
+
+  .poster-wrap {
+    filter: drop-shadow(0 30px 50px hsl(var(--h) 100% 40% / 0.45));
+  }
+
+  .obal {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .info {
+    display: grid;
+    gap: 14px;
+  }
+
+  h1 {
+    font-size: clamp(32px, 5vw, 60px);
+  }
+
+  .tag.accent {
+    border-color: hsl(var(--h) 100% 65% / 0.5);
+    color: hsl(var(--h) 100% 80%);
+  }
+
+  .badge {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 6px;
+  }
+
+  .badge.must {
+    background: rgba(255, 194, 74, 0.14);
+    color: var(--amber);
+    border: 1px solid rgba(255, 194, 74, 0.4);
+  }
+
+  .badges:empty {
+    display: none;
+  }
+
+  .adaptace {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .body {
+    max-width: 760px;
+    margin: 48px 0 0;
+    display: grid;
+    gap: 18px;
+    font-size: 17px;
+    line-height: 1.75;
+    color: #cfd4f2;
+  }
+
+  .perex {
+    font-size: 22px;
+    line-height: 1.5;
+    color: var(--text);
+    font-weight: 500;
+    border-left: 3px solid hsl(var(--h) 100% 62%);
+    padding-left: 18px;
+  }
+
+  .proc {
+    padding: 20px 22px;
+    display: grid;
+    gap: 6px;
+  }
+
+  .proc {
+    margin-top: 12px;
+    background:
+      linear-gradient(90deg, rgba(255, 79, 216, 0.12), transparent 70%),
+      var(--panel);
+    border-color: rgba(255, 79, 216, 0.35);
+  }
+
+  .proc p {
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  @media (max-width: 760px) {
+    .head {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .poster-wrap {
+      width: min(220px, 60%);
+    }
+
+    .perex {
+      font-size: 19px;
+    }
+  }
+</style>

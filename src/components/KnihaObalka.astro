@@ -15,8 +15,8 @@ const hue = (sub.hue + (h % 60) - 30 + 360) % 360;
 const hue2 = (hue + 35 + ((h >> 8) % 50)) % 360;
 const motiv = subzanrBySlug[kniha.subzanry[h % kniha.subzanry.length]].motiv;
 const autor = autorBySlug[kniha.autor];
-// Skutečná obálka z Open Library; generovaná grafika je podklad a záloha
-const foto = obalka(kniha, velky ? 'L' : 'M');
+// Skutečná obálka z public/obalky/; generovaná grafika je podklad a záloha
+const foto = obalka(kniha);
 const id = `k-${kniha.slug}`;
 const svetla = `hsl(${hue} 100% 68%)`;
 const svetla2 = `hsl(${hue2} 100% 72%)`;
@@ -108,11 +108,9 @@ const hvezdy = Array.from({ length: 26 }, () => ({ x: 14 + rnd() * 186, y: rnd()
       <img
         src={foto.src}
         alt={`Obálka knihy ${kniha.nazev}`}
-        loading="lazy"
+        loading={velky ? 'eager' : 'lazy'}
         decoding="async"
-        referrerpolicy="no-referrer"
         onerror="this.remove()"
-        onload="if(this.naturalWidth<20)this.remove()"
       />
     )
   }

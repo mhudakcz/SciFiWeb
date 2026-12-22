@@ -1,6 +1,15 @@
 {
+  "1": {
+    "tmdb": "movie/49568"
+  },
   "1984": {
     "tmdb": "movie/9314"
+  },
+  "2012": {
+    "tmdb": "movie/14161"
+  },
+  "2046": {
+    "tmdb": "movie/844"
   },
   "babylon-5": {
     "tmdb": "tv/3137",
@@ -146,5 +155,1496 @@
   },
   "navstevnice-z-budoucnosti": {
     "tmdb": "tv/5904"
+  },
+  "himmelskibet": {
+    "tmdb": "movie/2964"
+  },
+  "linhumaine": {
+    "tmdb": "movie/54539"
+  },
+  "ztraceny-svet": {
+    "tmdb": "movie/2981"
+  },
+  "frankenstein-1931": {
+    "tmdb": "movie/3035"
+  },
+  "island-of-lost-souls": {
+    "tmdb": "movie/3031"
+  },
+  "neviditelny-muz": {
+    "tmdb": "movie/10787"
+  },
+  "frankensteinova-nevesta": {
+    "tmdb": "movie/229"
+  },
+  "flash-gordon-1936": {
+    "tmdb": "movie/3632"
+  },
+  "kosmicky-rejs": {
+    "tmdb": "movie/72809"
+  },
+  "destination-moon": {
+    "tmdb": "movie/25392"
+  },
+  "vec-1951": {
+    "tmdb": "movie/10785"
+  },
+  "when-worlds-collide": {
+    "tmdb": "movie/16380"
+  },
+  "muz-v-bilem-obleku": {
+    "tmdb": "movie/32568"
+  },
+  "it-came-from-outer-space": {
+    "tmdb": "movie/19483"
+  },
+  "the-beast-from-20-000-fathoms": {
+    "tmdb": "movie/35073"
+  },
+  "20-000-mil-pod-morem": {
+    "tmdb": "movie/173"
+  },
+  "netvor-z-cerne-laguny": {
+    "tmdb": "movie/10973"
+  },
+  "this-island-earth": {
+    "tmdb": "movie/831"
+  },
+  "rodan": {
+    "tmdb": "movie/19742"
+  },
+  "1984-1956": {
+    "tmdb": "movie/1984"
+  },
+  "20-million-miles-to-earth": {
+    "tmdb": "movie/15096"
+  },
+  "quatermass-2": {
+    "tmdb": "movie/26278"
+  },
+  "the-blob": {
+    "tmdb": "movie/8851"
+  },
+  "moucha-1958": {
+    "tmdb": "movie/11815"
+  },
+  "na-brehu": {
+    "tmdb": "movie/35412"
+  },
+  "the-world-the-flesh-and-the-devil": {
+    "tmdb": "movie/4928"
+  },
+  "den-kdy-zeme-vzplanula": {
+    "tmdb": "movie/28430"
+  },
+  "mothra": {
+    "tmdb": "movie/39410"
+  },
+  "tajuplny-ostrov": {
+    "tmdb": "movie/18993"
+  },
+  "roztrzity-profesor": {
+    "tmdb": "movie/17984"
+  },
+  "clovek-obojzivelnik": {
+    "tmdb": "movie/43685"
+  },
+  "king-kong-vs-godzilla": {
+    "tmdb": "movie/1680"
+  },
+  "proklatci": {
+    "tmdb": "movie/71701"
+  },
+  "matango": {
+    "tmdb": "movie/52302"
+  },
+  "ghidorah-trihlava-prisera": {
+    "tmdb": "movie/15766"
+  },
+  "prvni-muzi-na-mesici": {
+    "tmdb": "movie/34276"
+  },
+  "robinson-crusoe-na-marsu": {
+    "tmdb": "movie/7348"
+  },
+  "the-last-man-on-earth": {
+    "tmdb": "movie/21159"
+  },
+  "mothra-vs-godzilla": {
+    "tmdb": "movie/1682"
+  },
+  "pan-casu-a-dalekove": {
+    "tmdb": "movie/26581"
+  },
+  "znovuzrozeni-1966": {
+    "tmdb": "movie/20620"
+  },
+  "tvar-toho-druheho": {
+    "tmdb": "movie/29452"
+  },
+  "ukradena-vzducholod": {
+    "tmdb": "movie/71504"
+  },
+  "pet-milionu-let-k-zemi": {
+    "tmdb": "movie/26912"
+  },
+  "noc-ozivlych-mrtvol": {
+    "tmdb": "movie/10331"
+  },
+  "destroy-all-monsters": {
+    "tmdb": "movie/3107"
+  },
+  "charly": {
+    "tmdb": "movie/29146"
+  },
+  "miluji-te-miluji-te": {
+    "tmdb": "movie/4798"
+  },
+  "hibernatus": {
+    "tmdb": "movie/2462"
+  },
+  "zajati-vesmirem": {
+    "tmdb": "movie/40140"
+  },
+  "cesta-na-konec-vesmiru": {
+    "tmdb": "movie/40430"
+  },
+  "do-nitra-planety-opic": {
+    "tmdb": "movie/1685"
+  },
+  "colossus-the-forbin-project": {
+    "tmdb": "movie/14801"
+  },
+  "utek-z-planety-opic": {
+    "tmdb": "movie/1687"
+  },
+  "the-omega-man": {
+    "tmdb": "movie/11234"
+  },
+  "dobyti-planety-opic": {
+    "tmdb": "movie/1688"
+  },
+  "jatka-c-5": {
+    "tmdb": "movie/24559"
+  },
+  "bitva-o-planetu-opic": {
+    "tmdb": "movie/1705"
+  },
+  "spac": {
+    "tmdb": "movie/11561"
+  },
+  "ivan-vasiljevic-meni-povolani": {
+    "tmdb": "movie/20803"
+  },
+  "faze-iv": {
+    "tmdb": "movie/59189"
+  },
+  "maly-princ": {
+    "tmdb": "movie/37627"
+  },
+  "rocky-horror-picture-show": {
+    "tmdb": "movie/36685"
+  },
+  "chlapec-a-jeho-pes": {
+    "tmdb": "movie/4917"
+  },
+  "utek-na-carodejnou-horu": {
+    "tmdb": "movie/14821"
+  },
+  "svet-budoucnosti": {
+    "tmdb": "movie/10640"
+  },
+  "kozoroh-1": {
+    "tmdb": "movie/11935"
+  },
+  "dabelske-seme": {
+    "tmdb": "movie/18775"
+  },
+  "usvit-mrtvych": {
+    "tmdb": "movie/923"
+  },
+  "hosi-z-brazilie": {
+    "tmdb": "movie/16241"
+  },
+  "cas-po-case": {
+    "tmdb": "movie/24750"
+  },
+  "cetnik-a-mimozemstane": {
+    "tmdb": "movie/10516"
+  },
+  "zkouska-pilota-pirxe": {
+    "tmdb": "movie/67102"
+  },
+  "mutace": {
+    "tmdb": "movie/11542"
+  },
+  "golem": {
+    "tmdb": "movie/107983"
+  },
+  "tajemna-zare-nad-pacifikem": {
+    "tmdb": "movie/8738"
+  },
+  "zlodeji-casu": {
+    "tmdb": "movie/36819"
+  },
+  "scanners": {
+    "tmdb": "movie/9538"
+  },
+  "zelnacka": {
+    "tmdb": "movie/9317"
+  },
+  "valka-svetu-dalsi-stoleti": {
+    "tmdb": "movie/185354"
+  },
+  "heavy-metal": {
+    "tmdb": "movie/11827"
+  },
+  "valecne-hry": {
+    "tmdb": "movie/860"
+  },
+  "den-pote-1983": {
+    "tmdb": "movie/7012"
+  },
+  "brainstorm": {
+    "tmdb": "movie/15050"
+  },
+  "star-trek-iii-patrani-po-spockovi": {
+    "tmdb": "movie/157"
+  },
+  "2010-druha-vesmirna-odysea": {
+    "tmdb": "movie/4437"
+  },
+  "starman": {
+    "tmdb": "movie/9663"
+  },
+  "dobrodruzstvi-buckaroo-banzaie-napric-osmou-dimenzi": {
+    "tmdb": "movie/11379"
+  },
+  "vlakna": {
+    "tmdb": "movie/17835"
+  },
+  "navrat-godzilly": {
+    "tmdb": "movie/421467"
+  },
+  "utek-ze-sna": {
+    "tmdb": "movie/24099"
+  },
+  "filadelfsky-experiment": {
+    "tmdb": "movie/10606"
+  },
+  "navrat-ozivlych-mrtvol": {
+    "tmdb": "movie/10925"
+  },
+  "re-animator": {
+    "tmdb": "movie/1694"
+  },
+  "andelske-vejce": {
+    "tmdb": "movie/15916"
+  },
+  "real-genius": {
+    "tmdb": "movie/14370"
+  },
+  "ticho-na-zemi": {
+    "tmdb": "movie/10176"
+  },
+  "d-a-r-y-l": {
+    "tmdb": "movie/16248"
+  },
+  "maly-navigator": {
+    "tmdb": "movie/10122"
+  },
+  "transformers-film": {
+    "tmdb": "movie/1857"
+  },
+  "critters": {
+    "tmdb": "movie/3980"
+  },
+  "spacecamp": {
+    "tmdb": "movie/13766"
+  },
+  "ga-ga-slava-hrdinum": {
+    "tmdb": "movie/91691"
+  },
+  "momo": {
+    "tmdb": "movie/2265"
+  },
+  "ze-zahrobi": {
+    "tmdb": "movie/14510"
+  },
+  "vlci-bouda": {
+    "tmdb": "movie/123839"
+  },
+  "tajemne-zlo": {
+    "tmdb": "movie/12476"
+  },
+  "lebkouni": {
+    "tmdb": "movie/10128"
+  },
+  "psi-srdce": {
+    "tmdb": "movie/43680"
+  },
+  "miracle-mile": {
+    "tmdb": "movie/24739"
+  },
+  "star-trek-v-nejzazsi-hranice": {
+    "tmdb": "movie/172"
+  },
+  "tetsuo-zelezny-muz": {
+    "tmdb": "movie/41428"
+  },
+  "patlabor-the-movie": {
+    "tmdb": "movie/14571"
+  },
+  "moje-20-stoleti": {
+    "tmdb": "movie/49978"
+  },
+  "godzilla-vs-biollante": {
+    "tmdb": "movie/18289"
+  },
+  "predator-2": {
+    "tmdb": "movie/169"
+  },
+  "chveni": {
+    "tmdb": "movie/9362"
+  },
+  "hraci-se-smrti": {
+    "tmdb": "movie/1551"
+  },
+  "hardware": {
+    "tmdb": "movie/11309"
+  },
+  "star-trek-vi-neobjevena-zeme": {
+    "tmdb": "movie/174"
+  },
+  "az-na-konec-sveta": {
+    "tmdb": "movie/10341"
+  },
+  "travnikar": {
+    "tmdb": "movie/10163"
+  },
+  "ohen-v-oblacich": {
+    "tmdb": "movie/15613"
+  },
+  "accion-mutante": {
+    "tmdb": "movie/25466"
+  },
+  "star-trek-generace": {
+    "tmdb": "movie/193"
+  },
+  "timecop": {
+    "tmdb": "movie/8831"
+  },
+  "frankenstein-1994": {
+    "tmdb": "movie/3036"
+  },
+  "vodni-svet": {
+    "tmdb": "movie/9804"
+  },
+  "mutant-1995": {
+    "tmdb": "movie/9348"
+  },
+  "screamers-hlasy-z-podzemi": {
+    "tmdb": "movie/9102"
+  },
+  "godzilla-vs-destoroyah": {
+    "tmdb": "movie/12561"
+  },
+  "memories": {
+    "tmdb": "movie/42994"
+  },
+  "space-jam": {
+    "tmdb": "movie/2300"
+  },
+  "invaze-1996": {
+    "tmdb": "movie/10547"
+  },
+  "neon-genesis-evangelion-the-end-of-evangelion": {
+    "tmdb": "movie/18491"
+  },
+  "nirvana": {
+    "tmdb": "movie/8765"
+  },
+  "star-trek-vzpoura": {
+    "tmdb": "movie/200"
+  },
+  "godzilla-1998": {
+    "tmdb": "movie/929"
+  },
+  "fakulta": {
+    "tmdb": "movie/9276"
+  },
+  "koule": {
+    "tmdb": "movie/10153"
+  },
+  "akta-x-film": {
+    "tmdb": "movie/846"
+  },
+  "zoldak-legie-zkazy": {
+    "tmdb": "movie/9425"
+  },
+  "star-wars-epizoda-i-skryta-hrozba": {
+    "tmdb": "movie/1893"
+  },
+  "jin-roh-vlci-brigada": {
+    "tmdb": "movie/823"
+  },
+  "andrew-clovek-nasi-rodiny": {
+    "tmdb": "movie/2277"
+  },
+  "cernocerna-tma": {
+    "tmdb": "movie/2787"
+  },
+  "mise-na-mars": {
+    "tmdb": "movie/2067"
+  },
+  "frekvence": {
+    "tmdb": "movie/10559"
+  },
+  "jursky-park-3": {
+    "tmdb": "movie/331"
+  },
+  "planeta-opic-2001": {
+    "tmdb": "movie/869"
+  },
+  "vanilkove-nebe": {
+    "tmdb": "movie/1903"
+  },
+  "svet-podle-prota": {
+    "tmdb": "movie/167"
+  },
+  "evoluce": {
+    "tmdb": "movie/9397"
+  },
+  "final-fantasy-esence-zivota": {
+    "tmdb": "movie/2114"
+  },
+  "kovboj-bebop-lovec-odmen": {
+    "tmdb": "movie/11299"
+  },
+  "smrtici-avalon": {
+    "tmdb": "movie/10881"
+  },
+  "star-wars-epizoda-ii-klony-utoci": {
+    "tmdb": "movie/1894"
+  },
+  "resident-evil": {
+    "tmdb": "movie/1576"
+  },
+  "star-trek-nemesis": {
+    "tmdb": "movie/201"
+  },
+  "stroj-casu-2002": {
+    "tmdb": "movie/2135"
+  },
+  "cypher": {
+    "tmdb": "movie/10133"
+  },
+  "terminator-3-vzpoura-stroju": {
+    "tmdb": "movie/296"
+  },
+  "matrix-revolutions": {
+    "tmdb": "movie/605"
+  },
+  "vyplata": {
+    "tmdb": "movie/9620"
+  },
+  "zachrante-zelenou-planetu": {
+    "tmdb": "movie/11297"
+  },
+  "den-pote-2004": {
+    "tmdb": "movie/435"
+  },
+  "osudovy-dotek": {
+    "tmdb": "movie/1954"
+  },
+  "vetrelec-vs-predator": {
+    "tmdb": "movie/395"
+  },
+  "riddick-kronika-temna": {
+    "tmdb": "movie/2789"
+  },
+  "prokleti-bohu": {
+    "tmdb": "movie/5552"
+  },
+  "the-place-promised-in-our-early-days": {
+    "tmdb": "movie/12924"
+  },
+  "t-raumschiff-surprise-periode-1": {
+    "tmdb": "movie/9805"
+  },
+  "star-wars-epizoda-iii-pomsta-sithu": {
+    "tmdb": "movie/1895"
+  },
+  "zathura-vesmirne-dobrodruzstvi": {
+    "tmdb": "movie/6795"
+  },
+  "dokonaly-trik": {
+    "tmdb": "movie/1124"
+  },
+  "fontana": {
+    "tmdb": "movie/1381"
+  },
+  "temny-obraz": {
+    "tmdb": "movie/3509"
+  },
+  "absurdistan": {
+    "tmdb": "movie/7512"
+  },
+  "mrak": {
+    "tmdb": "movie/7456"
+  },
+  "transformers": {
+    "tmdb": "movie/1858"
+  },
+  "mlha": {
+    "tmdb": "movie/5876"
+  },
+  "28-tydnu-pote": {
+    "tmdb": "movie/1562"
+  },
+  "pozemstan": {
+    "tmdb": "movie/13363"
+  },
+  "invaze-2007": {
+    "tmdb": "movie/4858"
+  },
+  "evangelion-1-0-you-are-not-alone": {
+    "tmdb": "movie/15137"
+  },
+  "futurama-benderovo-paradni-terno": {
+    "tmdb": "movie/7249"
+  },
+  "jumper": {
+    "tmdb": "movie/8247"
+  },
+  "cesta-do-stredu-zeme": {
+    "tmdb": "movie/88751"
+  },
+  "journey-to-saturn": {
+    "tmdb": "movie/16016"
+  },
+  "terminator-salvation": {
+    "tmdb": "movie/534"
+  },
+  "proroctvi": {
+    "tmdb": "movie/13811"
+  },
+  "strazci-watchmen": {
+    "tmdb": "movie/13183"
+  },
+  "nahradnici": {
+    "tmdb": "movie/19959"
+  },
+  "cislo-9": {
+    "tmdb": "movie/12244"
+  },
+  "letni-valka": {
+    "tmdb": "movie/28874"
+  },
+  "evangelion-2-0-you-can-not-advance": {
+    "tmdb": "movie/22843"
+  },
+  "vse-co-jste-kdy-chteli-vedet-o-cestovani-v-case": {
+    "tmdb": "movie/22494"
+  },
+  "redline": {
+    "tmdb": "movie/71883"
+  },
+  "cargo": {
+    "tmdb": "movie/34069"
+  },
+  "pontypool": {
+    "tmdb": "movie/23963"
+  },
+  "predatori": {
+    "tmdb": "movie/34851"
+  },
+  "kniha-preziti": {
+    "tmdb": "movie/20504"
+  },
+  "to-byl-zitra-flam": {
+    "tmdb": "movie/23048"
+  },
+  "spletenec": {
+    "tmdb": "movie/37707"
+  },
+  "zakazana-zona": {
+    "tmdb": "movie/43933"
+  },
+  "zrozeni-planety-opic": {
+    "tmdb": "movie/61791"
+  },
+  "ocelova-pest": {
+    "tmdb": "movie/39254"
+  },
+  "vymereny-cas": {
+    "tmdb": "movie/49530"
+  },
+  "vsemocny": {
+    "tmdb": "movie/51876"
+  },
+  "nakaza": {
+    "tmdb": "movie/39538"
+  },
+  "paul": {
+    "tmdb": "movie/39513"
+  },
+  "kovbojove-a-vetrelci": {
+    "tmdb": "movie/49849"
+  },
+  "spravci-osudu": {
+    "tmdb": "movie/38050"
+  },
+  "jina-zeme": {
+    "tmdb": "movie/55420"
+  },
+  "eva": {
+    "tmdb": "movie/77561"
+  },
+  "vyhen": {
+    "tmdb": "movie/73262"
+  },
+  "hunger-games": {
+    "tmdb": "movie/70160"
+  },
+  "muzi-v-cernem-3": {
+    "tmdb": "movie/41154"
+  },
+  "total-recall-2012": {
+    "tmdb": "movie/64635"
+  },
+  "kronika": {
+    "tmdb": "movie/76726"
+  },
+  "vlastni-zbran-podminkou": {
+    "tmdb": "movie/84332"
+  },
+  "zed": {
+    "tmdb": "movie/115442"
+  },
+  "probudim-se-vcera": {
+    "tmdb": "movie/140713"
+  },
+  "evangelion-3-0-you-can-not-redo": {
+    "tmdb": "movie/75629"
+  },
+  "iron-sky": {
+    "tmdb": "movie/10679"
+  },
+  "robot-a-frank": {
+    "tmdb": "movie/84329"
+  },
+  "hunger-games-vrazedna-pomsta": {
+    "tmdb": "movie/101299"
+  },
+  "svetova-valka-z": {
+    "tmdb": "movie/72190"
+  },
+  "enderova-hra": {
+    "tmdb": "movie/80274"
+  },
+  "riddick": {
+    "tmdb": "movie/87421"
+  },
+  "the-zero-theorem": {
+    "tmdb": "movie/157834"
+  },
+  "hunger-games-sila-vzdoru-1-cast": {
+    "tmdb": "movie/131631"
+  },
+  "labyrint-utek": {
+    "tmdb": "movie/198663"
+  },
+  "divergence": {
+    "tmdb": "movie/157350"
+  },
+  "usvit-planety-opic": {
+    "tmdb": "movie/119450"
+  },
+  "transcendence": {
+    "tmdb": "movie/157353"
+  },
+  "godzilla-2014": {
+    "tmdb": "movie/124905"
+  },
+  "robocop-2014": {
+    "tmdb": "movie/97020"
+  },
+  "darce": {
+    "tmdb": "movie/227156"
+  },
+  "vychozi-bod": {
+    "tmdb": "movie/244267"
+  },
+  "signal-z-neznama": {
+    "tmdb": "movie/242095"
+  },
+  "smycka": {
+    "tmdb": "movie/264397"
+  },
+  "je-tezke-byt-bohem": {
+    "tmdb": "movie/110402"
+  },
+  "labyrint-zkousky-ohnem": {
+    "tmdb": "movie/294254"
+  },
+  "hunger-games-sila-vzdoru-2-cast": {
+    "tmdb": "movie/131634"
+  },
+  "jursky-svet": {
+    "tmdb": "movie/135397"
+  },
+  "terminator-genisys": {
+    "tmdb": "movie/87101"
+  },
+  "chappie": {
+    "tmdb": "movie/198184"
+  },
+  "the-similars": {
+    "tmdb": "movie/268105"
+  },
+  "ulice-cloverfield-10": {
+    "tmdb": "movie/333371"
+  },
+  "star-trek-do-neznama": {
+    "tmdb": "movie/188927"
+  },
+  "melanie-dar-zivota-a-smrti": {
+    "tmdb": "movie/375366"
+  },
+  "rikali-mi-dzigu": {
+    "tmdb": "movie/364433"
+  },
+  "spectral": {
+    "tmdb": "movie/324670"
+  },
+  "sin-godzilla": {
+    "tmdb": "movie/315011"
+  },
+  "star-wars-posledni-z-jediu": {
+    "tmdb": "movie/181808"
+  },
+  "ghost-in-the-shell-2017": {
+    "tmdb": "movie/315837"
+  },
+  "zivot": {
+    "tmdb": "movie/395992"
+  },
+  "7-zivotu": {
+    "tmdb": "movie/406990"
+  },
+  "kolos": {
+    "tmdb": "movie/339967"
+  },
+  "labyrint-vrazedna-lecba": {
+    "tmdb": "movie/336843"
+  },
+  "jursky-svet-zanik-rise": {
+    "tmdb": "movie/351286"
+  },
+  "tiche-misto": {
+    "tmdb": "movie/447332"
+  },
+  "solo-star-wars-story": {
+    "tmdb": "movie/348350"
+  },
+  "bumblebee": {
+    "tmdb": "movie/424783"
+  },
+  "upgrade": {
+    "tmdb": "movie/500664"
+  },
+  "black-mirror-bandersnatch": {
+    "tmdb": "movie/569547"
+  },
+  "prominte-ze-rusim": {
+    "tmdb": "movie/424781"
+  },
+  "the-witch-part-1-the-subversion": {
+    "tmdb": "movie/530254"
+  },
+  "na-jeden-nadech": {
+    "tmdb": "movie/477489"
+  },
+  "prospektor": {
+    "tmdb": "movie/506072"
+  },
+  "star-wars-vzestup-skywalkera": {
+    "tmdb": "movie/181812"
+  },
+  "godzilla-ii-kral-monster": {
+    "tmdb": "movie/373571"
+  },
+  "terminator-temny-osud": {
+    "tmdb": "movie/290859"
+  },
+  "jsem-matka": {
+    "tmdb": "movie/505948"
+  },
+  "vivarium": {
+    "tmdb": "movie/458305"
+  },
+  "zeme-na-scesti": {
+    "tmdb": "movie/535167"
+  },
+  "nezmernost-noci": {
+    "tmdb": "movie/565743"
+  },
+  "neviditelny": {
+    "tmdb": "movie/570670"
+  },
+  "greenland-posledni-ukryt": {
+    "tmdb": "movie/524047"
+  },
+  "pod-vodou": {
+    "tmdb": "movie/443791"
+  },
+  "palm-springs": {
+    "tmdb": "movie/587792"
+  },
+  "barva-z-vesmiru": {
+    "tmdb": "movie/548473"
+  },
+  "telefon": {
+    "tmdb": "movie/575604"
+  },
+  "sputnik": {
+    "tmdb": "movie/594718"
+  },
+  "koma": {
+    "tmdb": "movie/430155"
+  },
+  "possessor": {
+    "tmdb": "movie/435615"
+  },
+  "archiv": {
+    "tmdb": "movie/606234"
+  },
+  "tiche-misto-cast-ii": {
+    "tmdb": "movie/520763"
+  },
+  "godzilla-vs-kong": {
+    "tmdb": "movie/399566"
+  },
+  "matrix-resurrections": {
+    "tmdb": "movie/624860"
+  },
+  "valka-zitrka": {
+    "tmdb": "movie/588228"
+  },
+  "rozbity-robot-ron": {
+    "tmdb": "movie/482321"
+  },
+  "evangelion-3-0-1-0-thrice-upon-a-time": {
+    "tmdb": "movie/283566"
+  },
+  "cistici-vesmiru": {
+    "tmdb": "movie/581389"
+  },
+  "labuti-pisen": {
+    "tmdb": "movie/765245"
+  },
+  "sileny-buh": {
+    "tmdb": "movie/846867"
+  },
+  "miluj-sveho-robota": {
+    "tmdb": "movie/795813"
+  },
+  "belle": {
+    "tmdb": "movie/776305"
+  },
+  "seobok": {
+    "tmdb": "movie/586047"
+  },
+  "utajeny-pasazer": {
+    "tmdb": "movie/559581"
+  },
+  "jursky-svet-nadvlada": {
+    "tmdb": "movie/507086"
+  },
+  "predator-korist": {
+    "tmdb": "movie/766507"
+  },
+  "projekt-adam": {
+    "tmdb": "movie/696806"
+  },
+  "vesper": {
+    "tmdb": "movie/976720"
+  },
+  "mimo-zemstane-1": {
+    "tmdb": "movie/601796"
+  },
+  "zivot-po-jangovi": {
+    "tmdb": "movie/585378"
+  },
+  "moon-man": {
+    "tmdb": "movie/801803"
+  },
+  "boj-o-budoucnost": {
+    "tmdb": "movie/518896"
+  },
+  "koureni-zpusobuje-kasel": {
+    "tmdb": "movie/872709"
+  },
+  "ufo-svedsko": {
+    "tmdb": "movie/916401"
+  },
+  "transformers-probuzeni-monster": {
+    "tmdb": "movie/667538"
+  },
+  "hunger-games-balada-o-ptacich-a-hadech": {
+    "tmdb": "movie/695721"
+  },
+  "nikdo-te-nezachrani": {
+    "tmdb": "movie/820609"
+  },
+  "nimona": {
+    "tmdb": "movie/961323"
+  },
+  "robot-a-pes": {
+    "tmdb": "movie/838240"
+  },
+  "the-wandering-earth-ii": {
+    "tmdb": "movie/842675"
+  },
+  "mars-express": {
+    "tmdb": "movie/586810"
+  },
+  "jules": {
+    "tmdb": "movie/1072371"
+  },
+  "oni-naklonovali-tyrona": {
+    "tmdb": "movie/736769"
+  },
+  "white-plastic-sky": {
+    "tmdb": "movie/587384"
+  },
+  "jung-e": {
+    "tmdb": "movie/843794"
+  },
+  "v-raji": {
+    "tmdb": "movie/1140066"
+  },
+  "tiche-misto-prvni-den": {
+    "tmdb": "movie/762441"
+  },
+  "godzilla-x-kong-nove-imperium": {
+    "tmdb": "movie/823464"
+  },
+  "kralovstvi-planeta-opic": {
+    "tmdb": "movie/653346"
+  },
+  "transformers-jedna": {
+    "tmdb": "movie/698687"
+  },
+  "substance": {
+    "tmdb": "movie/933260"
+  },
+  "tajemstvi-jezera-caddo": {
+    "tmdb": "movie/863873"
+  },
+  "mimo-zemstane-2": {
+    "tmdb": "movie/626412"
+  },
+  "escape-from-the-21st-century": {
+    "tmdb": "movie/1242372"
+  },
+  "kdo-se-v-tobe-skryva": {
+    "tmdb": "movie/1052280"
+  },
+  "kosmonaut-z-cech": {
+    "tmdb": "movie/636706"
+  },
+  "wallace-a-gromit-pomstu-poznas-po-peri": {
+    "tmdb": "movie/929204"
+  },
+  "jursky-svet-znovuzrozeni": {
+    "tmdb": "movie/1234821"
+  },
+  "predator-nebezpecne-uzemi": {
+    "tmdb": "movie/1242898"
+  },
+  "roklina": {
+    "tmdb": "movie/950396"
+  },
+  "bugonia": {
+    "tmdb": "movie/701387"
+  },
+  "m3gan-2-0": {
+    "tmdb": "movie/1071585"
+  },
+  "bezici-muz-2025": {
+    "tmdb": "movie/798645"
+  },
+  "predator-zabijak-zabijaku": {
+    "tmdb": "movie/1376434"
+  },
+  "the-assessment": {
+    "tmdb": "movie/1317088"
+  },
+  "avatar-ohen-a-popel": {
+    "tmdb": "movie/83533"
+  },
+  "vzkriseni": {
+    "tmdb": "movie/878608"
+  },
+  "dlouhy-pochod": {
+    "tmdb": "movie/604079"
+  },
+  "spasitel": {
+    "tmdb": "movie/687163"
+  },
+  "backrooms": {
+    "tmdb": "movie/1083381"
+  },
+  "den-odhaleni": {
+    "tmdb": "movie/1275779"
+  },
+  "28-let-pote-chram-z-kosti": {
+    "tmdb": "movie/1272837"
+  },
+  "hope": {
+    "tmdb": "movie/1058424"
+  },
+  "duna-cast-treti": {
+    "tmdb": "movie/1170608"
+  },
+  "zlom-vaz-bav-se-neumri": {
+    "tmdb": "movie/1119449"
+  },
+  "na-skok-do-divociny": {
+    "tmdb": "movie/1327819"
+  },
+  "per-aspera-ad-astra": {
+    "tmdb": "movie/1359005"
+  },
+  "a-for-andromeda": {
+    "tmdb": "tv/11433"
+  },
+  "astro-boy": {
+    "tmdb": "tv/10826"
+  },
+  "the-tomorrow-people": {
+    "tmdb": "tv/1550"
+  },
+  "ufo-robot-grendizer": {
+    "tmdb": "tv/46252"
+  },
+  "children-of-the-stones": {
+    "tmdb": "tv/6226"
+  },
+  "sapphire-a-steel": {
+    "tmdb": "tv/2697"
+  },
+  "ulysses-31": {
+    "tmdb": "tv/4025"
+  },
+  "byl-jednou-jeden-vesmir": {
+    "tmdb": "tv/4727"
+  },
+  "the-tripods": {
+    "tmdb": "tv/38920"
+  },
+  "spartakus-and-the-sun-beneath-the-sea": {
+    "tmdb": "tv/12407"
+  },
+  "star-cops": {
+    "tmdb": "tv/238"
+  },
+  "space-precinct": {
+    "tmdb": "tv/3129"
+  },
+  "mobile-suit-gundam-wing": {
+    "tmdb": "tv/21730"
+  },
+  "serial-experiments-lain": {
+    "tmdb": "tv/1087"
+  },
+  "code-lyoko": {
+    "tmdb": "tv/4622"
+  },
+  "texhnolyze": {
+    "tmdb": "tv/8838"
+  },
+  "gantz": {
+    "tmdb": "tv/11279"
+  },
+  "pan-casu": {
+    "tmdb": "tv/57243"
+  },
+  "eureka-seven": {
+    "tmdb": "tv/889"
+  },
+  "code-geass-lelouch-of-the-rebellion": {
+    "tmdb": "tv/31724"
+  },
+  "life-on-mars": {
+    "tmdb": "tv/2973"
+  },
+  "hyperdrive": {
+    "tmdb": "tv/2538"
+  },
+  "pravek-utoci": {
+    "tmdb": "tv/10268"
+  },
+  "ijon-tichy-raumpilot": {
+    "tmdb": "tv/41066"
+  },
+  "den-noh-coil": {
+    "tmdb": "tv/13265"
+  },
+  "gurren-lagann": {
+    "tmdb": "tv/21729"
+  },
+  "darker-than-black": {
+    "tmdb": "tv/31718"
+  },
+  "kaiba": {
+    "tmdb": "tv/34747"
+  },
+  "le-visiteur-du-futur": {
+    "tmdb": "tv/60013"
+  },
+  "den-trifidu-2009": {
+    "tmdb": "tv/39796"
+  },
+  "znovuzrozeni-2012": {
+    "tmdb": "tv/46616"
+  },
+  "metal-hurlant-chronicles": {
+    "tmdb": "tv/45658"
+  },
+  "from-the-new-world": {
+    "tmdb": "tv/53052"
+  },
+  "utok-titanu": {
+    "tmdb": "tv/1429"
+  },
+  "parasyte-the-maxim": {
+    "tmdb": "tv/61459"
+  },
+  "cernobyl-zona-odcizeni": {
+    "tmdb": "tv/64542"
+  },
+  "knights-of-sidonia": {
+    "tmdb": "tv/60831"
+  },
+  "space-dandy": {
+    "tmdb": "tv/60874"
+  },
+  "trepalium": {
+    "tmdb": "tv/65529"
+  },
+  "signal-2016": {
+    "tmdb": "tv/64840"
+  },
+  "kosmo": {
+    "tmdb": "tv/68384"
+  },
+  "ultraman-orb": {
+    "tmdb": "tv/67904"
+  },
+  "transfers": {
+    "tmdb": "tv/75074"
+  },
+  "origin": {
+    "tmdb": "tv/82875"
+  },
+  "ad-vitam": {
+    "tmdb": "tv/81951"
+  },
+  "darling-in-the-franxx": {
+    "tmdb": "tv/76121"
+  },
+  "jsi-taky-clovek": {
+    "tmdb": "tv/72548"
+  },
+  "lepsi-nez-my": {
+    "tmdb": "tv/84380"
+  },
+  "zpritomneli": {
+    "tmdb": "tv/91520"
+  },
+  "valka-svetu-2019": {
+    "tmdb": "tv/86374"
+  },
+  "osm-dni": {
+    "tmdb": "tv/82807"
+  },
+  "valka-svetu-2019-serial": {
+    "tmdb": "tv/83981"
+  },
+  "k-jezeru": {
+    "tmdb": "tv/95202"
+  },
+  "ling-cage": {
+    "tmdb": "tv/91097"
+  },
+  "someday-or-one-day": {
+    "tmdb": "tv/95717"
+  },
+  "leila": {
+    "tmdb": "tv/89545"
+  },
+  "bariera": {
+    "tmdb": "tv/93522"
+  },
+  "moje-holo-laska": {
+    "tmdb": "tv/96160"
+  },
+  "swallowed-star": {
+    "tmdb": "tv/101172"
+  },
+  "akudama-drive": {
+    "tmdb": "tv/100436"
+  },
+  "jl50": {
+    "tmdb": "tv/108681"
+  },
+  "evropske-kmeny": {
+    "tmdb": "tv/93808"
+  },
+  "katla": {
+    "tmdb": "tv/104157"
+  },
+  "ufo-2021": {
+    "tmdb": "tv/108353"
+  },
+  "more-klidu": {
+    "tmdb": "tv/96777"
+  },
+  "doktor-mozek": {
+    "tmdb": "tv/119955"
+  },
+  "sisyfos-mytus": {
+    "tmdb": "tv/113622"
+  },
+  "happiness": {
+    "tmdb": "tv/135340"
+  },
+  "link-click": {
+    "tmdb": "tv/123542"
+  },
+  "paralely": {
+    "tmdb": "tv/118906"
+  },
+  "infiniti": {
+    "tmdb": "tv/128798"
+  },
+  "vsichni-jsme-mrtvi": {
+    "tmdb": "tv/99966"
+  },
+  "reset": {
+    "tmdb": "tv/155441"
+  },
+  "ropna-plosina": {
+    "tmdb": "tv/112581"
+  },
+  "tela": {
+    "tmdb": "tv/233629"
+  },
+  "the-swarm": {
+    "tmdb": "tv/211240"
+  },
+  "vortex": {
+    "tmdb": "tv/206344"
+  },
+  "divka-a-astronaut": {
+    "tmdb": "tv/217858"
+  },
+  "arkadie": {
+    "tmdb": "tv/208487"
+  },
+  "architekt": {
+    "tmdb": "tv/218865"
+  },
+  "three-body": {
+    "tmdb": "tv/204541"
+  },
+  "rytir-v-cernem": {
+    "tmdb": "tv/137040"
+  },
+  "na-uteku": {
+    "tmdb": "tv/126485"
+  },
+  "supergen": {
+    "tmdb": "tv/158141"
+  },
+  "signal-2024": {
+    "tmdb": "tv/241473"
+  },
+  "konstelace": {
+    "tmdb": "tv/197125"
+  },
+  "rodiny-jako-ta-nase": {
+    "tmdb": "tv/211624"
+  },
+  "dandadan": {
+    "tmdb": "tv/240411"
+  },
+  "parasyte-the-grey": {
+    "tmdb": "tv/208825"
+  },
+  "moje-zitrejsi-ja": {
+    "tmdb": "tv/271001"
+  },
+  "kaiju-no-8": {
+    "tmdb": "tv/207468"
+  },
+  "cassandra": {
+    "tmdb": "tv/248982"
+  },
+  "ochranci": {
+    "tmdb": "tv/223876"
+  },
+  "projekt-ufo": {
+    "tmdb": "tv/252591"
+  },
+  "dr-stone": {
+    "tmdb": "tv/86031"
+  },
+  "the-war-between-the-land-and-the-sea": {
+    "tmdb": "tv/259886"
+  },
+  "krotitele-duchu": {
+    "tmdb": "movie/620"
+  },
+  "krotitele-duchu-2": {
+    "tmdb": "movie/2978"
+  },
+  "krotitele-duchu-odkaz": {
+    "tmdb": "movie/425909"
+  },
+  "bill-a-ted": {
+    "tmdb": "movie/1648"
+  },
+  "bill-a-ted-2": {
+    "tmdb": "movie/1649"
+  },
+  "bill-a-ted-3": {
+    "tmdb": "movie/501979"
+  },
+  "podivna-veda": {
+    "tmdb": "movie/11814"
+  },
+  "krasna-mimozemstanka": {
+    "tmdb": "movie/12120"
+  },
+  "pozemstanky-jsou-lehce-k-mani": {
+    "tmdb": "movie/2210"
+  },
+  "sisouni-v-new-yorku": {
+    "tmdb": "movie/9612"
+  },
+  "muzi-v-cernem-2": {
+    "tmdb": "movie/608"
+  },
+  "muzi-v-cernem-globalni-hrozba": {
+    "tmdb": "movie/479455"
+  },
+  "klauni-zabijaci": {
+    "tmdb": "movie/16296"
+  },
+  "utok-rajcat-zabijaku": {
+    "tmdb": "movie/2182"
+  },
+  "amazonky-na-mesici": {
+    "tmdb": "movie/5709"
+  },
+  "flubber": {
+    "tmdb": "movie/9574"
+  },
+  "hele-vole-kde-mam-karu": {
+    "tmdb": "movie/8859"
+  },
+  "sousedska-hlidka": {
+    "tmdb": "movie/80035"
+  },
+  "kacer-howard": {
+    "tmdb": "movie/10658"
+  },
+  "seznamte-se-s-davem": {
+    "tmdb": "movie/11260"
+  },
+  "mystery-men": {
+    "tmdb": "movie/9824"
+  },
+  "klik": {
+    "tmdb": "movie/9339"
+  },
+  "konecne-doma": {
+    "tmdb": "movie/228161"
+  },
+  "muz-se-dvema-mozky": {
+    "tmdb": "movie/11591"
+  },
+  "fanousci": {
+    "tmdb": "movie/13532"
+  },
+  "kung-fury": {
+    "tmdb": "movie/251516"
+  },
+  "turbo-kid": {
+    "tmdb": "movie/310135"
+  },
+  "pixely": {
+    "tmdb": "movie/257344"
+  },
+  "ledovi-pirati": {
+    "tmdb": "movie/10179"
+  },
+  "milacku-zvetsil-jsem-nase-dite": {
+    "tmdb": "movie/11158"
+  },
+  "jako-vejce-vejci": {
+    "tmdb": "movie/9304"
+  },
+  "zamilovany-profesor": {
+    "tmdb": "movie/9327"
+  },
+  "vsechno-co-chces": {
+    "tmdb": "movie/86828"
+  },
+  "agent-bila-krvinka": {
+    "tmdb": "movie/12610"
+  },
+  "utek-z-planety-zeme": {
+    "tmdb": "movie/68179"
+  },
+  "muppets-z-vesmiru": {
+    "tmdb": "movie/10208"
+  },
+  "avenue-5": {
+    "tmdb": "tv/90811"
+  },
+  "final-space": {
+    "tmdb": "tv/74387"
+  },
+  "vetrelec-ze-spitalu": {
+    "tmdb": "tv/96580"
+  },
+  "people-of-earth": {
+    "tmdb": "tv/67831"
+  },
+  "jednotky-vesmirneho-nasazeni": {
+    "tmdb": "tv/85922"
+  },
+  "solarni-protipoly": {
+    "tmdb": "tv/97645"
+  },
+  "vecnost": {
+    "tmdb": "tv/86248"
+  },
+  "navsteva-z-budoucnosti": {
+    "tmdb": "tv/73157"
+  },
+  "invader-zim": {
+    "tmdb": "tv/3793"
+  },
+  "quark": {
+    "tmdb": "tv/1521"
+  },
+  "kacer-dodgers": {
+    "tmdb": "tv/216"
   }
 }

@@ -14,6 +14,12 @@ import { vlna3Fransizy } from './vlna3-fransizy';
 import { vlna3Serialy } from './vlna3-serialy';
 import { vlna4EvropaSerialy } from './vlna4-evropa-serialy';
 import { vlna4EvropaFilmy } from './vlna4-evropa-filmy';
+import { vlna5FilmyKlasika } from './vlna5-filmy-klasika';
+import { vlna5Filmy8090 } from './vlna5-filmy-80-90';
+import { vlna5Filmy2000 } from './vlna5-filmy-2000';
+import { vlna5FilmyNove } from './vlna5-filmy-nove';
+import { vlna5Serialy } from './vlna5-serialy';
+import { vlna6Komedie } from './vlna6-komedie';
 import { subzanry, subzanrBySlug } from './subzanry';
 import { fransizy, fransizaBySlug } from './fransizy';
 import type { Nalada, Titul, Typ } from './types';
@@ -38,6 +44,12 @@ export const tituly: Titul[] = [
   ...vlna3Serialy,
   ...vlna4EvropaSerialy,
   ...vlna4EvropaFilmy,
+  ...vlna5FilmyKlasika,
+  ...vlna5Filmy8090,
+  ...vlna5Filmy2000,
+  ...vlna5FilmyNove,
+  ...vlna5Serialy,
+  ...vlna6Komedie,
 ].sort(
   (a, b) => a.rok - b.rok || a.nazev.localeCompare(b.nazev, 'cs'),
 );
@@ -80,6 +92,27 @@ export const ery: Era[] = [
 export const eraTitulu = (t: Titul) => ery.find((e) => t.rok >= e.od && t.rok <= e.do)!;
 
 export const jeCeskoslovensky = (t: Titul) => /Českosloven|Česk|Slovensk/.test(t.zeme);
+
+/** Odkud titul pochází; koprodukce patří do více krajů. */
+export const kraje = {
+  evropa: 'Evropa',
+  asie: 'Asie',
+  amerika: 'Amerika',
+  ostatni: 'Austrálie a ostatní',
+} as const;
+export type Kraj = keyof typeof kraje;
+
+export function krajeTitulu(t: Titul): Kraj[] {
+  const k: Kraj[] = [];
+  if (/USA|Kanada|Mexiko|Argentina|Brazílie|Kuba/.test(t.zeme)) k.push('amerika');
+  if (/Japonsko|Korea|Čína|Hongkong|Tchaj-wan|Indie|Thajsko|arabské/.test(t.zeme)) k.push('asie');
+  if (
+    /Francie|Dánsko|SSSR|Rusko|Německo|Británie|Česk|Itálie|Španělsko|Polsko|Maďarsko|Lucembursko|Švýcarsko|Belgie|Švédsko|Finsko|Rakousko|Rumunsko|Irsko|Norsko|Portugalsko|Island|Litva|Řecko|Nizozemsko|Slovensko/.test(t.zeme)
+  )
+    k.push('evropa');
+  if (!k.length || /Austrálie|Zéland|JAR|Jihoafrická/.test(t.zeme)) k.push('ostatni');
+  return k;
+}
 
 export const rokyTitulu = (t: Titul) => {
   if (t.rokDo === undefined) return String(t.rok);

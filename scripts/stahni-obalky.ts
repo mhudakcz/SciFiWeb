@@ -1,14 +1,17 @@
 /**
  * Dohledá obálky knih v Open Library (https://openlibrary.org/developers/api, bez klíče)
- * a uloží ID obálek do src/data/knihy/obalky.json. Obrázky se nestahují, web je načítá
- * přímo z Covers API (https://covers.openlibrary.org/b/id/<id>-M.jpg).
+ * a uloží ID obálek do src/data/knihy/obalky.json. Kde ji Open Library nemá, zkusí článek
+ * na Wikipedii (mapa WIKI níže). Obrázky pak zmenší do public/obalky/<slug>.webp,
+ * aby web nečekal na pomalý server Open Library.
  *
  *   npm run obalky            – dohledá jen knihy, které v obalky.json ještě nejsou
  *   npm run obalky -- --znovu – zkusí znovu i knihy, u kterých se obálka nenašla
  */
-import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import sharp from 'sharp';
 import type { Davka } from '../src/data/knihy/types';
 
 const DIR = join(import.meta.dirname, '../src/data/knihy');
@@ -16,7 +19,7 @@ const SOUBOR = join(DIR, 'obalky.json');
 const znovu = process.argv.includes('--znovu');
 const UA = 'SciFiWeb/1.0 (fan site; static build script)';
 
-type Zaznam = { id: number; dilo?: string } | null;
+type Zaznam = { id?: number; dilo?: string; /** Obrázek a článek na Wikipedii. */ wiki?: string; zdroj?: string } | null;
 const obalky: Record<string, Zaznam> = JSON.parse(await readFile(SOUBOR, 'utf8').catch(() => '{}'));
 
 const soubory = (await readdir(DIR)).filter((f) => /^davka-.*\.ts$/.test(f)).sort();
@@ -55,7 +58,7 @@ let nove = 0;
 let nic = 0;
 for (const { k, autor } of knihy) {
   if (VYNECHAT.has(k.slug)) {
-    obalky[k.slug] = null;
+    if (!obalky[k.slug]?.wiki) obalky[k.slug] = null;
     continue;
   }
   if (k.slug in obalky && (obalky[k.slug] || !znovu)) continue;
@@ -127,7 +130,71 @@ for (const { k, autor } of knihy) {
   await pauza(400);
 }
 
+// ——— Záloha: hlavní obrázek článku o knize na Wikipedii (ručně ověřené články) ———
+const WIKI: Record<string, string> = {
+  'hodina-byka': "en:The Bull's Hour",
+  'pohadky-robotu': 'en:Fables for Robots',
+  'vec-makropulos': 'en:The Makropulos Affair',
+  'il-grande-ritratto': 'en:Larger than Life (novel)',
+  'kulovy-blesk': 'en:Ball Lightning (novel)',
+  'maddaddam': 'en:MaddAddam',
+  'binti': 'en:Binti (novella)',
+  'planeta-opic-kniha': 'en:Planet of the Apes (novel)',
+  'legenda-o-galaktickych-hrdinech': 'en:Legend of the Galactic Heroes',
+  'ctvrta-doba-ledova': 'en:Inter Ice Age 4',
+  'modre-sadlo': 'en:Blue Lard',
+  'hotel-u-mrtveho-horolezce': "en:Dead Mountaineer's Hotel",
+  'pariz-ve-dvacatem-stoleti': 'en:Paris in the Twentieth Century',
+  'divka-ktera-skocila-pres-cas': 'en:The Girl Who Leapt Through Time',
+};
+async function trpelive(url: string) {
+  for (let pokus = 1; ; pokus++) {
+    const r = await fetch(url, { headers: { 'User-Agent': UA } });
+    if (r.ok || pokus === 6) return r;
+    await pauza(5000 * pokus);
+  }
+}
+for (const [slug, odkaz] of Object.entries(WIKI)) {
+  if (obalky[slug]) continue;
+  const [jazyk, ...zbytek] = odkaz.split(':');
+  const titul = zbytek.join(':');
+  const u = new URL(`https://${jazyk}.wikipedia.org/w/api.php`);
+  for (const [a, b] of Object.entries({ action: 'query', format: 'json', formatversion: '2', redirects: '1', prop: 'pageimages', piprop: 'original', pilicense: 'any', titles: titul })) u.searchParams.set(a, b);
+  const r = await trpelive(u.href);
+  const strana = r.ok ? ((await r.json()) as any).query?.pages?.[0] : null;
+  if (strana?.original) {
+    obalky[slug] = { wiki: strana.original.source.split('?')[0], zdroj: `https://${jazyk}.wikipedia.org/wiki/${encodeURIComponent(strana.title.replace(/ /g, '_'))}` };
+    nove++;
+  }
+  console.log(`${obalky[slug] ? '✓' : '✗'} ${slug}  ←  Wikipedie: ${titul}`);
+  await pauza(3000);
+}
+
 // Seřadit klíče a uložit
 const serazene = Object.fromEntries(Object.keys(obalky).sort().map((s) => [s, obalky[s]]));
 await writeFile(SOUBOR, JSON.stringify(serazene, null, 2) + '\n');
 console.log(`Hotovo: ${nove} nových obálek, ${nic} nenalezeno, celkem ${Object.values(obalky).filter(Boolean).length}/${knihy.length}.`);
+
+// ——— Stažení a zmenšení ———
+const VYSTUP = join(import.meta.dirname, '../public/obalky');
+await mkdir(VYSTUP, { recursive: true });
+const fronty = [
+  Object.entries(obalky).filter(([, o]) => o?.wiki), // Wikimedia: po jedné, s pauzou
+  Object.entries(obalky).filter(([, o]) => o && !o.wiki),
+];
+async function stahuj(fronta: [string, Zaznam][], odstup: number) {
+  for (let x = fronta.shift(); x; x = fronta.shift()) {
+    const [slug, o] = x;
+    const cil = join(VYSTUP, `${slug}.webp`);
+    if (!o || existsSync(cil)) continue;
+    try {
+      const r = await trpelive(o.wiki ?? `https://covers.openlibrary.org/b/id/${o.id}-L.jpg`);
+      if (!r.ok) throw new Error(`obrázek ${r.status}`);
+      await sharp(Buffer.from(await r.arrayBuffer())).resize({ width: 400, withoutEnlargement: true }).webp({ quality: 78 }).toFile(cil);
+    } catch (e) {
+      console.log(`! ${slug}: ${(e as Error).message}`);
+    }
+    await pauza(odstup);
+  }
+}
+await Promise.all([stahuj(fronty[0], 2000), ...Array.from({ length: 6 }, () => stahuj(fronty[1], 100))]);

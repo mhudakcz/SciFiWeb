@@ -1,7 +1,8 @@
 ---
 import Poster from './Poster.astro';
-import { dekada, eraTitulu, jeCeskoslovensky, jeSerial, rokyTitulu, subzanrBySlug, typTitulu } from '../data';
+import { dekada, eraTitulu, jeCeskoslovensky, jeSerial, krajeTitulu, rokyTitulu, subzanrBySlug, typTitulu } from '../data';
 import { pruvodci } from '../data/epizody';
+import { cislo, hodnoceni, stupen, vazene } from '../data/hodnoceni';
 import type { Titul } from '../data';
 
 interface Props {
@@ -9,6 +10,7 @@ interface Props {
 }
 
 const { titul } = Astro.props;
+const hodn = hodnoceni(titul.slug);
 ---
 
 <a
@@ -19,13 +21,20 @@ const { titul } = Astro.props;
   data-druh={jeSerial(titul) ? 'serial' : 'film'}
   data-sub={titul.subzanry.join(' ')}
   data-dekada={dekada(titul)}
+  data-kraj={krajeTitulu(titul).join(' ')}
   data-era={eraTitulu(titul).slug}
   data-pismeno={titul.nazev.charAt(0).toUpperCase()}
+  data-h={hodn?.h ?? 0}
+  data-v={vazene(titul.slug).toFixed(2)}
+  data-rok={titul.rok}
   data-must={titul.mustSee ? '1' : ''}
   data-deti={titul.deti ? '1' : ''}
   data-cz={jeCeskoslovensky(titul) ? '1' : ''}
 >
-  <Poster titul={titul} />
+  <div class="obr">
+    <Poster titul={titul} />
+    {hodn && <span class:list={['hodn', stupen(hodn.h)]} title={`Hodnocení diváků TMDB: ${cislo(hodn.h)} z 10`}>{cislo(hodn.h)}</span>}
+  </div>
   <div class="meta">
     <h3>{titul.nazev}</h3>
     <p>
@@ -55,6 +64,37 @@ const { titul } = Astro.props;
     box-shadow:
       0 0 0 1px hsl(var(--h) 100% 70% / 0.6) inset,
       0 18px 40px -12px hsl(var(--h) 100% 50% / 0.8);
+  }
+
+  .obr {
+    position: relative;
+  }
+
+  .hodn {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    z-index: 4;
+    padding: 2px 8px;
+    border-radius: 7px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 600;
+    background: rgba(5, 6, 17, 0.86);
+    border: 1px solid currentColor;
+    color: var(--muted);
+  }
+
+  .hodn.top {
+    color: #7dffa0;
+  }
+
+  .hodn.dobre {
+    color: var(--amber);
+  }
+
+  .hodn.slabe {
+    color: #ff8f8f;
   }
 
   h3 {

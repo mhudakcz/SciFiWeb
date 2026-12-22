@@ -28,7 +28,7 @@ const era = eraKnihy(kniha);
 const filmy = adaptaceKnihy(kniha);
 const odAutora = knihyAutora(autor.slug).filter((k) => k.slug !== kniha.slug);
 const podobne = podobneKnihy(kniha, 8);
-const foto = obalka(kniha, 'L');
+const foto = obalka(kniha);
 const zivot = autor.narozen ? `${autor.narozen}–${autor.zemrel ?? ''}` : '';
 ---
 
@@ -49,7 +49,7 @@ const zivot = autor.narozen ? `${autor.narozen}–${autor.zemrel ?? ''}` : '';
         {
           foto && (
             <p class="ol">
-              Obálka: <a href={foto.zdroj} rel="noopener">Open Library</a>
+              Obálka: <a href={foto.zdroj} rel="noopener">{foto.zdrojNazev}</a>
             </p>
           )
         }

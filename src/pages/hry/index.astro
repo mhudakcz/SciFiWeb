@@ -1,0 +1,254 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import HraCard from '../../components/HraCard.astro';
+import { subzanry } from '../../data';
+import { eraHry, eryHer, hry, zanryHer } from '../../data/hry';
+
+const pocet = (fn: (h: (typeof hry)[number]) => boolean) => hry.filter(fn).length;
+---
+
+<Layout title="Hry" description={`${hry.length} sci-fi počítačových her od osmibitů po současnost: Half-Life, Fallout, Mass Effect, Deus Ex i zapomenuté klasiky.`}>
+  <div class="wrap page-head">
+    <p class="hud magenta">🎮 Vložte disketu</p>
+    <h1>Hry</h1>
+    <p>
+      {hry.length} sci-fi počítačových her od dob Commodoru 64 po dnešek. Kyberpunkové detektivky, vesmírné bitvy, mimozemské invaze i laboratoře, ze kterých se špatně utíká.
+    </p>
+  </div>
+
+  <div class="wrap">
+    <div class="ery">
+      {
+        eryHer.map((e) => (
+          <button class="era panel" data-era-btn={e.slug} aria-pressed="false">
+            <span class="hud">{e.roky} · {pocet((h) => eraHry(h).slug === e.slug)}</span>
+            <b>{e.nazev}</b>
+            <small>{e.popis}</small>
+          </button>
+        ))
+      }
+    </div>
+
+    <div class="filters panel">
+      <div class="row">
+        <input id="f-q" type="search" placeholder="🔍 Hledat hru nebo studio…" aria-label="Hledat" />
+        <select id="f-zanr" aria-label="Herní žánr">
+          <option value="">Všechny žánry</option>
+          {zanryHer.map((z) => <option value={z}>{z} ({pocet((h) => h.zanr === z)})</option>)}
+        </select>
+        <select id="f-sub" aria-label="Subžánr">
+          <option value="">Všechny subžánry sci-fi</option>
+          {
+            subzanry
+              .filter((s) => pocet((h) => h.subzanry.includes(s.slug)))
+              .map((s) => (
+                <option value={s.slug}>
+                  {s.nazev} ({pocet((h) => h.subzanry.includes(s.slug))})
+                </option>
+              ))
+          }
+        </select>
+        <select id="f-razeni" aria-label="Řazení">
+          <option value="rok">Řadit: od nejstarších</option>
+          <option value="nove">Řadit: od nejnovějších</option>
+          <option value="az">Řadit: A–Z</option>
+        </select>
+      </div>
+      <div class="chips">
+        <button class="chip" id="f-must" aria-pressed="false">⭐ Musíte si zahrát</button>
+      </div>
+    </div>
+
+    <p class="count"><span id="count">{hry.length}</span> her</p>
+    <div class="grid" id="grid">{hry.map((h) => <HraCard hra={h} />)}</div>
+    <p id="empty" class="empty" hidden>👾 Game over. Zkuste uvolnit filtry.</p>
+
+    <p class="zdroj muted">Texty, obaly a snímky: sesterský web <a href="https://retroweb.eu/" rel="noopener">RetroWeb</a>, průvodce světem retro hraní. Obaly a snímky patří vlastníkům her.</p>
+  </div>
+</Layout>
+
+<script>
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const grid = $('grid');
+  const karty = [...grid.querySelectorAll<HTMLElement>('.card')];
+  const q = $<HTMLInputElement>('f-q');
+  const zanr = $<HTMLSelectElement>('f-zanr');
+  const sub = $<HTMLSelectElement>('f-sub');
+  const razeni = $<HTMLSelectElement>('f-razeni');
+  const must = $<HTMLButtonElement>('f-must');
+  const ery = [...document.querySelectorAll<HTMLButtonElement>('[data-era-btn]')];
+  const norm = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+  const params = new URLSearchParams(location.search);
+  let era = params.get('era') ?? '';
+  if (params.get('sub')) sub.value = params.get('sub')!;
+  if (params.get('zanr')) zanr.value = params.get('zanr')!;
+  if (params.get('razeni')) razeni.value = params.get('razeni')!;
+  must.setAttribute('aria-pressed', String(params.get('must') === '1'));
+
+  const poradi: Record<string, (a: HTMLElement, b: HTMLElement) => number> = {
+    rok: (a, b) => Number(a.dataset.rok) - Number(b.dataset.rok),
+    nove: (a, b) => Number(b.dataset.rok) - Number(a.dataset.rok),
+    az: (a, b) => a.dataset.nazev!.localeCompare(b.dataset.nazev!, 'cs'),
+  };
+
+  function apply() {
+    const v = norm(q.value.trim());
+    const jenMust = must.getAttribute('aria-pressed') === 'true';
+    ery.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.eraBtn === era)));
+    grid.append(...karty.sort(poradi[razeni.value]));
+    let n = 0;
+    for (const k of karty) {
+      const d = k.dataset;
+      const ok =
+        (!v || norm(d.nazev!).includes(v)) &&
+        (!era || d.era === era) &&
+        (!zanr.value || d.zanr === zanr.value) &&
+        (!sub.value || d.sub!.split(' ').includes(sub.value)) &&
+        (!jenMust || d.must === '1');
+      k.hidden = !ok;
+      if (ok) n++;
+    }
+    $('count').textContent = String(n);
+    $('empty').hidden = n > 0;
+
+    const u = new URLSearchParams();
+    if (era) u.set('era', era);
+    if (zanr.value) u.set('zanr', zanr.value);
+    if (sub.value) u.set('sub', sub.value);
+    if (razeni.value !== 'rok') u.set('razeni', razeni.value);
+    if (jenMust) u.set('must', '1');
+    history.replaceState(null, '', u.size ? `?${u}` : location.pathname);
+  }
+
+  [q, zanr, sub, razeni].forEach((el) => el.addEventListener('input', apply));
+  must.addEventListener('click', () => {
+    must.setAttribute('aria-pressed', String(must.getAttribute('aria-pressed') !== 'true'));
+    apply();
+  });
+  ery.forEach((b) =>
+    b.addEventListener('click', () => {
+      era = era === b.dataset.eraBtn ? '' : b.dataset.eraBtn!;
+      apply();
+    }),
+  );
+  apply();
+</script>
+
+<style>
+  .ery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .era {
+    display: grid;
+    align-content: start;
+    gap: 4px;
+    padding: 16px;
+    text-align: left;
+    color: var(--text);
+    font: inherit;
+    cursor: pointer;
+    transition:
+      border-color 0.2s,
+      transform 0.2s;
+  }
+
+  .era:hover {
+    border-color: var(--cyan);
+    transform: translateY(-2px);
+  }
+
+  .era[aria-pressed='true'] {
+    border-color: var(--magenta);
+    box-shadow: var(--glow-magenta);
+  }
+
+  .era b {
+    font-size: 17px;
+    line-height: 1.2;
+  }
+
+  .era small {
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  .filters {
+    padding: 16px;
+    display: grid;
+    gap: 14px;
+  }
+
+  .row {
+    display: grid;
+    grid-template-columns: 2fr repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  input,
+  select {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--line-strong);
+    background: rgba(0, 0, 0, 0.35);
+    color: var(--text);
+    font: inherit;
+    font-size: 14px;
+  }
+
+  select option {
+    background: var(--panel-solid);
+  }
+
+  input:focus,
+  select:focus {
+    outline: none;
+    border-color: var(--cyan);
+  }
+
+  .count {
+    margin: 22px 0 16px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  .count span {
+    font-family: var(--font-hud);
+    color: var(--cyan);
+  }
+
+  .empty {
+    padding: 60px 0;
+    text-align: center;
+    color: var(--muted);
+    font-size: 18px;
+  }
+
+  .grid :global(.card[hidden]) {
+    display: none;
+  }
+
+  .zdroj {
+    margin-top: 32px;
+    font-size: 13px;
+  }
+
+  .zdroj a {
+    color: var(--cyan);
+  }
+
+  @media (max-width: 900px) {
+    .row {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .row input {
+      grid-column: 1 / -1;
+    }
+  }
+</style>

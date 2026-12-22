@@ -2,6 +2,7 @@ import { subzanrBySlug, titulBySlug } from '../index';
 import type { Titul } from '../types';
 import type { DavkaKomiksu, Forma, Komiks, Tvurce } from './types';
 import obalkyJson from './obalky.json';
+import ukazkyJson from './ukazky.json';
 
 export type * from './types';
 
@@ -122,6 +123,15 @@ export function obalkaKomiksu(k: Komiks) {
   const o = obalky[k.slug];
   return o ? { src: o.soubor, zdroj: o.zdroj } : null;
 }
+
+// ——— Ukázky (scripts/stahni-ukazky-komiksu.ts) ———
+export interface Ukazka {
+  soubor: string;
+  popis: string;
+  zdroj: string;
+  ol?: number;
+}
+export const ukazkyKomiksu = (k: Komiks): Ukazka[] => (ukazkyJson as Record<string, Ukazka[]>)[k.slug] ?? [];
 
 /** Podobné komiksy: stejný subžánr, bonus za stejnou scénu a tvůrce. */
 export function podobneKomiksy(k: Komiks, kolik = 6) {

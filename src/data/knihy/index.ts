@@ -151,22 +151,26 @@ export const adaptaceKnihy = (k: Kniha): Titul[] => (k.adaptace ?? []).map((s) =
 /** Knižní předlohy filmu či seriálu. */
 export const predlohyTitulu = (slug: string): Kniha[] => knihy.filter((k) => k.adaptace?.includes(slug));
 
-// ——— Obálky z Open Library (scripts/stahni-obalky.ts) ———
+// ——— Obálky (scripts/stahni-obalky.ts), uložené v public/obalky/ ———
 export interface Obalka {
   /** ID obálky v Open Library Covers API. */
-  id: number;
+  id?: number;
   /** Klíč díla v Open Library (/works/OL…W) pro odkaz na zdroj. */
   dilo?: string;
+  /** Obrázek z Wikipedie a článek, ze kterého pochází. */
+  wiki?: string;
+  zdroj?: string;
 }
 
 const obalky = obalkyJson as Record<string, Obalka | null>;
 
-export function obalka(k: Kniha, velikost: 'S' | 'M' | 'L' = 'M') {
+export function obalka(k: Kniha) {
   const o = obalky[k.slug];
   if (!o) return null;
   return {
-    src: `https://covers.openlibrary.org/b/id/${o.id}-${velikost}.jpg`,
-    zdroj: o.dilo ? `https://openlibrary.org${o.dilo}` : 'https://openlibrary.org/',
+    src: `/obalky/${k.slug}.webp`,
+    zdroj: o.zdroj ?? (o.dilo ? `https://openlibrary.org${o.dilo}` : 'https://openlibrary.org/'),
+    zdrojNazev: o.wiki ? 'Wikipedie' : 'Open Library',
   };
 }
 

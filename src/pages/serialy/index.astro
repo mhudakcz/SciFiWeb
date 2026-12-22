@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import TitleCard from '../../components/TitleCard.astro';
 import Poster from '../../components/Poster.astro';
-import { jeSerial, tituly } from '../../data';
+import { jeSerial, krajeTitulu, tituly } from '../../data';
 import { pocetEpizod, pruvodci } from '../../data/epizody';
 
 const serialy = tituly.filter(jeSerial);
@@ -52,6 +52,10 @@ const skupiny = [
           </a>
         ))
       }
+      <a class="chip" href="/tituly/?druh=serial&kraj=evropa">🇪🇺 Evropské <span class="n">{serialy.filter((t) => krajeTitulu(t).includes('evropa')).length}</span></a>
+      <a class="chip" href="/tituly/?druh=serial&kraj=asie">🌏 Asijské <span class="n">{serialy.filter((t) => krajeTitulu(t).includes('asie')).length}</span></a>
+      <a class="chip" href="/tituly/?druh=serial&sub=komedie">😂 Komedie</a>
+      <a class="chip" href="/tituly/?druh=serial&razeni=hodnoceni">📈 Podle hodnocení</a>
       <a class="chip" href="/tituly/?druh=serial">🔍 Filtrovat seriály</a>
     </nav>
   </div>

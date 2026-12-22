@@ -3,6 +3,9 @@ import Layout from '../layouts/Layout.astro';
 import Poster from '../components/Poster.astro';
 import TitleCard from '../components/TitleCard.astro';
 import { eraTitulu, ery, fransizy, jeCeskoslovensky, jeSerial, subzanry, tituly } from '../data';
+import { nejlepsi, vazene } from '../data/hodnoceni';
+import { hry } from '../data/hry';
+import HraCard from '../components/HraCard.astro';
 import { pocetEpizod, pruvodci } from '../data/epizody';
 
 const filmy = tituly.filter((t) => !jeSerial(t));
@@ -10,6 +13,8 @@ const serialy = tituly.filter(jeSerial);
 const mustSee = filmy.filter((t) => t.mustSee);
 const mustSeeSerialy = serialy.filter((t) => t.mustSee);
 const sPruvodcem = serialy.filter((t) => pruvodci[t.slug]);
+const novinky = nejlepsi((t) => t.rok >= new Date().getFullYear() - 1, 14);
+const hryVyber = hry.filter((h) => h.mustPlay).sort((a, b) => b.rok - a.rok);
 const ceske = tituly.filter(jeCeskoslovensky);
 const detske = tituly.filter((t) => t.deti);
 const kolaz = ['star-wars-nova-nadeje', 'blade-runner', 'ikarie-xb-1', 'vetrelec', 'matrix', 'duna', 'akira', 'navstevnici', 'interstellar', 'cerveny-trpaslik', 'wall-e', 'prichozi'].map(
@@ -79,6 +84,18 @@ const kolaz = ['star-wars-nova-nadeje', 'blade-runner', 'ikarie-xb-1', 'vetrelec
     <div class="rail">{mustSee.map((t) => <TitleCard titul={t} />)}</div>
   </section>
 
+  <section class="section wrap">
+    <div class="section-head">
+      <div>
+        <p class="hud">📈 Podle diváků</p>
+        <h2>Novinky, které stojí za to</h2>
+        <p>Nejlépe hodnocené filmy a seriály posledních dvou let.</p>
+      </div>
+      <a class="more" href="/hodnoceni/">Všechny žebříčky →</a>
+    </div>
+    <div class="rail">{novinky.map((t) => <TitleCard titul={t} />)}</div>
+  </section>
+
   <section class="section wrap serialy-blok">
     <div class="section-head">
       <div>
@@ -125,6 +142,8 @@ const kolaz = ['star-wars-nova-nadeje', 'blade-runner', 'ikarie-xb-1', 'vetrelec
   {
     ery.map((e) => {
       const list = filmy.filter((t) => eraTitulu(t).slug === e.slug);
+      // Na úvodu jen to nejlepší z každé éry, zbytek je na stránce Filmy
+      const vyber = [...list].sort((a, b) => vazene(b.slug) - vazene(a.slug)).slice(0, 20).sort((a, b) => a.rok - b.rok);
       return (
         <section class="section wrap" id={`era-${e.slug}`}>
           <div class="section-head">
@@ -134,11 +153,11 @@ const kolaz = ['star-wars-nova-nadeje', 'blade-runner', 'ikarie-xb-1', 'vetrelec
               <p>{e.popis}</p>
             </div>
             <a class="more" href={`/filmy/#${e.slug}`}>
-              {list.length} filmů →
+              Všech {list.length} filmů →
             </a>
           </div>
           <div class="rail">
-            {list.map((t) => (
+            {vyber.map((t) => (
               <TitleCard titul={t} />
             ))}
           </div>
@@ -146,6 +165,18 @@ const kolaz = ['star-wars-nova-nadeje', 'blade-runner', 'ikarie-xb-1', 'vetrelec
       );
     })
   }
+
+  <section class="section wrap">
+    <div class="section-head">
+      <div>
+        <p class="hud magenta">🎮 S klávesnicí v ruce</p>
+        <h2>Sci-fi hry</h2>
+        <p>{hry.length} počítačových her od osmibitů po dnešek.</p>
+      </div>
+      <a class="more" href="/hry/">Všechny hry →</a>
+    </div>
+    <div class="rail">{hryVyber.map((h) => <HraCard hra={h} />)}</div>
+  </section>
 
   <section class="section wrap">
     <div class="section-head">

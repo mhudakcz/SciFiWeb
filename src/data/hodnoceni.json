@@ -1,0 +1,5519 @@
+{
+ "datum": "2026-12-22",
+ "tituly": {
+  "1": {
+   "tmdb": "movie/49568",
+   "h": 6.2,
+   "n": 123,
+   "p": 0.4
+  },
+  "1899": {
+   "tmdb": "tv/90669",
+   "h": 7.4,
+   "n": 1665,
+   "p": 8.1
+  },
+  "1983": {
+   "tmdb": "tv/82798",
+   "h": 6.5,
+   "n": 76,
+   "p": 5
+  },
+  "1984": {
+   "tmdb": "movie/9314",
+   "h": 6.8,
+   "n": 1778,
+   "p": 4.9
+  },
+  "2012": {
+   "tmdb": "movie/14161",
+   "h": 5.9,
+   "n": 13280,
+   "p": 12.4
+  },
+  "2046": {
+   "tmdb": "movie/844",
+   "h": 7.4,
+   "n": 1216,
+   "p": 4.8
+  },
+  "12-opic": {
+   "tmdb": "movie/63",
+   "h": 7.6,
+   "n": 9681,
+   "p": 11.1
+  },
+  "12-opic-serial": {
+   "tmdb": "tv/60948",
+   "h": 7.4,
+   "n": 1263,
+   "p": 24.8
+  },
+  "1984-1956": {
+   "tmdb": "movie/1984",
+   "h": 6.5,
+   "n": 155,
+   "p": 1.4
+  },
+  "20-000-mil-pod-morem": {
+   "tmdb": "movie/173",
+   "h": 7.1,
+   "n": 1062,
+   "p": 3.7
+  },
+  "20-million-miles-to-earth": {
+   "tmdb": "movie/15096",
+   "h": 6.3,
+   "n": 184,
+   "p": 1.6
+  },
+  "2001-vesmirna-odysea": {
+   "tmdb": "movie/62",
+   "h": 8,
+   "n": 13311,
+   "p": 24.5
+  },
+  "2010-druha-vesmirna-odysea": {
+   "tmdb": "movie/4437",
+   "h": 6.7,
+   "n": 1158,
+   "p": 4.4
+  },
+  "28-dni-pote": {
+   "tmdb": "movie/170",
+   "h": 7.2,
+   "n": 9225,
+   "p": 12.8
+  },
+  "28-let-pote": {
+   "tmdb": "movie/1100988",
+   "h": 6.6,
+   "n": 3262,
+   "p": 12.1
+  },
+  "28-let-pote-chram-z-kosti": {
+   "tmdb": "movie/1272837",
+   "h": 7.1,
+   "n": 2036,
+   "p": 12.2
+  },
+  "28-tydnu-pote": {
+   "tmdb": "movie/1562",
+   "h": 6.6,
+   "n": 6096,
+   "p": 8.6
+  },
+  "451-stupnu-fahrenheita": {
+   "tmdb": "movie/1714",
+   "h": 7.1,
+   "n": 1133,
+   "p": 3
+  },
+  "7-zivotu": {
+   "tmdb": "movie/406990",
+   "h": 7.1,
+   "n": 6691,
+   "p": 6.4
+  },
+  "a-for-andromeda": {
+   "tmdb": "tv/11433",
+   "h": 5.5,
+   "n": 4,
+   "p": 2.6
+  },
+  "a-i-umela-inteligence": {
+   "tmdb": "movie/644",
+   "h": 7.1,
+   "n": 7079,
+   "p": 13.2
+  },
+  "absurdistan": {
+   "tmdb": "movie/7512",
+   "h": 6.4,
+   "n": 4041,
+   "p": 9.6
+  },
+  "accion-mutante": {
+   "tmdb": "movie/25466",
+   "h": 6.3,
+   "n": 210,
+   "p": 1.1
+  },
+  "ad-astra": {
+   "tmdb": "movie/419704",
+   "h": 6.2,
+   "n": 7630,
+   "p": 4.2
+  },
+  "ad-vitam": {
+   "tmdb": "tv/81951",
+   "h": 6.1,
+   "n": 63,
+   "p": 2.6
+  },
+  "adela-jeste-nevecerela": {
+   "tmdb": "movie/20087",
+   "h": 7.7,
+   "n": 68,
+   "p": 0.6
+  },
+  "aelita": {
+   "tmdb": "movie/2973",
+   "h": 5.9,
+   "n": 87,
+   "p": 0.9
+  },
+  "agent-bila-krvinka": {
+   "tmdb": "movie/12610",
+   "h": 6.5,
+   "n": 1137,
+   "p": 5.2
+  },
+  "ahsoka": {
+   "tmdb": "tv/114461",
+   "h": 7.4,
+   "n": 1397,
+   "p": 17.9
+  },
+  "akce-bororo": {
+   "tmdb": "movie/47323",
+   "h": 6.3,
+   "n": 7,
+   "p": 0.3
+  },
+  "akira": {
+   "tmdb": "movie/149",
+   "h": 7.9,
+   "n": 5208,
+   "p": 13.3
+  },
+  "akolytka": {
+   "tmdb": "tv/114479",
+   "h": 5.3,
+   "n": 969,
+   "p": 18
+  },
+  "akta-x": {
+   "tmdb": "tv/4087",
+   "h": 8.4,
+   "n": 3842,
+   "p": 96.9
+  },
+  "akta-x-film": {
+   "tmdb": "movie/846",
+   "h": 6.9,
+   "n": 1969,
+   "p": 3.7
+  },
+  "akudama-drive": {
+   "tmdb": "tv/100436",
+   "h": 7.5,
+   "n": 193,
+   "p": 12.2
+  },
+  "akumulator-1": {
+   "tmdb": "movie/16977",
+   "h": 7,
+   "n": 45,
+   "p": 0.4
+  },
+  "alf": {
+   "tmdb": "tv/4658",
+   "h": 7.6,
+   "n": 1299,
+   "p": 35.8
+  },
+  "alita-bojovy-andel": {
+   "tmdb": "movie/399579",
+   "h": 7.3,
+   "n": 10650,
+   "p": 10.4
+  },
+  "alphaville": {
+   "tmdb": "movie/8072",
+   "h": 6.9,
+   "n": 654,
+   "p": 2.5
+  },
+  "altered-carbon": {
+   "tmdb": "tv/68421",
+   "h": 7.6,
+   "n": 2482,
+   "p": 22.4
+  },
+  "amazonky-na-mesici": {
+   "tmdb": "movie/5709",
+   "h": 5.9,
+   "n": 203,
+   "p": 1.9
+  },
+  "andelske-vejce": {
+   "tmdb": "movie/15916",
+   "h": 7.7,
+   "n": 651,
+   "p": 3.9
+  },
+  "andor": {
+   "tmdb": "tv/83867",
+   "h": 8.3,
+   "n": 2395,
+   "p": 38.3
+  },
+  "andrew-clovek-nasi-rodiny": {
+   "tmdb": "movie/2277",
+   "h": 7.3,
+   "n": 4160,
+   "p": 4.6
+  },
+  "andromeda": {
+   "tmdb": "tv/2985",
+   "h": 7.1,
+   "n": 320,
+   "p": 30.2
+  },
+  "aniara": {
+   "tmdb": "movie/496743",
+   "h": 6.1,
+   "n": 483,
+   "p": 1.7
+  },
+  "anihilace": {
+   "tmdb": "movie/300668",
+   "h": 6.5,
+   "n": 9898,
+   "p": 11.7
+  },
+  "animatrix": {
+   "tmdb": "tv/313038",
+   "h": 8.2,
+   "n": 8,
+   "p": 3.2
+  },
+  "arcane": {
+   "tmdb": "tv/94605",
+   "h": 8.7,
+   "n": 6417,
+   "p": 40.8
+  },
+  "architekt": {
+   "tmdb": "tv/218865",
+   "h": 7.3,
+   "n": 29,
+   "p": 6.2
+  },
+  "archiv": {
+   "tmdb": "movie/606234",
+   "h": 6.4,
+   "n": 913,
+   "p": 3.5
+  },
+  "arkadie": {
+   "tmdb": "tv/208487",
+   "h": 6.1,
+   "n": 44,
+   "p": 5.4
+  },
+  "armageddon": {
+   "tmdb": "movie/95",
+   "h": 6.8,
+   "n": 9069,
+   "p": 10.4
+  },
+  "astro-boy": {
+   "tmdb": "tv/10826",
+   "h": 7,
+   "n": 21,
+   "p": 38
+  },
+  "atlantida-tajemna-rise": {
+   "tmdb": "movie/10865",
+   "h": 7.1,
+   "n": 5370,
+   "p": 6.9
+  },
+  "atlas-mraku": {
+   "tmdb": "movie/83542",
+   "h": 6.9,
+   "n": 7855,
+   "p": 6.7
+  },
+  "attack-the-block": {
+   "tmdb": "movie/59678",
+   "h": 6.5,
+   "n": 2412,
+   "p": 3
+  },
+  "avatar": {
+   "tmdb": "movie/19995",
+   "h": 7.6,
+   "n": 35274,
+   "p": 27.9
+  },
+  "avatar-cesta-vody": {
+   "tmdb": "movie/76600",
+   "h": 7.6,
+   "n": 15076,
+   "p": 28.9
+  },
+  "avatar-ohen-a-popel": {
+   "tmdb": "movie/83533",
+   "h": 7.6,
+   "n": 4869,
+   "p": 28.7
+  },
+  "avenue-5": {
+   "tmdb": "tv/90811",
+   "h": 6.5,
+   "n": 463,
+   "p": 9.6
+  },
+  "az-na-konec-sveta": {
+   "tmdb": "movie/10341",
+   "h": 6.7,
+   "n": 261,
+   "p": 2.3
+  },
+  "babylon-5": {
+   "tmdb": "tv/3137",
+   "h": 8,
+   "n": 649,
+   "p": 58.1
+  },
+  "backrooms": {
+   "tmdb": "movie/1083381",
+   "h": 7,
+   "n": 4382,
+   "p": 31.8
+  },
+  "barbarella": {
+   "tmdb": "movie/8069",
+   "h": 6,
+   "n": 907,
+   "p": 4.4
+  },
+  "bariera": {
+   "tmdb": "tv/93522",
+   "h": 7,
+   "n": 138,
+   "p": 4.6
+  },
+  "barva-z-vesmiru": {
+   "tmdb": "movie/548473",
+   "h": 6.1,
+   "n": 1874,
+   "p": 3.5
+  },
+  "baterie-nejsou-v-cene": {
+   "tmdb": "movie/11548",
+   "h": 6.7,
+   "n": 866,
+   "p": 3.5
+  },
+  "battlestar-galactica": {
+   "tmdb": "tv/1972",
+   "h": 8.2,
+   "n": 1933,
+   "p": 47.3
+  },
+  "battlestar-galactica-1978": {
+   "tmdb": "tv/501",
+   "h": 7.1,
+   "n": 313,
+   "p": 13.3
+  },
+  "belle": {
+   "tmdb": "movie/776305",
+   "h": 7.6,
+   "n": 940,
+   "p": 4.8
+  },
+  "bezici-muz": {
+   "tmdb": "movie/865",
+   "h": 6.6,
+   "n": 3101,
+   "p": 8.2
+  },
+  "bezici-muz-2025": {
+   "tmdb": "movie/798645",
+   "h": 6.7,
+   "n": 2210,
+   "p": 10.3
+  },
+  "bila-nemoc": {
+   "tmdb": "movie/212871",
+   "h": 6.9,
+   "n": 16,
+   "p": 0.7
+  },
+  "bill-a-ted": {
+   "tmdb": "movie/1648",
+   "h": 6.8,
+   "n": 2249,
+   "p": 3.7
+  },
+  "bill-a-ted-2": {
+   "tmdb": "movie/1649",
+   "h": 6.3,
+   "n": 1443,
+   "p": 3.2
+  },
+  "bill-a-ted-3": {
+   "tmdb": "movie/501979",
+   "h": 5.9,
+   "n": 1166,
+   "p": 4.1
+  },
+  "biohackeri": {
+   "tmdb": "tv/100074",
+   "h": 7.2,
+   "n": 413,
+   "p": 6.8
+  },
+  "bitva-o-planetu-opic": {
+   "tmdb": "movie/1705",
+   "h": 5.7,
+   "n": 1132,
+   "p": 3
+  },
+  "black-mirror-bandersnatch": {
+   "tmdb": "movie/569547",
+   "h": 6.8,
+   "n": 4368,
+   "p": 2.7
+  },
+  "blade-runner": {
+   "tmdb": "movie/78",
+   "h": 7.9,
+   "n": 15866,
+   "p": 21.9
+  },
+  "blade-runner-2049": {
+   "tmdb": "movie/335984",
+   "h": 7.6,
+   "n": 16287,
+   "p": 40.2
+  },
+  "blade-runner-black-lotus": {
+   "tmdb": "tv/84553",
+   "h": 7.1,
+   "n": 252,
+   "p": 10.6
+  },
+  "blakeova-sedma": {
+   "tmdb": "tv/1731",
+   "h": 7.3,
+   "n": 52,
+   "p": 15.5
+  },
+  "blizka-setkani-tretiho-druhu": {
+   "tmdb": "movie/840",
+   "h": 7.4,
+   "n": 4974,
+   "p": 9.7
+  },
+  "boba-fett-zakon-podsveti": {
+   "tmdb": "tv/115036",
+   "h": 7.4,
+   "n": 3206,
+   "p": 11.7
+  },
+  "bod-obnovy": {
+   "tmdb": "movie/1071815",
+   "h": 6.1,
+   "n": 167,
+   "p": 2.2
+  },
+  "boj-o-budoucnost": {
+   "tmdb": "movie/518896",
+   "h": 7,
+   "n": 551,
+   "p": 2.5
+  },
+  "brainstorm": {
+   "tmdb": "movie/15050",
+   "h": 6.2,
+   "n": 296,
+   "p": 1.8
+  },
+  "brazil": {
+   "tmdb": "movie/68",
+   "h": 7.7,
+   "n": 3950,
+   "p": 6.8
+  },
+  "bugonia": {
+   "tmdb": "movie/701387",
+   "h": 7.3,
+   "n": 2768,
+   "p": 12
+  },
+  "bumblebee": {
+   "tmdb": "movie/424783",
+   "h": 6.7,
+   "n": 7022,
+   "p": 9.3
+  },
+  "byl-jednou-jeden-vesmir": {
+   "tmdb": "tv/4727",
+   "h": 7.4,
+   "n": 60,
+   "p": 4.8
+  },
+  "caprica": {
+   "tmdb": "tv/877",
+   "h": 6.9,
+   "n": 440,
+   "p": 11.7
+  },
+  "cargo": {
+   "tmdb": "movie/34069",
+   "h": 5.9,
+   "n": 472,
+   "p": 1.2
+  },
+  "cas-po-case": {
+   "tmdb": "movie/24750",
+   "h": 6.8,
+   "n": 415,
+   "p": 2.5
+  },
+  "cassandra": {
+   "tmdb": "tv/248982",
+   "h": 7.1,
+   "n": 315,
+   "p": 4
+  },
+  "cerna-dira": {
+   "tmdb": "movie/9570",
+   "h": 5.8,
+   "n": 595,
+   "p": 2.2
+  },
+  "cerne-zrcadlo": {
+   "tmdb": "tv/42009",
+   "h": 8.3,
+   "n": 6814,
+   "p": 58.5
+  },
+  "cernobyl-zona-odcizeni": {
+   "tmdb": "tv/64542",
+   "h": 7.8,
+   "n": 96,
+   "p": 5.5
+  },
+  "cernocerna-tma": {
+   "tmdb": "movie/2787",
+   "h": 6.9,
+   "n": 5097,
+   "p": 3.5
+  },
+  "cerny-andel": {
+   "tmdb": "tv/2407",
+   "h": 7.5,
+   "n": 544,
+   "p": 22.2
+  },
+  "cerveny-trpaslik": {
+   "tmdb": "tv/326",
+   "h": 8.1,
+   "n": 482,
+   "p": 36.7
+  },
+  "cesta-do-neznama": {
+   "tmdb": "tv/1649",
+   "h": 7.6,
+   "n": 502,
+   "p": 38.7
+  },
+  "cesta-do-praveku": {
+   "tmdb": "movie/8779",
+   "h": 7.3,
+   "n": 88,
+   "p": 1.1
+  },
+  "cesta-do-stredu-zeme": {
+   "tmdb": "movie/88751",
+   "h": 6.1,
+   "n": 5403,
+   "p": 6
+  },
+  "cesta-na-konec-vesmiru": {
+   "tmdb": "movie/40430",
+   "h": 6.3,
+   "n": 142,
+   "p": 1.2
+  },
+  "cesta-na-mesic": {
+   "tmdb": "movie/775",
+   "h": 7.9,
+   "n": 2137,
+   "p": 4.3
+  },
+  "cestovatele": {
+   "tmdb": "tv/67683",
+   "h": 7.6,
+   "n": 938,
+   "p": 17.6
+  },
+  "cetnik-a-mimozemstane": {
+   "tmdb": "movie/10516",
+   "h": 6.1,
+   "n": 705,
+   "p": 4.1
+  },
+  "chappie": {
+   "tmdb": "movie/198184",
+   "h": 6.8,
+   "n": 8871,
+   "p": 9.5
+  },
+  "charly": {
+   "tmdb": "movie/29146",
+   "h": 6.4,
+   "n": 126,
+   "p": 1.3
+  },
+  "children-of-the-stones": {
+   "tmdb": "tv/6226",
+   "h": 6.8,
+   "n": 15,
+   "p": 2.8
+  },
+  "chlapec-a-jeho-pes": {
+   "tmdb": "movie/4917",
+   "h": 6.3,
+   "n": 416,
+   "p": 1.9
+  },
+  "chobotnice-z-ii-patra": {
+   "tmdb": "movie/573076",
+   "h": 6.8,
+   "n": 16,
+   "p": 0.7
+  },
+  "chudacci": {
+   "tmdb": "movie/792307",
+   "h": 7.6,
+   "n": 6064,
+   "p": 17.2
+  },
+  "chveni": {
+   "tmdb": "movie/9362",
+   "h": 7,
+   "n": 3825,
+   "p": 6.4
+  },
+  "cislo-5-zije": {
+   "tmdb": "movie/2605",
+   "h": 6.7,
+   "n": 1742,
+   "p": 5
+  },
+  "cislo-9": {
+   "tmdb": "movie/12244",
+   "h": 7,
+   "n": 4131,
+   "p": 7.7
+  },
+  "cistici-vesmiru": {
+   "tmdb": "movie/581389",
+   "h": 7,
+   "n": 1216,
+   "p": 3.4
+  },
+  "clovek-obojzivelnik": {
+   "tmdb": "movie/43685",
+   "h": 6.8,
+   "n": 99,
+   "p": 1.2
+  },
+  "code-geass-lelouch-of-the-rebellion": {
+   "tmdb": "tv/31724",
+   "h": 8.4,
+   "n": 977,
+   "p": 39.6
+  },
+  "code-lyoko": {
+   "tmdb": "tv/4622",
+   "h": 7.6,
+   "n": 111,
+   "p": 10.9
+  },
+  "coherence": {
+   "tmdb": "movie/220289",
+   "h": 7.2,
+   "n": 3792,
+   "p": 6.7
+  },
+  "colossus-the-forbin-project": {
+   "tmdb": "movie/14801",
+   "h": 6.9,
+   "n": 291,
+   "p": 2
+  },
+  "continuum": {
+   "tmdb": "tv/43020",
+   "h": 7.5,
+   "n": 1005,
+   "p": 21.7
+  },
+  "cowboy-bebop": {
+   "tmdb": "tv/30991",
+   "h": 8.5,
+   "n": 2101,
+   "p": 72.5
+  },
+  "critters": {
+   "tmdb": "movie/3980",
+   "h": 6.5,
+   "n": 1179,
+   "p": 3.6
+  },
+  "cyberpunk-edgerunners": {
+   "tmdb": "tv/105248",
+   "h": 8.5,
+   "n": 2215,
+   "p": 40
+  },
+  "cypher": {
+   "tmdb": "movie/10133",
+   "h": 6.6,
+   "n": 693,
+   "p": 2.3
+  },
+  "d-a-r-y-l": {
+   "tmdb": "movie/16248",
+   "h": 6.4,
+   "n": 390,
+   "p": 1.8
+  },
+  "dabelske-seme": {
+   "tmdb": "movie/18775",
+   "h": 5.9,
+   "n": 290,
+   "p": 2.2
+  },
+  "dandadan": {
+   "tmdb": "tv/240411",
+   "h": 8.5,
+   "n": 1011,
+   "p": 31.9
+  },
+  "darce": {
+   "tmdb": "movie/227156",
+   "h": 6.6,
+   "n": 4762,
+   "p": 4.5
+  },
+  "dark": {
+   "tmdb": "tv/70523",
+   "h": 8.4,
+   "n": 8094,
+   "p": 46.9
+  },
+  "darker-than-black": {
+   "tmdb": "tv/31718",
+   "h": 7.6,
+   "n": 272,
+   "p": 24.9
+  },
+  "darling-in-the-franxx": {
+   "tmdb": "tv/76121",
+   "h": 8.5,
+   "n": 1970,
+   "p": 22.1
+  },
+  "deja-vu": {
+   "tmdb": "movie/7551",
+   "h": 6.9,
+   "n": 5650,
+   "p": 6.7
+  },
+  "delikatesy": {
+   "tmdb": "movie/892",
+   "h": 7.3,
+   "n": 1747,
+   "p": 2.8
+  },
+  "demolition-man": {
+   "tmdb": "movie/9739",
+   "h": 6.8,
+   "n": 4424,
+   "p": 7.1
+  },
+  "den-kdy-se-zastavila-zeme": {
+   "tmdb": "movie/828",
+   "h": 7.4,
+   "n": 1333,
+   "p": 3.9
+  },
+  "den-kdy-zeme-vzplanula": {
+   "tmdb": "movie/28430",
+   "h": 6.8,
+   "n": 187,
+   "p": 1.5
+  },
+  "den-nezavislosti": {
+   "tmdb": "movie/602",
+   "h": 6.9,
+   "n": 11031,
+   "p": 12.4
+  },
+  "den-noh-coil": {
+   "tmdb": "tv/13265",
+   "h": 7.5,
+   "n": 44,
+   "p": 17.1
+  },
+  "den-odhaleni": {
+   "tmdb": "movie/1275779",
+   "h": 7.4,
+   "n": 4248,
+   "p": 32.6
+  },
+  "den-pote-1983": {
+   "tmdb": "movie/7012",
+   "h": 6.8,
+   "n": 482,
+   "p": 3.2
+  },
+  "den-pote-2004": {
+   "tmdb": "movie/435",
+   "h": 6.6,
+   "n": 9377,
+   "p": 9.3
+  },
+  "den-trifidu-2009": {
+   "tmdb": "tv/39796",
+   "h": 5.9,
+   "n": 153,
+   "p": 2.9
+  },
+  "desata-obet": {
+   "tmdb": "movie/65632",
+   "h": 6.7,
+   "n": 254,
+   "p": 1.4
+  },
+  "dest": {
+   "tmdb": "tv/76719",
+   "h": 7.2,
+   "n": 1399,
+   "p": 8.4
+  },
+  "destination-moon": {
+   "tmdb": "movie/25392",
+   "h": 5.9,
+   "n": 111,
+   "p": 1
+  },
+  "destroy-all-monsters": {
+   "tmdb": "movie/3107",
+   "h": 6.9,
+   "n": 325,
+   "p": 3
+  },
+  "devs": {
+   "tmdb": "tv/81349",
+   "h": 7.3,
+   "n": 930,
+   "p": 12.9
+  },
+  "district-9": {
+   "tmdb": "movie/17654",
+   "h": 7.5,
+   "n": 10955,
+   "p": 9.7
+  },
+  "divergence": {
+   "tmdb": "movie/157350",
+   "h": 6.9,
+   "n": 13972,
+   "p": 10.6
+  },
+  "divka-a-astronaut": {
+   "tmdb": "tv/217858",
+   "h": 5.5,
+   "n": 56,
+   "p": 3.3
+  },
+  "divoka-planeta": {
+   "tmdb": "movie/16306",
+   "h": 7.6,
+   "n": 1185,
+   "p": 2.1
+  },
+  "divoky-robot": {
+   "tmdb": "movie/1184918",
+   "h": 8.3,
+   "n": 6994,
+   "p": 24.1
+  },
+  "dlouhy-pochod": {
+   "tmdb": "movie/604079",
+   "h": 6.8,
+   "n": 2257,
+   "p": 10.1
+  },
+  "do-nitra-planety-opic": {
+   "tmdb": "movie/1685",
+   "h": 6.1,
+   "n": 1566,
+   "p": 4
+  },
+  "dobrodruzstvi-buckaroo-banzaie-napric-osmou-dimenzi": {
+   "tmdb": "movie/11379",
+   "h": 6,
+   "n": 542,
+   "p": 3.8
+  },
+  "dobrodruzstvi-sarah-jane": {
+   "tmdb": "tv/203",
+   "h": 7.1,
+   "n": 117,
+   "p": 17.9
+  },
+  "dobyti-planety-opic": {
+   "tmdb": "movie/1688",
+   "h": 6.2,
+   "n": 1161,
+   "p": 4
+  },
+  "doctor-who": {
+   "tmdb": "tv/121",
+   "h": 7.9,
+   "n": 739,
+   "p": 145.8
+  },
+  "dokonaly-trik": {
+   "tmdb": "movie/1124",
+   "h": 8.2,
+   "n": 18704,
+   "p": 25.2
+  },
+  "doktor-mozek": {
+   "tmdb": "tv/119955",
+   "h": 7.2,
+   "n": 176,
+   "p": 4.5
+  },
+  "donnie-darko": {
+   "tmdb": "movie/141",
+   "h": 7.8,
+   "n": 14122,
+   "p": 12.3
+  },
+  "dopisy-mrtveho-muze": {
+   "tmdb": "movie/73920",
+   "h": 7,
+   "n": 140,
+   "p": 2.1
+  },
+  "dr-divnolaska": {
+   "tmdb": "movie/935",
+   "h": 8.1,
+   "n": 6574,
+   "p": 8.9
+  },
+  "dr-stone": {
+   "tmdb": "tv/86031",
+   "h": 8.5,
+   "n": 1829,
+   "p": 9.6
+  },
+  "dredd": {
+   "tmdb": "movie/49049",
+   "h": 6.9,
+   "n": 5902,
+   "p": 6.3
+  },
+  "drtivy-dopad": {
+   "tmdb": "movie/8656",
+   "h": 6.3,
+   "n": 3594,
+   "p": 7.3
+  },
+  "duna": {
+   "tmdb": "movie/438631",
+   "h": 7.8,
+   "n": 16396,
+   "p": 119.3
+  },
+  "duna-1984": {
+   "tmdb": "movie/841",
+   "h": 6.2,
+   "n": 3688,
+   "p": 20.7
+  },
+  "duna-cast-druha": {
+   "tmdb": "movie/693134",
+   "h": 8.1,
+   "n": 9405,
+   "p": 133.8
+  },
+  "duna-cast-treti": {
+   "tmdb": "movie/1170608",
+   "h": 7.4,
+   "n": 564,
+   "p": 400.5
+  },
+  "duna-proroctvi": {
+   "tmdb": "tv/90228",
+   "h": 7.2,
+   "n": 722,
+   "p": 28.6
+  },
+  "electric-dreams": {
+   "tmdb": "tv/70391",
+   "h": 7,
+   "n": 406,
+   "p": 8.1
+  },
+  "elio": {
+   "tmdb": "movie/1022787",
+   "h": 6.9,
+   "n": 1228,
+   "p": 9.7
+  },
+  "elysium": {
+   "tmdb": "movie/68724",
+   "h": 6.5,
+   "n": 10070,
+   "p": 6.7
+  },
+  "enderova-hra": {
+   "tmdb": "movie/80274",
+   "h": 6.6,
+   "n": 6601,
+   "p": 5.2
+  },
+  "equilibrium": {
+   "tmdb": "movie/7299",
+   "h": 7.1,
+   "n": 5396,
+   "p": 6.5
+  },
+  "ergo-proxy": {
+   "tmdb": "tv/1097",
+   "h": 7.7,
+   "n": 436,
+   "p": 15.7
+  },
+  "escape-from-the-21st-century": {
+   "tmdb": "movie/1242372",
+   "h": 6.8,
+   "n": 131,
+   "p": 1.9
+  },
+  "et-mimozemstan": {
+   "tmdb": "movie/601",
+   "h": 7.5,
+   "n": 12548,
+   "p": 15.7
+  },
+  "eureka-seven": {
+   "tmdb": "tv/889",
+   "h": 7.4,
+   "n": 78,
+   "p": 35.9
+  },
+  "eva": {
+   "tmdb": "movie/77561",
+   "h": 6.4,
+   "n": 430,
+   "p": 2.2
+  },
+  "evangelion-1-0-you-are-not-alone": {
+   "tmdb": "movie/15137",
+   "h": 7.6,
+   "n": 1176,
+   "p": 6.9
+  },
+  "evangelion-2-0-you-can-not-advance": {
+   "tmdb": "movie/22843",
+   "h": 7.8,
+   "n": 1083,
+   "p": 4.6
+  },
+  "evangelion-3-0-1-0-thrice-upon-a-time": {
+   "tmdb": "movie/283566",
+   "h": 8.2,
+   "n": 1029,
+   "p": 6.9
+  },
+  "evangelion-3-0-you-can-not-redo": {
+   "tmdb": "movie/75629",
+   "h": 7.2,
+   "n": 1000,
+   "p": 4
+  },
+  "evoluce": {
+   "tmdb": "movie/9397",
+   "h": 6.1,
+   "n": 2664,
+   "p": 4.9
+  },
+  "evropske-kmeny": {
+   "tmdb": "tv/93808",
+   "h": 6.9,
+   "n": 424,
+   "p": 3.6
+  },
+  "ex-machina": {
+   "tmdb": "movie/264660",
+   "h": 7.6,
+   "n": 14965,
+   "p": 11.7
+  },
+  "existenz": {
+   "tmdb": "movie/1946",
+   "h": 6.8,
+   "n": 2366,
+   "p": 3.9
+  },
+  "expanze": {
+   "tmdb": "tv/63639",
+   "h": 8.1,
+   "n": 3052,
+   "p": 55
+  },
+  "explorers": {
+   "tmdb": "movie/9872",
+   "h": 6.3,
+   "n": 547,
+   "p": 2.4
+  },
+  "fakulta": {
+   "tmdb": "movie/9276",
+   "h": 6.6,
+   "n": 2460,
+   "p": 5.1
+  },
+  "fallout": {
+   "tmdb": "tv/106379",
+   "h": 8.1,
+   "n": 3351,
+   "p": 37.5
+  },
+  "fanousci": {
+   "tmdb": "movie/13532",
+   "h": 6.2,
+   "n": 950,
+   "p": 3
+  },
+  "fantasticka-cesta": {
+   "tmdb": "movie/2161",
+   "h": 6.7,
+   "n": 539,
+   "p": 2.3
+  },
+  "farscape": {
+   "tmdb": "tv/4271",
+   "h": 7.9,
+   "n": 657,
+   "p": 50.6
+  },
+  "faze-iv": {
+   "tmdb": "movie/59189",
+   "h": 6.3,
+   "n": 319,
+   "p": 1.8
+  },
+  "filadelfsky-experiment": {
+   "tmdb": "movie/10606",
+   "h": 6.1,
+   "n": 482,
+   "p": 2.2
+  },
+  "final-fantasy-esence-zivota": {
+   "tmdb": "movie/2114",
+   "h": 6.2,
+   "n": 1713,
+   "p": 3.6
+  },
+  "final-space": {
+   "tmdb": "tv/74387",
+   "h": 8.4,
+   "n": 1021,
+   "p": 12.5
+  },
+  "firefly": {
+   "tmdb": "tv/1437",
+   "h": 8.4,
+   "n": 2608,
+   "p": 23.9
+  },
+  "flash-gordon": {
+   "tmdb": "movie/3604",
+   "h": 6.3,
+   "n": 1179,
+   "p": 4.5
+  },
+  "flash-gordon-1936": {
+   "tmdb": "movie/3632",
+   "h": 6.4,
+   "n": 50,
+   "p": 2.5
+  },
+  "flubber": {
+   "tmdb": "movie/9574",
+   "h": 5.7,
+   "n": 2709,
+   "p": 4.9
+  },
+  "fontana": {
+   "tmdb": "movie/1381",
+   "h": 6.9,
+   "n": 3337,
+   "p": 4.3
+  },
+  "for-all-mankind": {
+   "tmdb": "tv/87917",
+   "h": 7.7,
+   "n": 1108,
+   "p": 43.4
+  },
+  "frankenstein-1931": {
+   "tmdb": "movie/3035",
+   "h": 7.5,
+   "n": 1917,
+   "p": 4.8
+  },
+  "frankenstein-1994": {
+   "tmdb": "movie/3036",
+   "h": 6.4,
+   "n": 1462,
+   "p": 4.2
+  },
+  "frankensteinova-nevesta": {
+   "tmdb": "movie/229",
+   "h": 7.5,
+   "n": 1186,
+   "p": 3.5
+  },
+  "free-guy": {
+   "tmdb": "movie/550988",
+   "h": 7.4,
+   "n": 10513,
+   "p": 28.1
+  },
+  "frekvence": {
+   "tmdb": "movie/10559",
+   "h": 7.3,
+   "n": 2208,
+   "p": 4.2
+  },
+  "from-the-new-world": {
+   "tmdb": "tv/53052",
+   "h": 7.6,
+   "n": 134,
+   "p": 17.4
+  },
+  "furiosa": {
+   "tmdb": "movie/786892",
+   "h": 7.4,
+   "n": 5524,
+   "p": 18.8
+  },
+  "futurama": {
+   "tmdb": "tv/615",
+   "h": 8.4,
+   "n": 4043,
+   "p": 79.8
+  },
+  "futurama-benderovo-paradni-terno": {
+   "tmdb": "movie/7249",
+   "h": 7.4,
+   "n": 807,
+   "p": 2.1
+  },
+  "ga-ga-slava-hrdinum": {
+   "tmdb": "movie/91691",
+   "h": 6.5,
+   "n": 68,
+   "p": 0.6
+  },
+  "galaxy-quest": {
+   "tmdb": "movie/926",
+   "h": 7.1,
+   "n": 2746,
+   "p": 5.9
+  },
+  "gandahar": {
+   "tmdb": "movie/22500",
+   "h": 6.9,
+   "n": 158,
+   "p": 2
+  },
+  "gantz": {
+   "tmdb": "tv/11279",
+   "h": 7.3,
+   "n": 344,
+   "p": 12.7
+  },
+  "gattaca": {
+   "tmdb": "movie/782",
+   "h": 7.6,
+   "n": 7376,
+   "p": 8.5
+  },
+  "ghidorah-trihlava-prisera": {
+   "tmdb": "movie/15766",
+   "h": 7,
+   "n": 318,
+   "p": 2.8
+  },
+  "ghost-in-the-shell": {
+   "tmdb": "movie/9323",
+   "h": 7.9,
+   "n": 4221,
+   "p": 10.3
+  },
+  "ghost-in-the-shell-2-innocence": {
+   "tmdb": "movie/12140",
+   "h": 7.4,
+   "n": 1069,
+   "p": 4.5
+  },
+  "ghost-in-the-shell-2017": {
+   "tmdb": "movie/315837",
+   "h": 6.1,
+   "n": 8934,
+   "p": 10.4
+  },
+  "ghost-in-the-shell-stand-alone-complex": {
+   "tmdb": "tv/1095",
+   "h": 8.2,
+   "n": 461,
+   "p": 17.9
+  },
+  "godzilla-1954": {
+   "tmdb": "movie/1678",
+   "h": 7.6,
+   "n": 1235,
+   "p": 6.1
+  },
+  "godzilla-1998": {
+   "tmdb": "movie/929",
+   "h": 5.7,
+   "n": 4482,
+   "p": 7.4
+  },
+  "godzilla-2014": {
+   "tmdb": "movie/124905",
+   "h": 6.4,
+   "n": 10253,
+   "p": 14
+  },
+  "godzilla-ii-kral-monster": {
+   "tmdb": "movie/373571",
+   "h": 6.7,
+   "n": 7112,
+   "p": 13.7
+  },
+  "godzilla-minus-one": {
+   "tmdb": "movie/940721",
+   "h": 7.6,
+   "n": 3853,
+   "p": 21.3
+  },
+  "godzilla-vs-biollante": {
+   "tmdb": "movie/18289",
+   "h": 7.3,
+   "n": 331,
+   "p": 3.6
+  },
+  "godzilla-vs-destoroyah": {
+   "tmdb": "movie/12561",
+   "h": 7.7,
+   "n": 331,
+   "p": 3.2
+  },
+  "godzilla-vs-kong": {
+   "tmdb": "movie/399566",
+   "h": 7.5,
+   "n": 11036,
+   "p": 12.4
+  },
+  "godzilla-x-kong-nove-imperium": {
+   "tmdb": "movie/823464",
+   "h": 7,
+   "n": 5061,
+   "p": 17.2
+  },
+  "golem": {
+   "tmdb": "movie/107983",
+   "h": 6.8,
+   "n": 73,
+   "p": 0.9
+  },
+  "gravitace": {
+   "tmdb": "movie/49047",
+   "h": 7.2,
+   "n": 17040,
+   "p": 11.9
+  },
+  "greenland-posledni-ukryt": {
+   "tmdb": "movie/524047",
+   "h": 7.1,
+   "n": 5708,
+   "p": 9.4
+  },
+  "gurren-lagann": {
+   "tmdb": "tv/21729",
+   "h": 8.2,
+   "n": 646,
+   "p": 28.7
+  },
+  "happiness": {
+   "tmdb": "tv/135340",
+   "h": 8.1,
+   "n": 598,
+   "p": 7.4
+  },
+  "hardware": {
+   "tmdb": "movie/11309",
+   "h": 5.9,
+   "n": 374,
+   "p": 2
+  },
+  "heavy-metal": {
+   "tmdb": "movie/11827",
+   "h": 6.5,
+   "n": 850,
+   "p": 3.2
+  },
+  "hele-vole-kde-mam-karu": {
+   "tmdb": "movie/8859",
+   "h": 5.6,
+   "n": 2214,
+   "p": 3.5
+  },
+  "hibernatus": {
+   "tmdb": "movie/2462",
+   "h": 6.7,
+   "n": 546,
+   "p": 4.2
+  },
+  "high-life": {
+   "tmdb": "movie/376865",
+   "h": 5.7,
+   "n": 1318,
+   "p": 2.7
+  },
+  "himmelskibet": {
+   "tmdb": "movie/2964",
+   "h": 6.3,
+   "n": 38,
+   "p": 0.7
+  },
+  "hope": {
+   "tmdb": "movie/1058424",
+   "h": 7.1,
+   "n": 1094,
+   "p": 46.7
+  },
+  "horizont-udalosti": {
+   "tmdb": "movie/8413",
+   "h": 6.6,
+   "n": 3631,
+   "p": 7.1
+  },
+  "hosi-z-brazilie": {
+   "tmdb": "movie/16241",
+   "h": 6.7,
+   "n": 484,
+   "p": 2.3
+  },
+  "hraci-se-smrti": {
+   "tmdb": "movie/1551",
+   "h": 6.5,
+   "n": 1857,
+   "p": 3.4
+  },
+  "hranice-nemozneho": {
+   "tmdb": "tv/1705",
+   "h": 8.1,
+   "n": 3030,
+   "p": 78.4
+  },
+  "humans": {
+   "tmdb": "tv/62822",
+   "h": 7.5,
+   "n": 738,
+   "p": 19.5
+  },
+  "hunger-games": {
+   "tmdb": "movie/70160",
+   "h": 7.2,
+   "n": 24365,
+   "p": 19.2
+  },
+  "hunger-games-balada-o-ptacich-a-hadech": {
+   "tmdb": "movie/695721",
+   "h": 6.9,
+   "n": 4066,
+   "p": 22.6
+  },
+  "hunger-games-sila-vzdoru-1-cast": {
+   "tmdb": "movie/131631",
+   "h": 6.8,
+   "n": 17486,
+   "p": 28
+  },
+  "hunger-games-sila-vzdoru-2-cast": {
+   "tmdb": "movie/131634",
+   "h": 6.9,
+   "n": 14008,
+   "p": 19.5
+  },
+  "hunger-games-vrazedna-pomsta": {
+   "tmdb": "movie/101299",
+   "h": 7.4,
+   "n": 19358,
+   "p": 23.6
+  },
+  "hvezdna-brana": {
+   "tmdb": "tv/4629",
+   "h": 8.3,
+   "n": 1964,
+   "p": 98
+  },
+  "hvezdna-brana-atlantida": {
+   "tmdb": "tv/2290",
+   "h": 8,
+   "n": 1281,
+   "p": 54.6
+  },
+  "hvezdna-brana-film": {
+   "tmdb": "movie/2164",
+   "h": 7,
+   "n": 4111,
+   "p": 7.7
+  },
+  "hvezdna-brana-hluboky-vesmir": {
+   "tmdb": "tv/5148",
+   "h": 7.4,
+   "n": 847,
+   "p": 23
+  },
+  "hvezdna-pechota": {
+   "tmdb": "movie/563",
+   "h": 7.1,
+   "n": 5909,
+   "p": 9.1
+  },
+  "hyperdrive": {
+   "tmdb": "tv/2538",
+   "h": 6.5,
+   "n": 35,
+   "p": 5.4
+  },
+  "ijon-tichy-raumpilot": {
+   "tmdb": "tv/41066",
+   "h": 7.8,
+   "n": 24,
+   "p": 2.9
+  },
+  "ikarie-xb-1": {
+   "tmdb": "movie/19757",
+   "h": 6.8,
+   "n": 120,
+   "p": 1
+  },
+  "imperium-vraci-uder": {
+   "tmdb": "movie/1891",
+   "h": 8.4,
+   "n": 19339,
+   "p": 15.1
+  },
+  "infiniti": {
+   "tmdb": "tv/128798",
+   "h": 7,
+   "n": 67,
+   "p": 3.2
+  },
+  "interstellar": {
+   "tmdb": "movie/157336",
+   "h": 8.5,
+   "n": 42364,
+   "p": 77.7
+  },
+  "invader-zim": {
+   "tmdb": "tv/3793",
+   "h": 8.5,
+   "n": 492,
+   "p": 12.5
+  },
+  "invaze-1996": {
+   "tmdb": "movie/10547",
+   "h": 6,
+   "n": 909,
+   "p": 2.6
+  },
+  "invaze-2007": {
+   "tmdb": "movie/4858",
+   "h": 6.1,
+   "n": 1879,
+   "p": 3.9
+  },
+  "invaze-lupicu-tel": {
+   "tmdb": "movie/11549",
+   "h": 7.5,
+   "n": 1284,
+   "p": 3.2
+  },
+  "invaze-zlodeju-tel": {
+   "tmdb": "movie/11850",
+   "h": 7.2,
+   "n": 1468,
+   "p": 5.3
+  },
+  "iron-sky": {
+   "tmdb": "movie/10679",
+   "h": 5.7,
+   "n": 1914,
+   "p": 3
+  },
+  "island-of-lost-souls": {
+   "tmdb": "movie/3031",
+   "h": 6.9,
+   "n": 285,
+   "p": 1.4
+  },
+  "it-came-from-outer-space": {
+   "tmdb": "movie/19483",
+   "h": 6.3,
+   "n": 272,
+   "p": 1.9
+  },
+  "ivan-vasiljevic-meni-povolani": {
+   "tmdb": "movie/20803",
+   "h": 7.9,
+   "n": 448,
+   "p": 3.7
+  },
+  "ja-legenda": {
+   "tmdb": "movie/6479",
+   "h": 7.2,
+   "n": 17732,
+   "p": 12.3
+  },
+  "ja-robot": {
+   "tmdb": "movie/2048",
+   "h": 7,
+   "n": 13332,
+   "p": 12.9
+  },
+  "jako-vejce-vejci": {
+   "tmdb": "movie/9304",
+   "h": 5.8,
+   "n": 649,
+   "p": 2.8
+  },
+  "jatka-c-5": {
+   "tmdb": "movie/24559",
+   "h": 6.5,
+   "n": 276,
+   "p": 1.9
+  },
+  "je-tezke-byt-bohem": {
+   "tmdb": "movie/110402",
+   "h": 6.5,
+   "n": 187,
+   "p": 1.8
+  },
+  "jednotky-vesmirneho-nasazeni": {
+   "tmdb": "tv/85922",
+   "h": 6.5,
+   "n": 920,
+   "p": 13.3
+  },
+  "jetsonovi": {
+   "tmdb": "tv/2362",
+   "h": 7.3,
+   "n": 535,
+   "p": 21.6
+  },
+  "jimmy-neutron": {
+   "tmdb": "movie/12589",
+   "h": 6.1,
+   "n": 1065,
+   "p": 4.8
+  },
+  "jin-roh-vlci-brigada": {
+   "tmdb": "movie/823",
+   "h": 7.4,
+   "n": 609,
+   "p": 3.8
+  },
+  "jina-zeme": {
+   "tmdb": "movie/55420",
+   "h": 6.7,
+   "n": 1930,
+   "p": 2.6
+  },
+  "jl50": {
+   "tmdb": "tv/108681",
+   "h": 6.5,
+   "n": 29,
+   "p": 1.6
+  },
+  "johnny-mnemonic": {
+   "tmdb": "movie/9886",
+   "h": 5.8,
+   "n": 1654,
+   "p": 3.5
+  },
+  "journey-to-saturn": {
+   "tmdb": "movie/16016",
+   "h": 5.8,
+   "n": 41,
+   "p": 0.7
+  },
+  "jsem-matka": {
+   "tmdb": "movie/505948",
+   "h": 6.7,
+   "n": 3030,
+   "p": 2.9
+  },
+  "jsi-taky-clovek": {
+   "tmdb": "tv/72548",
+   "h": 8.1,
+   "n": 350,
+   "p": 9.7
+  },
+  "jsou-mezi-nami": {
+   "tmdb": "movie/8337",
+   "h": 7.3,
+   "n": 3799,
+   "p": 6.7
+  },
+  "jules": {
+   "tmdb": "movie/1072371",
+   "h": 7.1,
+   "n": 433,
+   "p": 2.2
+  },
+  "jumper": {
+   "tmdb": "movie/8247",
+   "h": 6.2,
+   "n": 6607,
+   "p": 5.6
+  },
+  "jung-e": {
+   "tmdb": "movie/843794",
+   "h": 6.1,
+   "n": 729,
+   "p": 3
+  },
+  "jursky-park": {
+   "tmdb": "movie/329",
+   "h": 8,
+   "n": 18814,
+   "p": 12.3
+  },
+  "jursky-park-3": {
+   "tmdb": "movie/331",
+   "h": 6.2,
+   "n": 8273,
+   "p": 0.5
+  },
+  "jursky-svet": {
+   "tmdb": "movie/135397",
+   "h": 6.7,
+   "n": 22259,
+   "p": 13.8
+  },
+  "jursky-svet-nadvlada": {
+   "tmdb": "movie/507086",
+   "h": 6.6,
+   "n": 7495,
+   "p": 14.2
+  },
+  "jursky-svet-zanik-rise": {
+   "tmdb": "movie/351286",
+   "h": 6.5,
+   "n": 13264,
+   "p": 10.9
+  },
+  "jursky-svet-znovuzrozeni": {
+   "tmdb": "movie/1234821",
+   "h": 6.2,
+   "n": 4044,
+   "p": 17.5
+  },
+  "k-jezeru": {
+   "tmdb": "tv/95202",
+   "h": 7.3,
+   "n": 310,
+   "p": 7
+  },
+  "k-zemi-hled": {
+   "tmdb": "movie/646380",
+   "h": 7,
+   "n": 10059,
+   "p": 11.7
+  },
+  "kacer-dodgers": {
+   "tmdb": "tv/216",
+   "h": 7.5,
+   "n": 144,
+   "p": 22.2
+  },
+  "kacer-howard": {
+   "tmdb": "movie/10658",
+   "h": 5.4,
+   "n": 1214,
+   "p": 4.6
+  },
+  "kaiba": {
+   "tmdb": "tv/34747",
+   "h": 7.9,
+   "n": 60,
+   "p": 6.5
+  },
+  "kaiju-no-8": {
+   "tmdb": "tv/207468",
+   "h": 8.4,
+   "n": 854,
+   "p": 33.7
+  },
+  "kapitan-harlock": {
+   "tmdb": "tv/31714",
+   "h": 7.4,
+   "n": 63,
+   "p": 11.3
+  },
+  "katla": {
+   "tmdb": "tv/104157",
+   "h": 6.9,
+   "n": 437,
+   "p": 3.7
+  },
+  "kdo-chce-zabit-jessii": {
+   "tmdb": "movie/65904",
+   "h": 7.1,
+   "n": 47,
+   "p": 1.4
+  },
+  "kdo-se-v-tobe-skryva": {
+   "tmdb": "movie/1052280",
+   "h": 6.5,
+   "n": 945,
+   "p": 3.3
+  },
+  "kin-dza-dza": {
+   "tmdb": "movie/20874",
+   "h": 7.6,
+   "n": 325,
+   "p": 1.9
+  },
+  "king-kong-vs-godzilla": {
+   "tmdb": "movie/1680",
+   "h": 6.8,
+   "n": 368,
+   "p": 4.2
+  },
+  "kingsajz": {
+   "tmdb": "movie/36391",
+   "h": 6.8,
+   "n": 99,
+   "p": 0.5
+  },
+  "klauni-zabijaci": {
+   "tmdb": "movie/16296",
+   "h": 6.7,
+   "n": 1268,
+   "p": 4
+  },
+  "klik": {
+   "tmdb": "movie/9339",
+   "h": 6.3,
+   "n": 7948,
+   "p": 7.2
+  },
+  "kmen-andromeda": {
+   "tmdb": "movie/10514",
+   "h": 7.1,
+   "n": 873,
+   "p": 3.2
+  },
+  "knight-rider": {
+   "tmdb": "tv/2384",
+   "h": 7.5,
+   "n": 1513,
+   "p": 43.8
+  },
+  "knights-of-sidonia": {
+   "tmdb": "tv/60831",
+   "h": 7.6,
+   "n": 153,
+   "p": 13
+  },
+  "kniha-preziti": {
+   "tmdb": "movie/20504",
+   "h": 6.8,
+   "n": 7084,
+   "p": 8.7
+  },
+  "kolos": {
+   "tmdb": "movie/339967",
+   "h": 6.3,
+   "n": 2411,
+   "p": 3.8
+  },
+  "koma": {
+   "tmdb": "movie/430155",
+   "h": 6.4,
+   "n": 677,
+   "p": 2.8
+  },
+  "konec-srpna-v-hotelu-ozon": {
+   "tmdb": "movie/86451",
+   "h": 6.2,
+   "n": 23,
+   "p": 1.3
+  },
+  "konec-sveta": {
+   "tmdb": "movie/107985",
+   "h": 6.8,
+   "n": 6242,
+   "p": 7.3
+  },
+  "konecne-doma": {
+   "tmdb": "movie/228161",
+   "h": 6.8,
+   "n": 4406,
+   "p": 8.1
+  },
+  "konstelace": {
+   "tmdb": "tv/197125",
+   "h": 7,
+   "n": 418,
+   "p": 12.3
+  },
+  "kontakt": {
+   "tmdb": "movie/686",
+   "h": 7.5,
+   "n": 5383,
+   "p": 9.8
+  },
+  "kosmicky-rejs": {
+   "tmdb": "movie/72809",
+   "h": 6.4,
+   "n": 26,
+   "p": 0.7
+  },
+  "kosmo": {
+   "tmdb": "tv/68384",
+   "h": 7.4,
+   "n": 10,
+   "p": 2.5
+  },
+  "kosmonaut-z-cech": {
+   "tmdb": "movie/636706",
+   "h": 6.7,
+   "n": 1164,
+   "p": 3.1
+  },
+  "kostka": {
+   "tmdb": "movie/431",
+   "h": 6.8,
+   "n": 5551,
+   "p": 4.6
+  },
+  "koule": {
+   "tmdb": "movie/10153",
+   "h": 6.1,
+   "n": 1983,
+   "p": 3.8
+  },
+  "koureni-zpusobuje-kasel": {
+   "tmdb": "movie/872709",
+   "h": 6,
+   "n": 449,
+   "p": 1.8
+  },
+  "kovboj-bebop-lovec-odmen": {
+   "tmdb": "movie/11299",
+   "h": 7.7,
+   "n": 1133,
+   "p": 5.5
+  },
+  "kovbojove-a-vetrelci": {
+   "tmdb": "movie/49849",
+   "h": 5.7,
+   "n": 5747,
+   "p": 4.7
+  },
+  "kozoroh-1": {
+   "tmdb": "movie/11935",
+   "h": 6.8,
+   "n": 554,
+   "p": 2.8
+  },
+  "krajni-meze": {
+   "tmdb": "tv/21567",
+   "h": 7.8,
+   "n": 171,
+   "p": 20.6
+  },
+  "krajni-meze-1995": {
+   "tmdb": "tv/21561",
+   "h": 7.7,
+   "n": 261,
+   "p": 33.3
+  },
+  "krakatit": {
+   "tmdb": "movie/47393",
+   "h": 6.5,
+   "n": 25,
+   "p": 0.5
+  },
+  "kralovstvi-planeta-opic": {
+   "tmdb": "movie/653346",
+   "h": 7,
+   "n": 4654,
+   "p": 10
+  },
+  "krasna-mimozemstanka": {
+   "tmdb": "movie/12120",
+   "h": 5.8,
+   "n": 637,
+   "p": 3.7
+  },
+  "kronika": {
+   "tmdb": "movie/76726",
+   "h": 6.9,
+   "n": 6084,
+   "p": 5.8
+  },
+  "krotitele-duchu": {
+   "tmdb": "movie/620",
+   "h": 7.5,
+   "n": 10270,
+   "p": 13.4
+  },
+  "krotitele-duchu-2": {
+   "tmdb": "movie/2978",
+   "h": 6.6,
+   "n": 5150,
+   "p": 6.1
+  },
+  "krotitele-duchu-odkaz": {
+   "tmdb": "movie/425909",
+   "h": 7.3,
+   "n": 5510,
+   "p": 8
+  },
+  "kung-fury": {
+   "tmdb": "movie/251516",
+   "h": 7.5,
+   "n": 2065,
+   "p": 1.9
+  },
+  "kyslik": {
+   "tmdb": "movie/471498",
+   "h": 6.6,
+   "n": 1665,
+   "p": 2.4
+  },
+  "labuti-pisen": {
+   "tmdb": "movie/765245",
+   "h": 7.1,
+   "n": 639,
+   "p": 3
+  },
+  "labyrint-utek": {
+   "tmdb": "movie/198663",
+   "h": 7.2,
+   "n": 18793,
+   "p": 27.3
+  },
+  "labyrint-vrazedna-lecba": {
+   "tmdb": "movie/336843",
+   "h": 7.1,
+   "n": 8738,
+   "p": 9.4
+  },
+  "labyrint-zkousky-ohnem": {
+   "tmdb": "movie/294254",
+   "h": 6.7,
+   "n": 11444,
+   "p": 8.9
+  },
+  "laputa": {
+   "tmdb": "movie/10515",
+   "h": 8,
+   "n": 4946,
+   "p": 10.3
+  },
+  "laska-smrt-roboti": {
+   "tmdb": "tv/86831",
+   "h": 8.2,
+   "n": 4316,
+   "p": 31.8
+  },
+  "le-regne-animal": {
+   "tmdb": "movie/943134",
+   "h": 6.9,
+   "n": 1011,
+   "p": 2.4
+  },
+  "le-visiteur-du-futur": {
+   "tmdb": "tv/60013",
+   "h": 8.1,
+   "n": 31,
+   "p": 5.5
+  },
+  "lebkouni": {
+   "tmdb": "movie/10128",
+   "h": 6.1,
+   "n": 355,
+   "p": 1.4
+  },
+  "ledova-archa": {
+   "tmdb": "movie/110415",
+   "h": 6.9,
+   "n": 10951,
+   "p": 11
+  },
+  "ledovi-pirati": {
+   "tmdb": "movie/10179",
+   "h": 5.6,
+   "n": 231,
+   "p": 2
+  },
+  "legenda-o-galaktickych-hrdinech": {
+   "tmdb": "tv/27660",
+   "h": 8.6,
+   "n": 94,
+   "p": 28.9
+  },
+  "leila": {
+   "tmdb": "tv/89545",
+   "h": 6.4,
+   "n": 27,
+   "p": 2.6
+  },
+  "lepsi-nez-my": {
+   "tmdb": "tv/84380",
+   "h": 7.4,
+   "n": 478,
+   "p": 5.1
+  },
+  "letni-valka": {
+   "tmdb": "movie/28874",
+   "h": 7.5,
+   "n": 1111,
+   "p": 4.7
+  },
+  "life-on-mars": {
+   "tmdb": "tv/2973",
+   "h": 7.7,
+   "n": 345,
+   "p": 10.9
+  },
+  "lilo-a-stitch": {
+   "tmdb": "movie/11544",
+   "h": 7.6,
+   "n": 7409,
+   "p": 11.3
+  },
+  "ling-cage": {
+   "tmdb": "tv/91097",
+   "h": 8.5,
+   "n": 115,
+   "p": 14.8
+  },
+  "linhumaine": {
+   "tmdb": "movie/54539",
+   "h": 6.8,
+   "n": 36,
+   "p": 1.3
+  },
+  "link-click": {
+   "tmdb": "tv/123542",
+   "h": 8,
+   "n": 156,
+   "p": 19.7
+  },
+  "loganuv-utek": {
+   "tmdb": "movie/10803",
+   "h": 6.6,
+   "n": 1127,
+   "p": 3.3
+  },
+  "looper": {
+   "tmdb": "movie/59967",
+   "h": 6.9,
+   "n": 11467,
+   "p": 8.8
+  },
+  "lost": {
+   "tmdb": "tv/4607",
+   "h": 8,
+   "n": 5563,
+   "p": 101.3
+  },
+  "lucy": {
+   "tmdb": "movie/240832",
+   "h": 6.5,
+   "n": 17698,
+   "p": 10.6
+  },
+  "m3gan": {
+   "tmdb": "movie/536554",
+   "h": 7,
+   "n": 5171,
+   "p": 6.9
+  },
+  "m3gan-2-0": {
+   "tmdb": "movie/1071585",
+   "h": 7.1,
+   "n": 1606,
+   "p": 5
+  },
+  "macross": {
+   "tmdb": "tv/21734",
+   "h": 7.9,
+   "n": 66,
+   "p": 14.9
+  },
+  "mad-max-zbesila-cesta": {
+   "tmdb": "movie/76341",
+   "h": 7.6,
+   "n": 25171,
+   "p": 35.8
+  },
+  "maly-navigator": {
+   "tmdb": "movie/10122",
+   "h": 7,
+   "n": 1022,
+   "p": 3.8
+  },
+  "maly-princ": {
+   "tmdb": "movie/37627",
+   "h": 6.9,
+   "n": 131,
+   "p": 1.6
+  },
+  "mama-mezi-martany": {
+   "tmdb": "movie/50321",
+   "h": 6,
+   "n": 846,
+   "p": 3.5
+  },
+  "mandalorian": {
+   "tmdb": "tv/82856",
+   "h": 8.4,
+   "n": 11485,
+   "p": 53.9
+  },
+  "mars-express": {
+   "tmdb": "movie/586810",
+   "h": 7.5,
+   "n": 637,
+   "p": 2.4
+  },
+  "mars-utoci": {
+   "tmdb": "movie/75",
+   "h": 6.4,
+   "n": 6210,
+   "p": 9
+  },
+  "martan": {
+   "tmdb": "movie/286217",
+   "h": 7.7,
+   "n": 22345,
+   "p": 21
+  },
+  "matango": {
+   "tmdb": "movie/52302",
+   "h": 6.7,
+   "n": 110,
+   "p": 1.8
+  },
+  "matrix": {
+   "tmdb": "movie/603",
+   "h": 8.3,
+   "n": 29594,
+   "p": 47.8
+  },
+  "matrix-reloaded": {
+   "tmdb": "movie/604",
+   "h": 7.1,
+   "n": 12701,
+   "p": 16
+  },
+  "matrix-resurrections": {
+   "tmdb": "movie/624860",
+   "h": 6.3,
+   "n": 6978,
+   "p": 10.7
+  },
+  "matrix-revolutions": {
+   "tmdb": "movie/605",
+   "h": 6.8,
+   "n": 11469,
+   "p": 11.6
+  },
+  "mechanicky-pomeranc": {
+   "tmdb": "movie/185",
+   "h": 8.2,
+   "n": 14475,
+   "p": 14.7
+  },
+  "medium-serial": {
+   "tmdb": "tv/95403",
+   "h": 7.6,
+   "n": 1443,
+   "p": 12.7
+  },
+  "megamysl": {
+   "tmdb": "movie/38055",
+   "h": 7,
+   "n": 7894,
+   "p": 11.2
+  },
+  "melancholie": {
+   "tmdb": "movie/62215",
+   "h": 7.1,
+   "n": 4039,
+   "p": 4.1
+  },
+  "melanie-dar-zivota-a-smrti": {
+   "tmdb": "movie/375366",
+   "h": 6.6,
+   "n": 2302,
+   "p": 3
+  },
+  "memories": {
+   "tmdb": "movie/42994",
+   "h": 7.5,
+   "n": 643,
+   "p": 3.7
+  },
+  "mestecko-pines": {
+   "tmdb": "tv/53425",
+   "h": 6.9,
+   "n": 987,
+   "p": 14
+  },
+  "mestecko-prokletych": {
+   "tmdb": "movie/11773",
+   "h": 7.2,
+   "n": 540,
+   "p": 2.4
+  },
+  "mesto-ztracenych-deti": {
+   "tmdb": "movie/902",
+   "h": 7.3,
+   "n": 1310,
+   "p": 4.4
+  },
+  "metal-hurlant-chronicles": {
+   "tmdb": "tv/45658",
+   "h": 5.8,
+   "n": 71,
+   "p": 5.1
+  },
+  "metropolis": {
+   "tmdb": "movie/19",
+   "h": 8.1,
+   "n": 3303,
+   "p": 7.3
+  },
+  "metropolis-2001": {
+   "tmdb": "movie/9606",
+   "h": 7.2,
+   "n": 604,
+   "p": 3.6
+  },
+  "mickey-17": {
+   "tmdb": "movie/696506",
+   "h": 6.8,
+   "n": 4379,
+   "p": 14.5
+  },
+  "milacku-zmensil-jsem-deti": {
+   "tmdb": "movie/9354",
+   "h": 6.3,
+   "n": 3540,
+   "p": 5.9
+  },
+  "milacku-zvetsil-jsem-nase-dite": {
+   "tmdb": "movie/11158",
+   "h": 5.3,
+   "n": 1349,
+   "p": 3
+  },
+  "miluj-sveho-robota": {
+   "tmdb": "movie/795813",
+   "h": 6.7,
+   "n": 392,
+   "p": 2.1
+  },
+  "miluji-te-miluji-te": {
+   "tmdb": "movie/4798",
+   "h": 6.6,
+   "n": 110,
+   "p": 1.3
+  },
+  "mimo-zemstane-1": {
+   "tmdb": "movie/601796",
+   "h": 6.9,
+   "n": 617,
+   "p": 4.8
+  },
+  "mimo-zemstane-2": {
+   "tmdb": "movie/626412",
+   "h": 6.7,
+   "n": 881,
+   "p": 3.2
+  },
+  "ministerstvo-casu": {
+   "tmdb": "tv/62099",
+   "h": 7.6,
+   "n": 213,
+   "p": 13.4
+  },
+  "minority-report": {
+   "tmdb": "movie/180",
+   "h": 7.4,
+   "n": 10269,
+   "p": 11.1
+  },
+  "miracle-mile": {
+   "tmdb": "movie/24739",
+   "h": 6.9,
+   "n": 355,
+   "p": 2.1
+  },
+  "mise-na-mars": {
+   "tmdb": "movie/2067",
+   "h": 6,
+   "n": 1701,
+   "p": 2.8
+  },
+  "mise-odysseus": {
+   "tmdb": "tv/71969",
+   "h": 6.6,
+   "n": 89,
+   "p": 5.5
+  },
+  "misfits-zmetci": {
+   "tmdb": "tv/31295",
+   "h": 7.6,
+   "n": 1109,
+   "p": 20.3
+  },
+  "mlha": {
+   "tmdb": "movie/5876",
+   "h": 7,
+   "n": 6291,
+   "p": 8.8
+  },
+  "mobile-suit-gundam": {
+   "tmdb": "tv/21731",
+   "h": 7.9,
+   "n": 83,
+   "p": 15.2
+  },
+  "mobile-suit-gundam-wing": {
+   "tmdb": "tv/21730",
+   "h": 7.9,
+   "n": 123,
+   "p": 20.1
+  },
+  "moje-20-stoleti": {
+   "tmdb": "movie/49978",
+   "h": 6.5,
+   "n": 53,
+   "p": 0.9
+  },
+  "moje-holo-laska": {
+   "tmdb": "tv/96160",
+   "h": 8.5,
+   "n": 893,
+   "p": 4.6
+  },
+  "moje-zitrejsi-ja": {
+   "tmdb": "tv/271001",
+   "h": 6.7,
+   "n": 32,
+   "p": 3.7
+  },
+  "momo": {
+   "tmdb": "movie/2265",
+   "h": 7,
+   "n": 80,
+   "p": 2
+  },
+  "monstra-vs-vetrelci": {
+   "tmdb": "movie/15512",
+   "h": 6.3,
+   "n": 5248,
+   "p": 10.7
+  },
+  "monstrum": {
+   "tmdb": "movie/7191",
+   "h": 6.7,
+   "n": 8336,
+   "p": 7.1
+  },
+  "moon": {
+   "tmdb": "movie/17431",
+   "h": 7.6,
+   "n": 6740,
+   "p": 7.4
+  },
+  "moon-man": {
+   "tmdb": "movie/801803",
+   "h": 6.8,
+   "n": 121,
+   "p": 1.7
+  },
+  "more-klidu": {
+   "tmdb": "tv/96777",
+   "h": 7.6,
+   "n": 762,
+   "p": 9.2
+  },
+  "mork-a-mindy": {
+   "tmdb": "tv/2552",
+   "h": 7.1,
+   "n": 176,
+   "p": 26.3
+  },
+  "mothra": {
+   "tmdb": "movie/39410",
+   "h": 7.2,
+   "n": 200,
+   "p": 1.9
+  },
+  "mothra-vs-godzilla": {
+   "tmdb": "movie/1682",
+   "h": 7,
+   "n": 382,
+   "p": 2.9
+  },
+  "moucha": {
+   "tmdb": "movie/9426",
+   "h": 7.5,
+   "n": 5343,
+   "p": 9.8
+  },
+  "moucha-1958": {
+   "tmdb": "movie/11815",
+   "h": 7,
+   "n": 654,
+   "p": 2.8
+  },
+  "mrak": {
+   "tmdb": "movie/7456",
+   "h": 6.3,
+   "n": 133,
+   "p": 1.2
+  },
+  "muj-nepritel": {
+   "tmdb": "movie/11864",
+   "h": 7,
+   "n": 1174,
+   "p": 2.9
+  },
+  "muppets-z-vesmiru": {
+   "tmdb": "movie/10208",
+   "h": 6.1,
+   "n": 392,
+   "p": 2.5
+  },
+  "murderbot": {
+   "tmdb": "tv/241554",
+   "h": 7.3,
+   "n": 590,
+   "p": 12.4
+  },
+  "mutace": {
+   "tmdb": "movie/11542",
+   "h": 6.7,
+   "n": 845,
+   "p": 2.4
+  },
+  "mutant": {
+   "tmdb": "movie/1255",
+   "h": 7,
+   "n": 3359,
+   "p": 7.8
+  },
+  "mutant-1995": {
+   "tmdb": "movie/9348",
+   "h": 6,
+   "n": 2002,
+   "p": 5.9
+  },
+  "muz-ktery-spadl-na-zemi": {
+   "tmdb": "movie/991",
+   "h": 6.5,
+   "n": 644,
+   "p": 2.6
+  },
+  "muz-se-dvema-mozky": {
+   "tmdb": "movie/11591",
+   "h": 6.2,
+   "n": 521,
+   "p": 2.2
+  },
+  "muz-v-bilem-obleku": {
+   "tmdb": "movie/32568",
+   "h": 6.9,
+   "n": 222,
+   "p": 1.8
+  },
+  "muz-z-vysokeho-zamku": {
+   "tmdb": "tv/62017",
+   "h": 7.5,
+   "n": 1630,
+   "p": 29.6
+  },
+  "muzi-v-cernem": {
+   "tmdb": "movie/607",
+   "h": 7.2,
+   "n": 15601,
+   "p": 15.6
+  },
+  "muzi-v-cernem-2": {
+   "tmdb": "movie/608",
+   "h": 6.4,
+   "n": 11180,
+   "p": 9.8
+  },
+  "muzi-v-cernem-3": {
+   "tmdb": "movie/41154",
+   "h": 6.6,
+   "n": 11437,
+   "p": 9.2
+  },
+  "muzi-v-cernem-globalni-hrozba": {
+   "tmdb": "movie/479455",
+   "h": 5.9,
+   "n": 5665,
+   "p": 7.4
+  },
+  "mystery-men": {
+   "tmdb": "movie/9824",
+   "h": 5.9,
+   "n": 974,
+   "p": 3.2
+  },
+  "na-brehu": {
+   "tmdb": "movie/35412",
+   "h": 6.7,
+   "n": 272,
+   "p": 2.9
+  },
+  "na-hrane-zitrka": {
+   "tmdb": "movie/137113",
+   "h": 7.6,
+   "n": 15943,
+   "p": 17.4
+  },
+  "na-jeden-nadech": {
+   "tmdb": "movie/477489",
+   "h": 6.3,
+   "n": 888,
+   "p": 1.9
+  },
+  "na-komete": {
+   "tmdb": "movie/60948",
+   "h": 6.2,
+   "n": 33,
+   "p": 0.8
+  },
+  "na-skok-do-divociny": {
+   "tmdb": "movie/1327819",
+   "h": 8.1,
+   "n": 2634,
+   "p": 18.8
+  },
+  "na-stribrne-planete": {
+   "tmdb": "movie/27072",
+   "h": 7.6,
+   "n": 199,
+   "p": 2.2
+  },
+  "na-uteku": {
+   "tmdb": "tv/126485",
+   "h": 8.5,
+   "n": 322,
+   "p": 19
+  },
+  "nadace": {
+   "tmdb": "tv/93740",
+   "h": 7.7,
+   "n": 1915,
+   "p": 33.1
+  },
+  "nahradnici": {
+   "tmdb": "movie/19959",
+   "h": 6.2,
+   "n": 3661,
+   "p": 5.4
+  },
+  "nakaza": {
+   "tmdb": "movie/39538",
+   "h": 6.7,
+   "n": 6902,
+   "p": 6.9
+  },
+  "nausicaa": {
+   "tmdb": "movie/81",
+   "h": 7.9,
+   "n": 4327,
+   "p": 11.8
+  },
+  "navrat-do-budoucnosti": {
+   "tmdb": "movie/105",
+   "h": 8.3,
+   "n": 23019,
+   "p": 28.3
+  },
+  "navrat-do-budoucnosti-ii": {
+   "tmdb": "movie/165",
+   "h": 7.8,
+   "n": 14678,
+   "p": 12.2
+  },
+  "navrat-do-budoucnosti-iii": {
+   "tmdb": "movie/196",
+   "h": 7.5,
+   "n": 12145,
+   "p": 9.1
+  },
+  "navrat-godzilly": {
+   "tmdb": "movie/421467",
+   "h": 7.2,
+   "n": 369,
+   "p": 2.7
+  },
+  "navrat-jediho": {
+   "tmdb": "movie/1892",
+   "h": 7.9,
+   "n": 17737,
+   "p": 12
+  },
+  "navrat-ozivlych-mrtvol": {
+   "tmdb": "movie/10925",
+   "h": 7.2,
+   "n": 2425,
+   "p": 6.2
+  },
+  "navsteva-z-budoucnosti": {
+   "tmdb": "tv/73157",
+   "h": 7.1,
+   "n": 661,
+   "p": 13.4
+  },
+  "navstevnice-z-budoucnosti": {
+   "tmdb": "tv/5904",
+   "h": 7.6,
+   "n": 28,
+   "p": 3
+  },
+  "navstevnici": {
+   "tmdb": "tv/5464",
+   "h": 7.6,
+   "n": 27,
+   "p": 4.3
+  },
+  "nene": {
+   "tmdb": "movie/762504",
+   "h": 6.8,
+   "n": 5444,
+   "p": 9.8
+  },
+  "neon-genesis-evangelion": {
+   "tmdb": "tv/890",
+   "h": 8.6,
+   "n": 2235,
+   "p": 33.3
+  },
+  "neon-genesis-evangelion-the-end-of-evangelion": {
+   "tmdb": "movie/18491",
+   "h": 8.3,
+   "n": 2044,
+   "p": 18.3
+  },
+  "neopoustej-me": {
+   "tmdb": "movie/42188",
+   "h": 6.8,
+   "n": 2607,
+   "p": 3.6
+  },
+  "netvor-z-cerne-laguny": {
+   "tmdb": "movie/10973",
+   "h": 6.8,
+   "n": 921,
+   "p": 2.9
+  },
+  "neuveritelny-zmensujici-se-muz": {
+   "tmdb": "movie/31682",
+   "h": 7.5,
+   "n": 606,
+   "p": 2.1
+  },
+  "nevedomi": {
+   "tmdb": "movie/75612",
+   "h": 6.7,
+   "n": 12144,
+   "p": 10.8
+  },
+  "neviditelny": {
+   "tmdb": "movie/570670",
+   "h": 7.1,
+   "n": 6639,
+   "p": 7.1
+  },
+  "neviditelny-muz": {
+   "tmdb": "movie/10787",
+   "h": 7.5,
+   "n": 1028,
+   "p": 3.9
+  },
+  "nezmernost-noci": {
+   "tmdb": "movie/565743",
+   "h": 6.6,
+   "n": 1298,
+   "p": 3.2
+  },
+  "nikdo-te-nezachrani": {
+   "tmdb": "movie/820609",
+   "h": 6.7,
+   "n": 1697,
+   "p": 4.8
+  },
+  "nimona": {
+   "tmdb": "movie/961323",
+   "h": 7.8,
+   "n": 1575,
+   "p": 4.8
+  },
+  "nirvana": {
+   "tmdb": "movie/8765",
+   "h": 6.5,
+   "n": 327,
+   "p": 1.5
+  },
+  "noc-ozivlych-mrtvol": {
+   "tmdb": "movie/10331",
+   "h": 7.6,
+   "n": 2938,
+   "p": 8.9
+  },
+  "o-bi-o-ba-konec-civilizace": {
+   "tmdb": "movie/71933",
+   "h": 6.9,
+   "n": 99,
+   "p": 1
+  },
+  "o-divce-ktera-proskocila-casem": {
+   "tmdb": "movie/14069",
+   "h": 7.8,
+   "n": 2376,
+   "p": 5.6
+  },
+  "obi-wan-kenobi": {
+   "tmdb": "tv/92830",
+   "h": 7,
+   "n": 2465,
+   "p": 13.4
+  },
+  "ocelova-pest": {
+   "tmdb": "movie/39254",
+   "h": 7.2,
+   "n": 9820,
+   "p": 10.5
+  },
+  "ochranci": {
+   "tmdb": "tv/223876",
+   "h": 6.8,
+   "n": 44,
+   "p": 5.1
+  },
+  "odlouceni": {
+   "tmdb": "tv/95396",
+   "h": 8.4,
+   "n": 3227,
+   "p": 45.6
+  },
+  "ohen-v-oblacich": {
+   "tmdb": "movie/15613",
+   "h": 6.7,
+   "n": 783,
+   "p": 3.5
+  },
+  "okja": {
+   "tmdb": "movie/387426",
+   "h": 7.3,
+   "n": 4742,
+   "p": 4
+  },
+  "ona": {
+   "tmdb": "movie/152601",
+   "h": 7.8,
+   "n": 16002,
+   "p": 14.6
+  },
+  "oni-naklonovali-tyrona": {
+   "tmdb": "movie/736769",
+   "h": 6.5,
+   "n": 867,
+   "p": 2.9
+  },
+  "ono": {
+   "tmdb": "movie/11071",
+   "h": 6.8,
+   "n": 506,
+   "p": 2.6
+  },
+  "origin": {
+   "tmdb": "tv/82875",
+   "h": 7.1,
+   "n": 235,
+   "p": 6.1
+  },
+  "orphan-black": {
+   "tmdb": "tv/56296",
+   "h": 7.8,
+   "n": 1540,
+   "p": 24.5
+  },
+  "osm-dni": {
+   "tmdb": "tv/82807",
+   "h": 5.8,
+   "n": 63,
+   "p": 4.4
+  },
+  "osmosis": {
+   "tmdb": "tv/85424",
+   "h": 5.5,
+   "n": 80,
+   "p": 4.8
+  },
+  "ostrov": {
+   "tmdb": "movie/1635",
+   "h": 6.7,
+   "n": 6258,
+   "p": 7
+  },
+  "osudovy-dotek": {
+   "tmdb": "movie/1954",
+   "h": 7.6,
+   "n": 8832,
+   "p": 9.1
+  },
+  "otevri-oci": {
+   "tmdb": "movie/1902",
+   "h": 7.5,
+   "n": 1296,
+   "p": 2.7
+  },
+  "outland": {
+   "tmdb": "movie/10540",
+   "h": 6.4,
+   "n": 753,
+   "p": 2.1
+  },
+  "pacific-rim-utok-na-zemi": {
+   "tmdb": "movie/68726",
+   "h": 7,
+   "n": 14154,
+   "p": 12.9
+  },
+  "palm-springs": {
+   "tmdb": "movie/587792",
+   "h": 7.3,
+   "n": 4100,
+   "p": 7.8
+  },
+  "pan-casu": {
+   "tmdb": "tv/57243",
+   "h": 7.6,
+   "n": 3552,
+   "p": 132.1
+  },
+  "pan-casu-a-dalekove": {
+   "tmdb": "movie/26581",
+   "h": 5.7,
+   "n": 134,
+   "p": 1.6
+  },
+  "pan-nikdo": {
+   "tmdb": "movie/31011",
+   "h": 7.8,
+   "n": 6510,
+   "p": 5.5
+  },
+  "pan-tau": {
+   "tmdb": "tv/54309",
+   "h": 7.1,
+   "n": 18,
+   "p": 7.6
+  },
+  "pane-vy-jste-vdova": {
+   "tmdb": "movie/160170",
+   "h": 7,
+   "n": 31,
+   "p": 0.6
+  },
+  "pani-casu": {
+   "tmdb": "movie/22501",
+   "h": 7.2,
+   "n": 211,
+   "p": 1.9
+  },
+  "pantheon": {
+   "tmdb": "tv/195339",
+   "h": 8.2,
+   "n": 326,
+   "p": 15.4
+  },
+  "paprika": {
+   "tmdb": "movie/4977",
+   "h": 7.8,
+   "n": 3137,
+   "p": 7.8
+  },
+  "paradox-casu": {
+   "tmdb": "movie/206487",
+   "h": 7.4,
+   "n": 7580,
+   "p": 8.3
+  },
+  "paralely": {
+   "tmdb": "tv/118906",
+   "h": 7.6,
+   "n": 172,
+   "p": 3.4
+  },
+  "parasyte-the-grey": {
+   "tmdb": "tv/208825",
+   "h": 7.4,
+   "n": 365,
+   "p": 6.6
+  },
+  "parasyte-the-maxim": {
+   "tmdb": "tv/61459",
+   "h": 8.3,
+   "n": 1511,
+   "p": 27
+  },
+  "pasazeri": {
+   "tmdb": "movie/274870",
+   "h": 7,
+   "n": 14793,
+   "p": 6.5
+  },
+  "patlabor-the-movie": {
+   "tmdb": "movie/14571",
+   "h": 6.9,
+   "n": 207,
+   "p": 1.9
+  },
+  "paty-element": {
+   "tmdb": "movie/18",
+   "h": 7.6,
+   "n": 12499,
+   "p": 17.5
+  },
+  "paul": {
+   "tmdb": "movie/39513",
+   "h": 6.8,
+   "n": 6615,
+   "p": 5.5
+  },
+  "people-of-earth": {
+   "tmdb": "tv/67831",
+   "h": 7,
+   "n": 119,
+   "p": 4
+  },
+  "per-aspera-ad-astra": {
+   "tmdb": "movie/1359005",
+   "h": 8.2,
+   "n": 117,
+   "p": 2.2
+  },
+  "pet-milionu-let-k-zemi": {
+   "tmdb": "movie/26912",
+   "h": 6.6,
+   "n": 292,
+   "p": 2.2
+  },
+  "pi": {
+   "tmdb": "movie/473",
+   "h": 7.1,
+   "n": 2680,
+   "p": 3.7
+  },
+  "pixely": {
+   "tmdb": "movie/257344",
+   "h": 5.8,
+   "n": 8362,
+   "p": 13.1
+  },
+  "planeta-51": {
+   "tmdb": "movie/16866",
+   "h": 5.9,
+   "n": 2275,
+   "p": 4.2
+  },
+  "planeta-bouri": {
+   "tmdb": "movie/49164",
+   "h": 5.6,
+   "n": 57,
+   "p": 0.9
+  },
+  "planeta-opic": {
+   "tmdb": "movie/871",
+   "h": 7.7,
+   "n": 4246,
+   "p": 8
+  },
+  "planeta-opic-2001": {
+   "tmdb": "movie/869",
+   "h": 5.8,
+   "n": 4665,
+   "p": 6.4
+  },
+  "planeta-pokladu": {
+   "tmdb": "movie/9016",
+   "h": 7.6,
+   "n": 4857,
+   "p": 9.5
+  },
+  "planeta-upiru": {
+   "tmdb": "movie/17921",
+   "h": 6.4,
+   "n": 269,
+   "p": 1.1
+  },
+  "planetes": {
+   "tmdb": "tv/34102",
+   "h": 7.9,
+   "n": 94,
+   "p": 11.7
+  },
+  "platforma": {
+   "tmdb": "movie/619264",
+   "h": 7,
+   "n": 8238,
+   "p": 6.3
+  },
+  "pluribus": {
+   "tmdb": "tv/225171",
+   "h": 7.9,
+   "n": 1285,
+   "p": 17.9
+  },
+  "pocatek": {
+   "tmdb": "movie/27205",
+   "h": 8.4,
+   "n": 41101,
+   "p": 74.4
+  },
+  "pod-kuzi": {
+   "tmdb": "movie/97370",
+   "h": 6.1,
+   "n": 4065,
+   "p": 5.7
+  },
+  "pod-vodou": {
+   "tmdb": "movie/443791",
+   "h": 6.3,
+   "n": 3761,
+   "p": 5.5
+  },
+  "podivna-veda": {
+   "tmdb": "movie/11814",
+   "h": 6.5,
+   "n": 1654,
+   "p": 3.9
+  },
+  "pontypool": {
+   "tmdb": "movie/23963",
+   "h": 6.4,
+   "n": 771,
+   "p": 1.6
+  },
+  "posledni-bitva": {
+   "tmdb": "movie/19184",
+   "h": 6.3,
+   "n": 183,
+   "p": 2.4
+  },
+  "posledni-hvezdny-bojovnik": {
+   "tmdb": "movie/11884",
+   "h": 6.6,
+   "n": 840,
+   "p": 3
+  },
+  "possessor": {
+   "tmdb": "movie/435615",
+   "h": 6.4,
+   "n": 1166,
+   "p": 3.5
+  },
+  "potomci-lidi": {
+   "tmdb": "movie/9693",
+   "h": 7.6,
+   "n": 8421,
+   "p": 10.4
+  },
+  "pozemstan": {
+   "tmdb": "movie/13363",
+   "h": 7.6,
+   "n": 3187,
+   "p": 6.2
+  },
+  "pozemstanky-jsou-lehce-k-mani": {
+   "tmdb": "movie/2210",
+   "h": 5.7,
+   "n": 448,
+   "p": 2.5
+  },
+  "pravek-utoci": {
+   "tmdb": "tv/10268",
+   "h": 7.5,
+   "n": 363,
+   "p": 13.6
+  },
+  "predator": {
+   "tmdb": "movie/106",
+   "h": 7.6,
+   "n": 9813,
+   "p": 15.1
+  },
+  "predator-2": {
+   "tmdb": "movie/169",
+   "h": 6.3,
+   "n": 4153,
+   "p": 7.9
+  },
+  "predator-korist": {
+   "tmdb": "movie/766507",
+   "h": 7.6,
+   "n": 8217,
+   "p": 11
+  },
+  "predator-nebezpecne-uzemi": {
+   "tmdb": "movie/1242898",
+   "h": 7.8,
+   "n": 4031,
+   "p": 13.3
+  },
+  "predator-zabijak-zabijaku": {
+   "tmdb": "movie/1376434",
+   "h": 7.8,
+   "n": 1422,
+   "p": 5.9
+  },
+  "predatori": {
+   "tmdb": "movie/34851",
+   "h": 6.3,
+   "n": 4908,
+   "p": 6.5
+  },
+  "prichozi": {
+   "tmdb": "movie/329865",
+   "h": 7.6,
+   "n": 20432,
+   "p": 28.5
+  },
+  "pripad-pro-zacinajiciho-kata": {
+   "tmdb": "movie/212761",
+   "h": 7,
+   "n": 28,
+   "p": 1.5
+  },
+  "pritazlivost": {
+   "tmdb": "movie/401513",
+   "h": 6.6,
+   "n": 971,
+   "p": 2.9
+  },
+  "problem-tri-teles": {
+   "tmdb": "tv/108545",
+   "h": 7.5,
+   "n": 1809,
+   "p": 21.2
+  },
+  "probudim-se-vcera": {
+   "tmdb": "movie/140713",
+   "h": 6.1,
+   "n": 22,
+   "p": 0.4
+  },
+  "projekt-adam": {
+   "tmdb": "movie/696806",
+   "h": 7,
+   "n": 5352,
+   "p": 8.2
+  },
+  "projekt-lazarus": {
+   "tmdb": "tv/194567",
+   "h": 7.1,
+   "n": 247,
+   "p": 8.3
+  },
+  "projekt-ufo": {
+   "tmdb": "tv/252591",
+   "h": 6.5,
+   "n": 39,
+   "p": 3.6
+  },
+  "proklatci": {
+   "tmdb": "movie/71701",
+   "h": 6.3,
+   "n": 136,
+   "p": 0.9
+  },
+  "prokleti-bohu": {
+   "tmdb": "movie/5552",
+   "h": 5.7,
+   "n": 489,
+   "p": 2.1
+  },
+  "prometheus": {
+   "tmdb": "movie/70981",
+   "h": 6.6,
+   "n": 13949,
+   "p": 12
+  },
+  "prominte-ze-rusim": {
+   "tmdb": "movie/424781",
+   "h": 6.8,
+   "n": 1926,
+   "p": 4.7
+  },
+  "propast": {
+   "tmdb": "movie/2756",
+   "h": 7.4,
+   "n": 3724,
+   "p": 7.4
+  },
+  "proroctvi": {
+   "tmdb": "movie/13811",
+   "h": 6.3,
+   "n": 6138,
+   "p": 6.6
+  },
+  "prospektor": {
+   "tmdb": "movie/506072",
+   "h": 6.2,
+   "n": 1078,
+   "p": 2.3
+  },
+  "prvni-muzi-na-mesici": {
+   "tmdb": "movie/34276",
+   "h": 6.3,
+   "n": 156,
+   "p": 1.5
+  },
+  "prvnich-100": {
+   "tmdb": "tv/48866",
+   "h": 7.9,
+   "n": 8930,
+   "p": 57.6
+  },
+  "psi-srdce": {
+   "tmdb": "movie/43680",
+   "h": 7.9,
+   "n": 220,
+   "p": 1.8
+  },
+  "psycho-pass": {
+   "tmdb": "tv/43865",
+   "h": 7.8,
+   "n": 513,
+   "p": 25.7
+  },
+  "pulnocni-dite": {
+   "tmdb": "movie/245703",
+   "h": 6.3,
+   "n": 2162,
+   "p": 3.3
+  },
+  "quantum-leap": {
+   "tmdb": "tv/4018",
+   "h": 8,
+   "n": 835,
+   "p": 51.1
+  },
+  "quark": {
+   "tmdb": "tv/1521",
+   "h": 6.8,
+   "n": 23,
+   "p": 3.3
+  },
+  "quatermass-2": {
+   "tmdb": "movie/26278",
+   "h": 6.4,
+   "n": 159,
+   "p": 1.4
+  },
+  "quatermass-experiment": {
+   "tmdb": "tv/352",
+   "h": 6.6,
+   "n": 17,
+   "p": 2.9
+  },
+  "raised-by-wolves": {
+   "tmdb": "tv/85723",
+   "h": 7.5,
+   "n": 1905,
+   "p": 11.5
+  },
+  "raketak": {
+   "tmdb": "movie/718789",
+   "h": 6.8,
+   "n": 4059,
+   "p": 6.7
+  },
+  "rampa": {
+   "tmdb": "movie/662",
+   "h": 7.8,
+   "n": 1091,
+   "p": 2.2
+  },
+  "raumpatrouille-orion": {
+   "tmdb": "tv/13834",
+   "h": 7.9,
+   "n": 37,
+   "p": 3.5
+  },
+  "re-animator": {
+   "tmdb": "movie/1694",
+   "h": 7.1,
+   "n": 1793,
+   "p": 3.2
+  },
+  "ready-player-one-hra-zacina": {
+   "tmdb": "movie/333339",
+   "h": 7.6,
+   "n": 17791,
+   "p": 16.6
+  },
+  "real-genius": {
+   "tmdb": "movie/14370",
+   "h": 6.7,
+   "n": 542,
+   "p": 2.6
+  },
+  "redline": {
+   "tmdb": "movie/71883",
+   "h": 7.6,
+   "n": 631,
+   "p": 2.9
+  },
+  "renaissance": {
+   "tmdb": "movie/9389",
+   "h": 6.5,
+   "n": 311,
+   "p": 3.3
+  },
+  "repo-man": {
+   "tmdb": "movie/13820",
+   "h": 6.6,
+   "n": 741,
+   "p": 3
+  },
+  "reset": {
+   "tmdb": "tv/155441",
+   "h": 8.1,
+   "n": 134,
+   "p": 5.9
+  },
+  "resident-evil": {
+   "tmdb": "movie/1576",
+   "h": 6.7,
+   "n": 7429,
+   "p": 6.4
+  },
+  "rick-a-morty": {
+   "tmdb": "tv/60625",
+   "h": 8.7,
+   "n": 11698,
+   "p": 114.6
+  },
+  "riddick": {
+   "tmdb": "movie/87421",
+   "h": 6.3,
+   "n": 4659,
+   "p": 6.3
+  },
+  "riddick-kronika-temna": {
+   "tmdb": "movie/2789",
+   "h": 6.6,
+   "n": 4789,
+   "p": 3.8
+  },
+  "rikali-mi-dzigu": {
+   "tmdb": "movie/364433",
+   "h": 7.4,
+   "n": 2631,
+   "p": 2.2
+  },
+  "robinson-crusoe-na-marsu": {
+   "tmdb": "movie/7348",
+   "h": 6.3,
+   "n": 164,
+   "p": 1.4
+  },
+  "robinsonovi": {
+   "tmdb": "movie/1267",
+   "h": 7,
+   "n": 3323,
+   "p": 7.8
+  },
+  "robocop": {
+   "tmdb": "movie/5548",
+   "h": 7.4,
+   "n": 6177,
+   "p": 9.3
+  },
+  "robocop-2014": {
+   "tmdb": "movie/97020",
+   "h": 5.9,
+   "n": 6162,
+   "p": 6
+  },
+  "robot-a-frank": {
+   "tmdb": "movie/84329",
+   "h": 6.9,
+   "n": 1228,
+   "p": 2.3
+  },
+  "robot-a-pes": {
+   "tmdb": "movie/838240",
+   "h": 8,
+   "n": 900,
+   "p": 4.9
+  },
+  "roboti": {
+   "tmdb": "movie/9928",
+   "h": 6.5,
+   "n": 5182,
+   "p": 8.2
+  },
+  "rocky-horror-picture-show": {
+   "tmdb": "movie/36685",
+   "h": 7.4,
+   "n": 3380,
+   "p": 6.9
+  },
+  "rodan": {
+   "tmdb": "movie/19742",
+   "h": 6.5,
+   "n": 200,
+   "p": 2
+  },
+  "rodina-na-baterky": {
+   "tmdb": "movie/501929",
+   "h": 7.8,
+   "n": 3646,
+   "p": 8.8
+  },
+  "rodiny-jako-ta-nase": {
+   "tmdb": "tv/211624",
+   "h": 6.8,
+   "n": 33,
+   "p": 3.7
+  },
+  "rogue-one-star-wars-story": {
+   "tmdb": "movie/330459",
+   "h": 7.5,
+   "n": 17136,
+   "p": 11.3
+  },
+  "roklina": {
+   "tmdb": "movie/950396",
+   "h": 7.7,
+   "n": 4538,
+   "p": 14.3
+  },
+  "roky-a-roky": {
+   "tmdb": "tv/87104",
+   "h": 7.5,
+   "n": 415,
+   "p": 7.1
+  },
+  "rollerball": {
+   "tmdb": "movie/11484",
+   "h": 6.3,
+   "n": 671,
+   "p": 2.6
+  },
+  "ropna-plosina": {
+   "tmdb": "tv/112581",
+   "h": 6.6,
+   "n": 257,
+   "p": 7.5
+  },
+  "rozbity-robot-ron": {
+   "tmdb": "movie/482321",
+   "h": 7.8,
+   "n": 2137,
+   "p": 5
+  },
+  "roztrzity-profesor": {
+   "tmdb": "movie/17984",
+   "h": 6.5,
+   "n": 212,
+   "p": 2.1
+  },
+  "rytir-v-cernem": {
+   "tmdb": "tv/137040",
+   "h": 7.4,
+   "n": 330,
+   "p": 5.7
+  },
+  "sapphire-a-steel": {
+   "tmdb": "tv/2697",
+   "h": 7,
+   "n": 28,
+   "p": 7.3
+  },
+  "scanners": {
+   "tmdb": "movie/9538",
+   "h": 6.7,
+   "n": 1485,
+   "p": 3.6
+  },
+  "scavengers-reign": {
+   "tmdb": "tv/204154",
+   "h": 8.5,
+   "n": 496,
+   "p": 14.6
+  },
+  "screamers-hlasy-z-podzemi": {
+   "tmdb": "movie/9102",
+   "h": 6.3,
+   "n": 647,
+   "p": 2
+  },
+  "sense8": {
+   "tmdb": "tv/61664",
+   "h": 7.7,
+   "n": 2003,
+   "p": 16
+  },
+  "seobok": {
+   "tmdb": "movie/586047",
+   "h": 7.1,
+   "n": 275,
+   "p": 2.4
+  },
+  "serenity": {
+   "tmdb": "movie/16320",
+   "h": 7.4,
+   "n": 4123,
+   "p": 6
+  },
+  "serial-experiments-lain": {
+   "tmdb": "tv/1087",
+   "h": 8.2,
+   "n": 682,
+   "p": 12.1
+  },
+  "sexmise": {
+   "tmdb": "movie/19673",
+   "h": 7.2,
+   "n": 358,
+   "p": 3.9
+  },
+  "seznamte-se-s-davem": {
+   "tmdb": "movie/11260",
+   "h": 5.3,
+   "n": 1636,
+   "p": 3.3
+  },
+  "signal-2016": {
+   "tmdb": "tv/64840",
+   "h": 8.1,
+   "n": 219,
+   "p": 32.7
+  },
+  "signal-2024": {
+   "tmdb": "tv/241473",
+   "h": 6.3,
+   "n": 202,
+   "p": 7.2
+  },
+  "signal-z-neznama": {
+   "tmdb": "movie/242095",
+   "h": 6,
+   "n": 1975,
+   "p": 2.4
+  },
+  "sila-zivota": {
+   "tmdb": "movie/11954",
+   "h": 6.2,
+   "n": 815,
+   "p": 4.8
+  },
+  "sileny-buh": {
+   "tmdb": "movie/846867",
+   "h": 6.8,
+   "n": 633,
+   "p": 2.6
+  },
+  "sileny-max": {
+   "tmdb": "movie/9659",
+   "h": 6.7,
+   "n": 5281,
+   "p": 8.5
+  },
+  "sileny-max-2": {
+   "tmdb": "movie/8810",
+   "h": 7.4,
+   "n": 4469,
+   "p": 6.3
+  },
+  "silo": {
+   "tmdb": "tv/125988",
+   "h": 8.2,
+   "n": 3012,
+   "p": 69.1
+  },
+  "sin-godzilla": {
+   "tmdb": "movie/315011",
+   "h": 7.3,
+   "n": 1764,
+   "p": 11.8
+  },
+  "sisouni-v-new-yorku": {
+   "tmdb": "movie/9612",
+   "h": 5.5,
+   "n": 1116,
+   "p": 4.8
+  },
+  "sisyfos-mytus": {
+   "tmdb": "tv/113622",
+   "h": 7.1,
+   "n": 137,
+   "p": 10.3
+  },
+  "skutecni-lide": {
+   "tmdb": "tv/43058",
+   "h": 7.5,
+   "n": 135,
+   "p": 5.9
+  },
+  "smrtici-avalon": {
+   "tmdb": "movie/10881",
+   "h": 6.5,
+   "n": 375,
+   "p": 1.5
+  },
+  "smrtihlav": {
+   "tmdb": "movie/2666",
+   "h": 7.3,
+   "n": 3498,
+   "p": 7.6
+  },
+  "smycka": {
+   "tmdb": "movie/264397",
+   "h": 6.8,
+   "n": 202,
+   "p": 1.3
+  },
+  "snowpiercer-serial": {
+   "tmdb": "tv/79680",
+   "h": 7.3,
+   "n": 1548,
+   "p": 33.5
+  },
+  "solaris": {
+   "tmdb": "movie/593",
+   "h": 7.8,
+   "n": 1974,
+   "p": 4.8
+  },
+  "solaris-2002": {
+   "tmdb": "movie/2103",
+   "h": 6,
+   "n": 1578,
+   "p": 3.4
+  },
+  "solarni-protipoly": {
+   "tmdb": "tv/97645",
+   "h": 7.8,
+   "n": 706,
+   "p": 35.1
+  },
+  "solo-star-wars-story": {
+   "tmdb": "movie/348350",
+   "h": 6.5,
+   "n": 9759,
+   "p": 8.8
+  },
+  "someday-or-one-day": {
+   "tmdb": "tv/95717",
+   "h": 9,
+   "n": 60,
+   "p": 8.9
+  },
+  "sousedska-hlidka": {
+   "tmdb": "movie/80035",
+   "h": 5.6,
+   "n": 2595,
+   "p": 2.9
+  },
+  "soylent-green": {
+   "tmdb": "movie/12101",
+   "h": 6.9,
+   "n": 1550,
+   "p": 4.6
+  },
+  "spac": {
+   "tmdb": "movie/11561",
+   "h": 6.8,
+   "n": 886,
+   "p": 2.8
+  },
+  "space-1999": {
+   "tmdb": "tv/134",
+   "h": 7.1,
+   "n": 173,
+   "p": 22.8
+  },
+  "space-dandy": {
+   "tmdb": "tv/60874",
+   "h": 7.5,
+   "n": 145,
+   "p": 20
+  },
+  "space-jam": {
+   "tmdb": "movie/2300",
+   "h": 6.8,
+   "n": 6706,
+   "p": 7.1
+  },
+  "space-precinct": {
+   "tmdb": "tv/3129",
+   "h": 6.1,
+   "n": 25,
+   "p": 9.4
+  },
+  "spacecamp": {
+   "tmdb": "movie/13766",
+   "h": 5.9,
+   "n": 223,
+   "p": 1.6
+  },
+  "spartakus-and-the-sun-beneath-the-sea": {
+   "tmdb": "tv/12407",
+   "h": 8.1,
+   "n": 43,
+   "p": 8.8
+  },
+  "spasitel": {
+   "tmdb": "movie/687163",
+   "h": 8.6,
+   "n": 9391,
+   "p": 72.7
+  },
+  "spectral": {
+   "tmdb": "movie/324670",
+   "h": 6.6,
+   "n": 2199,
+   "p": 4
+  },
+  "spletenec": {
+   "tmdb": "movie/37707",
+   "h": 5.9,
+   "n": 2587,
+   "p": 4.7
+  },
+  "spolecnik": {
+   "tmdb": "movie/1084199",
+   "h": 7,
+   "n": 2895,
+   "p": 12.1
+  },
+  "spravci-osudu": {
+   "tmdb": "movie/38050",
+   "h": 6.8,
+   "n": 5249,
+   "p": 5.8
+  },
+  "sputnik": {
+   "tmdb": "movie/594718",
+   "h": 6.5,
+   "n": 1065,
+   "p": 2.9
+  },
+  "stalker": {
+   "tmdb": "movie/1398",
+   "h": 8.1,
+   "n": 2724,
+   "p": 7.9
+  },
+  "star-cops": {
+   "tmdb": "tv/238",
+   "h": 6.4,
+   "n": 17,
+   "p": 4.2
+  },
+  "star-trek": {
+   "tmdb": "tv/253",
+   "h": 8,
+   "n": 1628,
+   "p": 73.5
+  },
+  "star-trek-2009": {
+   "tmdb": "movie/13475",
+   "h": 7.4,
+   "n": 10965,
+   "p": 11.2
+  },
+  "star-trek-akademie-hvezdne-flotily": {
+   "tmdb": "tv/223530",
+   "h": 5.4,
+   "n": 273,
+   "p": 8.9
+  },
+  "star-trek-animovany-serial": {
+   "tmdb": "tv/1992",
+   "h": 6.8,
+   "n": 197,
+   "p": 8.7
+  },
+  "star-trek-deep-space-nine": {
+   "tmdb": "tv/580",
+   "h": 7.9,
+   "n": 1073,
+   "p": 77.3
+  },
+  "star-trek-discovery": {
+   "tmdb": "tv/67198",
+   "h": 6.9,
+   "n": 2164,
+   "p": 52.8
+  },
+  "star-trek-do-neznama": {
+   "tmdb": "movie/188927",
+   "h": 6.8,
+   "n": 7447,
+   "p": 8.5
+  },
+  "star-trek-do-temnoty": {
+   "tmdb": "movie/54138",
+   "h": 7.3,
+   "n": 10089,
+   "p": 8.1
+  },
+  "star-trek-enterprise": {
+   "tmdb": "tv/314",
+   "h": 7.5,
+   "n": 1024,
+   "p": 54.4
+  },
+  "star-trek-fenomen": {
+   "tmdb": "tv/106393",
+   "h": 7.2,
+   "n": 214,
+   "p": 18.8
+  },
+  "star-trek-film": {
+   "tmdb": "movie/152",
+   "h": 6.5,
+   "n": 2086,
+   "p": 6.7
+  },
+  "star-trek-generace": {
+   "tmdb": "movie/193",
+   "h": 6.5,
+   "n": 1609,
+   "p": 3.2
+  },
+  "star-trek-iii-patrani-po-spockovi": {
+   "tmdb": "movie/157",
+   "h": 6.6,
+   "n": 1643,
+   "p": 2.8
+  },
+  "star-trek-iv-cesta-domu": {
+   "tmdb": "movie/168",
+   "h": 7.2,
+   "n": 1785,
+   "p": 4.8
+  },
+  "star-trek-khanuv-hnev": {
+   "tmdb": "movie/154",
+   "h": 7.5,
+   "n": 2309,
+   "p": 4.8
+  },
+  "star-trek-lower-decks": {
+   "tmdb": "tv/85948",
+   "h": 7.7,
+   "n": 512,
+   "p": 30.8
+  },
+  "star-trek-nemesis": {
+   "tmdb": "movie/201",
+   "h": 6.3,
+   "n": 1706,
+   "p": 4.4
+  },
+  "star-trek-nova-generace": {
+   "tmdb": "tv/655",
+   "h": 8.4,
+   "n": 1934,
+   "p": 98.3
+  },
+  "star-trek-picard": {
+   "tmdb": "tv/85949",
+   "h": 7.2,
+   "n": 2005,
+   "p": 34.6
+  },
+  "star-trek-prvni-kontakt": {
+   "tmdb": "movie/199",
+   "h": 7.3,
+   "n": 2105,
+   "p": 5.4
+  },
+  "star-trek-short-treks": {
+   "tmdb": "tv/82491",
+   "h": 6.4,
+   "n": 119,
+   "p": 7.1
+  },
+  "star-trek-strange-new-worlds": {
+   "tmdb": "tv/103516",
+   "h": 7.9,
+   "n": 905,
+   "p": 37.1
+  },
+  "star-trek-v-nejzazsi-hranice": {
+   "tmdb": "movie/172",
+   "h": 5.7,
+   "n": 1401,
+   "p": 4.8
+  },
+  "star-trek-vi-neobjevena-zeme": {
+   "tmdb": "movie/174",
+   "h": 7,
+   "n": 1528,
+   "p": 3.8
+  },
+  "star-trek-voyager": {
+   "tmdb": "tv/1855",
+   "h": 7.8,
+   "n": 1207,
+   "p": 87
+  },
+  "star-trek-vzpoura": {
+   "tmdb": "movie/200",
+   "h": 6.5,
+   "n": 1450,
+   "p": 4.7
+  },
+  "star-wars-bludna-banda": {
+   "tmdb": "tv/202879",
+   "h": 6.8,
+   "n": 529,
+   "p": 12.2
+  },
+  "star-wars-clone-wars-2003": {
+   "tmdb": "tv/3122",
+   "h": 7.8,
+   "n": 532,
+   "p": 12.7
+  },
+  "star-wars-dobrodruzstvi-mladych-jediu": {
+   "tmdb": "tv/202998",
+   "h": 4.6,
+   "n": 35,
+   "p": 20
+  },
+  "star-wars-epizoda-i-skryta-hrozba": {
+   "tmdb": "movie/1893",
+   "h": 6.6,
+   "n": 16598,
+   "p": 12.1
+  },
+  "star-wars-epizoda-ii-klony-utoci": {
+   "tmdb": "movie/1894",
+   "h": 6.6,
+   "n": 15048,
+   "p": 9.8
+  },
+  "star-wars-epizoda-iii-pomsta-sithu": {
+   "tmdb": "movie/1895",
+   "h": 7.5,
+   "n": 15678,
+   "p": 11.2
+  },
+  "star-wars-klonove-valky": {
+   "tmdb": "tv/4194",
+   "h": 8.5,
+   "n": 2501,
+   "p": 81.9
+  },
+  "star-wars-nova-nadeje": {
+   "tmdb": "movie/11",
+   "h": 8.2,
+   "n": 23390,
+   "p": 32.3
+  },
+  "star-wars-odboj": {
+   "tmdb": "tv/79093",
+   "h": 6.1,
+   "n": 188,
+   "p": 19.1
+  },
+  "star-wars-posledni-z-jediu": {
+   "tmdb": "movie/181808",
+   "h": 6.7,
+   "n": 17026,
+   "p": 19.3
+  },
+  "star-wars-povstalci": {
+   "tmdb": "tv/60554",
+   "h": 7.7,
+   "n": 1070,
+   "p": 36.8
+  },
+  "star-wars-pribehy-rytiru-jedi": {
+   "tmdb": "tv/203085",
+   "h": 7.9,
+   "n": 536,
+   "p": 8.2
+  },
+  "star-wars-pribehy-z-imperia": {
+   "tmdb": "tv/251091",
+   "h": 7.3,
+   "n": 262,
+   "p": 5.8
+  },
+  "star-wars-sila-se-probouzi": {
+   "tmdb": "movie/140607",
+   "h": 7.2,
+   "n": 21299,
+   "p": 15.1
+  },
+  "star-wars-vadna-varka": {
+   "tmdb": "tv/105971",
+   "h": 8.1,
+   "n": 1238,
+   "p": 22
+  },
+  "star-wars-vize": {
+   "tmdb": "tv/114478",
+   "h": 7.1,
+   "n": 512,
+   "p": 19.9
+  },
+  "star-wars-vzestup-skywalkera": {
+   "tmdb": "movie/181812",
+   "h": 6.2,
+   "n": 11475,
+   "p": 14.3
+  },
+  "starman": {
+   "tmdb": "movie/9663",
+   "h": 6.9,
+   "n": 1100,
+   "p": 3
+  },
+  "station-eleven": {
+   "tmdb": "tv/90972",
+   "h": 7,
+   "n": 487,
+   "p": 9
+  },
+  "steins-gate": {
+   "tmdb": "tv/42509",
+   "h": 8.5,
+   "n": 1052,
+   "p": 24.7
+  },
+  "stoparuv-pruvodce-po-galaxii": {
+   "tmdb": "movie/7453",
+   "h": 6.7,
+   "n": 4506,
+   "p": 6.6
+  },
+  "stoparuv-pruvodce-serial": {
+   "tmdb": "tv/2048",
+   "h": 8,
+   "n": 50,
+   "p": 10.1
+  },
+  "stranger-things": {
+   "tmdb": "tv/66732",
+   "h": 8.5,
+   "n": 22342,
+   "p": 111.3
+  },
+  "strazci-galaxie": {
+   "tmdb": "movie/118340",
+   "h": 7.9,
+   "n": 30890,
+   "p": 17.4
+  },
+  "strazci-watchmen": {
+   "tmdb": "movie/13183",
+   "h": 7.4,
+   "n": 10524,
+   "p": 9.7
+  },
+  "stroj-casu": {
+   "tmdb": "movie/2134",
+   "h": 7.4,
+   "n": 982,
+   "p": 3.7
+  },
+  "stroj-casu-2002": {
+   "tmdb": "movie/2135",
+   "h": 6.4,
+   "n": 2765,
+   "p": 4.9
+  },
+  "stvoritel": {
+   "tmdb": "movie/670292",
+   "h": 7,
+   "n": 4380,
+   "p": 10
+  },
+  "substance": {
+   "tmdb": "movie/933260",
+   "h": 7.1,
+   "n": 6980,
+   "p": 19.8
+  },
+  "sunshine": {
+   "tmdb": "movie/1272",
+   "h": 7,
+   "n": 4618,
+   "p": 7.6
+  },
+  "super-8": {
+   "tmdb": "movie/37686",
+   "h": 6.8,
+   "n": 7479,
+   "p": 7.2
+  },
+  "supergen": {
+   "tmdb": "tv/158141",
+   "h": 7.4,
+   "n": 288,
+   "p": 5.1
+  },
+  "survivors": {
+   "tmdb": "tv/4351",
+   "h": 7.8,
+   "n": 26,
+   "p": 8.8
+  },
+  "svet-budoucnosti": {
+   "tmdb": "movie/10640",
+   "h": 5.8,
+   "n": 387,
+   "p": 5.2
+  },
+  "svet-na-drate": {
+   "tmdb": "tv/86449",
+   "h": 7.3,
+   "n": 89,
+   "p": 3.5
+  },
+  "svet-podle-prota": {
+   "tmdb": "movie/167",
+   "h": 7.2,
+   "n": 2974,
+   "p": 4
+  },
+  "svet-za-sto-let": {
+   "tmdb": "movie/3596",
+   "h": 6.4,
+   "n": 241,
+   "p": 1.2
+  },
+  "svetova-valka-z": {
+   "tmdb": "movie/72190",
+   "h": 6.9,
+   "n": 17455,
+   "p": 14.6
+  },
+  "swallowed-star": {
+   "tmdb": "tv/101172",
+   "h": 8.6,
+   "n": 51,
+   "p": 47.9
+  },
+  "symptom-pandorum": {
+   "tmdb": "movie/19898",
+   "h": 6.6,
+   "n": 2853,
+   "p": 3.8
+  },
+  "t-raumschiff-surprise-periode-1": {
+   "tmdb": "movie/9805",
+   "h": 6.2,
+   "n": 579,
+   "p": 1.6
+  },
+  "tajemna-zare-nad-pacifikem": {
+   "tmdb": "movie/8738",
+   "h": 6.6,
+   "n": 721,
+   "p": 3.3
+  },
+  "tajemne-zlo": {
+   "tmdb": "movie/12476",
+   "h": 6.9,
+   "n": 544,
+   "p": 3.3
+  },
+  "tajemstvi-hradu-v-karpatech": {
+   "tmdb": "movie/54755",
+   "h": 6.3,
+   "n": 45,
+   "p": 1.8
+  },
+  "tajemstvi-jezera-caddo": {
+   "tmdb": "movie/863873",
+   "h": 7.2,
+   "n": 654,
+   "p": 3.8
+  },
+  "tajemstvi-oceloveho-mesta": {
+   "tmdb": "movie/72491",
+   "h": 5.9,
+   "n": 19,
+   "p": 0.9
+  },
+  "tajuplny-ostrov": {
+   "tmdb": "movie/18993",
+   "h": 6.6,
+   "n": 220,
+   "p": 2.4
+  },
+  "takovi-normalni-mimozemstane": {
+   "tmdb": "tv/155",
+   "h": 7.5,
+   "n": 609,
+   "p": 50.2
+  },
+  "tela": {
+   "tmdb": "tv/233629",
+   "h": 7.1,
+   "n": 634,
+   "p": 8.9
+  },
+  "telefon": {
+   "tmdb": "movie/575604",
+   "h": 7.5,
+   "n": 1076,
+   "p": 3.7
+  },
+  "temna-hmota": {
+   "tmdb": "tv/196322",
+   "h": 7.8,
+   "n": 919,
+   "p": 21.7
+  },
+  "temna-hvezda": {
+   "tmdb": "movie/1410",
+   "h": 6,
+   "n": 707,
+   "p": 2.1
+  },
+  "temne-slunce": {
+   "tmdb": "movie/278861",
+   "h": 5.3,
+   "n": 7,
+   "p": 0.4
+  },
+  "temny-obraz": {
+   "tmdb": "movie/3509",
+   "h": 6.8,
+   "n": 2091,
+   "p": 3
+  },
+  "tenet": {
+   "tmdb": "movie/577922",
+   "h": 7.2,
+   "n": 11983,
+   "p": 17.7
+  },
+  "terminator": {
+   "tmdb": "movie/218",
+   "h": 7.7,
+   "n": 15616,
+   "p": 21.7
+  },
+  "terminator-2": {
+   "tmdb": "movie/280",
+   "h": 8.2,
+   "n": 15405,
+   "p": 27.4
+  },
+  "terminator-3-vzpoura-stroju": {
+   "tmdb": "movie/296",
+   "h": 6.2,
+   "n": 7727,
+   "p": 9.2
+  },
+  "terminator-genisys": {
+   "tmdb": "movie/87101",
+   "h": 6,
+   "n": 9388,
+   "p": 12.1
+  },
+  "terminator-pribeh-sary-connorove": {
+   "tmdb": "tv/433",
+   "h": 7.5,
+   "n": 1067,
+   "p": 35
+  },
+  "terminator-salvation": {
+   "tmdb": "movie/534",
+   "h": 6.1,
+   "n": 7425,
+   "p": 8.3
+  },
+  "terminator-temny-osud": {
+   "tmdb": "movie/290859",
+   "h": 6.4,
+   "n": 6042,
+   "p": 9.5
+  },
+  "terminator-zero": {
+   "tmdb": "tv/239287",
+   "h": 7.1,
+   "n": 251,
+   "p": 13.1
+  },
+  "tetsuo-zelezny-muz": {
+   "tmdb": "movie/41428",
+   "h": 7,
+   "n": 768,
+   "p": 3.2
+  },
+  "texhnolyze": {
+   "tmdb": "tv/8838",
+   "h": 7,
+   "n": 78,
+   "p": 11.8
+  },
+  "the-assessment": {
+   "tmdb": "movie/1317088",
+   "h": 6.8,
+   "n": 534,
+   "p": 3.1
+  },
+  "the-beast-from-20-000-fathoms": {
+   "tmdb": "movie/35073",
+   "h": 6.6,
+   "n": 217,
+   "p": 1.6
+  },
+  "the-blob": {
+   "tmdb": "movie/8851",
+   "h": 6.2,
+   "n": 723,
+   "p": 3.2
+  },
+  "the-last-man-on-earth": {
+   "tmdb": "movie/21159",
+   "h": 6.6,
+   "n": 523,
+   "p": 2
+  },
+  "the-last-of-us": {
+   "tmdb": "tv/100088",
+   "h": 8.4,
+   "n": 7610,
+   "p": 47.6
+  },
+  "the-omega-man": {
+   "tmdb": "movie/11234",
+   "h": 6.2,
+   "n": 665,
+   "p": 2.4
+  },
+  "the-orville": {
+   "tmdb": "tv/71738",
+   "h": 7.6,
+   "n": 1528,
+   "p": 33.8
+  },
+  "the-place-promised-in-our-early-days": {
+   "tmdb": "movie/12924",
+   "h": 6.6,
+   "n": 589,
+   "p": 3.7
+  },
+  "the-quatermass-xperiment": {
+   "tmdb": "movie/24580",
+   "h": 6.5,
+   "n": 248,
+   "p": 1.4
+  },
+  "the-similars": {
+   "tmdb": "movie/268105",
+   "h": 6,
+   "n": 164,
+   "p": 0.7
+  },
+  "the-swarm": {
+   "tmdb": "tv/211240",
+   "h": 6.4,
+   "n": 196,
+   "p": 9.3
+  },
+  "the-tomorrow-people": {
+   "tmdb": "tv/1550",
+   "h": 6.9,
+   "n": 14,
+   "p": 6.9
+  },
+  "the-tripods": {
+   "tmdb": "tv/38920",
+   "h": 7.2,
+   "n": 20,
+   "p": 6.3
+  },
+  "the-wandering-earth-ii": {
+   "tmdb": "movie/842675",
+   "h": 7.3,
+   "n": 791,
+   "p": 12.3
+  },
+  "the-war-between-the-land-and-the-sea": {
+   "tmdb": "tv/259886",
+   "h": 7.5,
+   "n": 215,
+   "p": 8.6
+  },
+  "the-witch-part-1-the-subversion": {
+   "tmdb": "movie/530254",
+   "h": 7.9,
+   "n": 839,
+   "p": 5.3
+  },
+  "the-world-the-flesh-and-the-devil": {
+   "tmdb": "movie/4928",
+   "h": 6.3,
+   "n": 88,
+   "p": 1.4
+  },
+  "the-zero-theorem": {
+   "tmdb": "movie/157834",
+   "h": 6.1,
+   "n": 1438,
+   "p": 3.4
+  },
+  "this-island-earth": {
+   "tmdb": "movie/831",
+   "h": 6,
+   "n": 250,
+   "p": 1.6
+  },
+  "three-body": {
+   "tmdb": "tv/204541",
+   "h": 7.8,
+   "n": 260,
+   "p": 15
+  },
+  "thunderbirds": {
+   "tmdb": "tv/891",
+   "h": 7.7,
+   "n": 114,
+   "p": 17.3
+  },
+  "thx-1138": {
+   "tmdb": "movie/636",
+   "h": 6.4,
+   "n": 1151,
+   "p": 2.3
+  },
+  "tiche-misto": {
+   "tmdb": "movie/447332",
+   "h": 7.4,
+   "n": 16108,
+   "p": 15.8
+  },
+  "tiche-misto-cast-ii": {
+   "tmdb": "movie/520763",
+   "h": 7.4,
+   "n": 7890,
+   "p": 10.1
+  },
+  "tiche-misto-prvni-den": {
+   "tmdb": "movie/762441",
+   "h": 6.6,
+   "n": 3764,
+   "p": 8
+  },
+  "ticho-na-zemi": {
+   "tmdb": "movie/10176",
+   "h": 6.7,
+   "n": 681,
+   "p": 2.8
+  },
+  "tichy-beh": {
+   "tmdb": "movie/811",
+   "h": 6.4,
+   "n": 697,
+   "p": 2.7
+  },
+  "timecop": {
+   "tmdb": "movie/8831",
+   "h": 6,
+   "n": 1429,
+   "p": 3.1
+  },
+  "titan-ae": {
+   "tmdb": "movie/7450",
+   "h": 6.6,
+   "n": 1282,
+   "p": 4.7
+  },
+  "to-byl-zitra-flam": {
+   "tmdb": "movie/23048",
+   "h": 6.1,
+   "n": 2915,
+   "p": 5.7
+  },
+  "torchwood": {
+   "tmdb": "tv/424",
+   "h": 7.3,
+   "n": 606,
+   "p": 24.7
+  },
+  "total-recall": {
+   "tmdb": "movie/861",
+   "h": 7.3,
+   "n": 6921,
+   "p": 11.5
+  },
+  "total-recall-2012": {
+   "tmdb": "movie/64635",
+   "h": 6,
+   "n": 6152,
+   "p": 8.3
+  },
+  "transcendence": {
+   "tmdb": "movie/157353",
+   "h": 6.1,
+   "n": 6086,
+   "p": 6.1
+  },
+  "transfers": {
+   "tmdb": "tv/75074",
+   "h": 7,
+   "n": 25,
+   "p": 2
+  },
+  "transformers": {
+   "tmdb": "movie/1858",
+   "h": 6.9,
+   "n": 12881,
+   "p": 4.1
+  },
+  "transformers-film": {
+   "tmdb": "movie/1857",
+   "h": 7.1,
+   "n": 666,
+   "p": 5
+  },
+  "transformers-jedna": {
+   "tmdb": "movie/698687",
+   "h": 8,
+   "n": 1897,
+   "p": 11.1
+  },
+  "transformers-probuzeni-monster": {
+   "tmdb": "movie/667538",
+   "h": 7.1,
+   "n": 5583,
+   "p": 11.7
+  },
+  "travnikar": {
+   "tmdb": "movie/10163",
+   "h": 5.6,
+   "n": 920,
+   "p": 3.4
+  },
+  "trepalium": {
+   "tmdb": "tv/65529",
+   "h": 5.7,
+   "n": 26,
+   "p": 2.4
+  },
+  "trigun": {
+   "tmdb": "tv/26453",
+   "h": 8.1,
+   "n": 526,
+   "p": 16
+  },
+  "trinacte-patro": {
+   "tmdb": "movie/1090",
+   "h": 7.1,
+   "n": 1691,
+   "p": 4.4
+  },
+  "trnitou-cestou-ke-hvezdam": {
+   "tmdb": "movie/26873",
+   "h": 5.6,
+   "n": 69,
+   "p": 1
+  },
+  "tron": {
+   "tmdb": "movie/97",
+   "h": 6.6,
+   "n": 2972,
+   "p": 6.2
+  },
+  "tron-ares": {
+   "tmdb": "movie/533533",
+   "h": 6.4,
+   "n": 1787,
+   "p": 8.3
+  },
+  "tron-dedictvi": {
+   "tmdb": "movie/20526",
+   "h": 6.6,
+   "n": 8379,
+   "p": 9.1
+  },
+  "truman-show": {
+   "tmdb": "movie/37165",
+   "h": 8.2,
+   "n": 21480,
+   "p": 23.9
+  },
+  "turbo-kid": {
+   "tmdb": "movie/310135",
+   "h": 6.5,
+   "n": 837,
+   "p": 2.4
+  },
+  "tvar-toho-druheho": {
+   "tmdb": "movie/29452",
+   "h": 7.8,
+   "n": 313,
+   "p": 2.3
+  },
+  "tvoje-jmeno": {
+   "tmdb": "movie/372058",
+   "h": 8.5,
+   "n": 13330,
+   "p": 29.7
+  },
+  "ufo": {
+   "tmdb": "tv/2560",
+   "h": 7.6,
+   "n": 64,
+   "p": 16.6
+  },
+  "ufo-2021": {
+   "tmdb": "tv/108353",
+   "h": 7.3,
+   "n": 59,
+   "p": 4.5
+  },
+  "ufo-robot-grendizer": {
+   "tmdb": "tv/46252",
+   "h": 7.7,
+   "n": 94,
+   "p": 21.4
+  },
+  "ufo-svedsko": {
+   "tmdb": "movie/916401",
+   "h": 6.2,
+   "n": 168,
+   "p": 2.1
+  },
+  "ukradena-vzducholod": {
+   "tmdb": "movie/71504",
+   "h": 7,
+   "n": 29,
+   "p": 0.8
+  },
+  "ulice-cloverfield-10": {
+   "tmdb": "movie/333371",
+   "h": 7,
+   "n": 9179,
+   "p": 6.8
+  },
+  "ultraman-orb": {
+   "tmdb": "tv/67904",
+   "h": 7.7,
+   "n": 17,
+   "p": 10.8
+  },
+  "ulysses-31": {
+   "tmdb": "tv/4025",
+   "h": 8,
+   "n": 133,
+   "p": 11.4
+  },
+  "upgrade": {
+   "tmdb": "movie/500664",
+   "h": 7.5,
+   "n": 5467,
+   "p": 8.8
+  },
+  "usvit-mrtvych": {
+   "tmdb": "movie/923",
+   "h": 7.5,
+   "n": 2458,
+   "p": 5.4
+  },
+  "usvit-planety-opic": {
+   "tmdb": "movie/119450",
+   "h": 7.3,
+   "n": 12760,
+   "p": 12.7
+  },
+  "utajeny-pasazer": {
+   "tmdb": "movie/559581",
+   "h": 6,
+   "n": 773,
+   "p": 3.7
+  },
+  "utek-na-carodejnou-horu": {
+   "tmdb": "movie/14821",
+   "h": 6.4,
+   "n": 252,
+   "p": 2.2
+  },
+  "utek-z-new-yorku": {
+   "tmdb": "movie/1103",
+   "h": 7,
+   "n": 3781,
+   "p": 7.3
+  },
+  "utek-z-planety-opic": {
+   "tmdb": "movie/1687",
+   "h": 6.4,
+   "n": 1318,
+   "p": 3.6
+  },
+  "utek-z-planety-zeme": {
+   "tmdb": "movie/68179",
+   "h": 5.8,
+   "n": 870,
+   "p": 3.2
+  },
+  "utek-ze-sna": {
+   "tmdb": "movie/24099",
+   "h": 6.1,
+   "n": 342,
+   "p": 1.5
+  },
+  "utok-rajcat-zabijaku": {
+   "tmdb": "movie/2182",
+   "h": 5.1,
+   "n": 370,
+   "p": 2.6
+  },
+  "utok-titanu": {
+   "tmdb": "tv/1429",
+   "h": 8.7,
+   "n": 7902,
+   "p": 42.4
+  },
+  "utopia": {
+   "tmdb": "tv/46511",
+   "h": 7.9,
+   "n": 755,
+   "p": 9
+  },
+  "uvezneni-v-case": {
+   "tmdb": "movie/14139",
+   "h": 7,
+   "n": 1606,
+   "p": 3.7
+  },
+  "v-jako-vendeta": {
+   "tmdb": "movie/752",
+   "h": 7.9,
+   "n": 16315,
+   "p": 12.8
+  },
+  "v-navstevnici": {
+   "tmdb": "tv/14141",
+   "h": 7.8,
+   "n": 1017,
+   "p": 7.2
+  },
+  "v-raji": {
+   "tmdb": "movie/1140066",
+   "h": 6.5,
+   "n": 777,
+   "p": 2
+  },
+  "valecne-hry": {
+   "tmdb": "movie/860",
+   "h": 7.1,
+   "n": 2345,
+   "p": 6.1
+  },
+  "valerian-a-mesto-tisice-planet": {
+   "tmdb": "movie/339964",
+   "h": 6.7,
+   "n": 8405,
+   "p": 7.8
+  },
+  "valka-o-planetu-opic": {
+   "tmdb": "movie/281338",
+   "h": 7.2,
+   "n": 10188,
+   "p": 10.2
+  },
+  "valka-svetu-1953": {
+   "tmdb": "movie/8974",
+   "h": 6.8,
+   "n": 757,
+   "p": 4
+  },
+  "valka-svetu-2005": {
+   "tmdb": "movie/74",
+   "h": 6.6,
+   "n": 9840,
+   "p": 10.7
+  },
+  "valka-svetu-2019": {
+   "tmdb": "tv/86374",
+   "h": 7.2,
+   "n": 956,
+   "p": 12.6
+  },
+  "valka-svetu-2019-serial": {
+   "tmdb": "tv/83981",
+   "h": 6.6,
+   "n": 326,
+   "p": 4.3
+  },
+  "valka-svetu-dalsi-stoleti": {
+   "tmdb": "movie/185354",
+   "h": 6.8,
+   "n": 65,
+   "p": 0.9
+  },
+  "valka-zitrka": {
+   "tmdb": "movie/588228",
+   "h": 7.5,
+   "n": 4613,
+   "p": 8.7
+  },
+  "valky-hvezd-naruby": {
+   "tmdb": "movie/957",
+   "h": 6.9,
+   "n": 3707,
+   "p": 11.1
+  },
+  "vanilkove-nebe": {
+   "tmdb": "movie/1903",
+   "h": 6.8,
+   "n": 5029,
+   "p": 6.3
+  },
+  "vec": {
+   "tmdb": "movie/1091",
+   "h": 8.1,
+   "n": 8581,
+   "p": 15.3
+  },
+  "vec-1951": {
+   "tmdb": "movie/10785",
+   "h": 6.7,
+   "n": 745,
+   "p": 2.3
+  },
+  "vecnost": {
+   "tmdb": "tv/86248",
+   "h": 7.7,
+   "n": 1547,
+   "p": 18.3
+  },
+  "vecny-svit-neposkvrnene-mysli": {
+   "tmdb": "movie/38",
+   "h": 8.1,
+   "n": 17161,
+   "p": 20.7
+  },
+  "velka-sestka": {
+   "tmdb": "movie/177572",
+   "h": 7.7,
+   "n": 17249,
+   "p": 19.7
+  },
+  "vesmirna-bitevni-lod-jamato": {
+   "tmdb": "tv/13339",
+   "h": 7.6,
+   "n": 20,
+   "p": 19.6
+  },
+  "vesper": {
+   "tmdb": "movie/976720",
+   "h": 6.2,
+   "n": 777,
+   "p": 2.9
+  },
+  "vetrelci": {
+   "tmdb": "movie/679",
+   "h": 8,
+   "n": 11530,
+   "p": 17.5
+  },
+  "vetrelec": {
+   "tmdb": "movie/348",
+   "h": 8.2,
+   "n": 17359,
+   "p": 26.4
+  },
+  "vetrelec-3": {
+   "tmdb": "movie/8077",
+   "h": 6.4,
+   "n": 6803,
+   "p": 8.9
+  },
+  "vetrelec-covenant": {
+   "tmdb": "movie/126889",
+   "h": 6.2,
+   "n": 9908,
+   "p": 11.7
+  },
+  "vetrelec-romulus": {
+   "tmdb": "movie/945961",
+   "h": 7.2,
+   "n": 5179,
+   "p": 15
+  },
+  "vetrelec-vs-predator": {
+   "tmdb": "movie/395",
+   "h": 6,
+   "n": 5297,
+   "p": 5.8
+  },
+  "vetrelec-vzkriseni": {
+   "tmdb": "movie/8078",
+   "h": 6.2,
+   "n": 5941,
+   "p": 8.1
+  },
+  "vetrelec-ze-spitalu": {
+   "tmdb": "tv/96580",
+   "h": 7.8,
+   "n": 1126,
+   "p": 25.5
+  },
+  "vetrelec-zeme": {
+   "tmdb": "tv/157239",
+   "h": 7.3,
+   "n": 1244,
+   "p": 16.7
+  },
+  "vezen": {
+   "tmdb": "tv/894",
+   "h": 7.7,
+   "n": 226,
+   "p": 14.5
+  },
+  "videodrome": {
+   "tmdb": "movie/837",
+   "h": 7.2,
+   "n": 2685,
+   "p": 4
+  },
+  "vivarium": {
+   "tmdb": "movie/458305",
+   "h": 6.1,
+   "n": 2880,
+   "p": 4.7
+  },
+  "vivy-fluorite-eyes-song": {
+   "tmdb": "tv/116725",
+   "h": 8,
+   "n": 192,
+   "p": 20.5
+  },
+  "vlakna": {
+   "tmdb": "movie/17835",
+   "h": 7.7,
+   "n": 464,
+   "p": 2.9
+  },
+  "vlastni-zbran-podminkou": {
+   "tmdb": "movie/84332",
+   "h": 6.8,
+   "n": 1735,
+   "p": 2.6
+  },
+  "vlci-bouda": {
+   "tmdb": "movie/123839",
+   "h": 6.6,
+   "n": 31,
+   "p": 0.7
+  },
+  "vnitrni-vesmir": {
+   "tmdb": "movie/2614",
+   "h": 6.8,
+   "n": 1511,
+   "p": 3.9
+  },
+  "vodni-svet": {
+   "tmdb": "movie/9804",
+   "h": 6.3,
+   "n": 4372,
+   "p": 7.3
+  },
+  "vortex": {
+   "tmdb": "tv/206344",
+   "h": 6.8,
+   "n": 68,
+   "p": 2.2
+  },
+  "vse-co-jste-kdy-chteli-vedet-o-cestovani-v-case": {
+   "tmdb": "movie/22494",
+   "h": 6.9,
+   "n": 748,
+   "p": 1.9
+  },
+  "vsechno-co-chces": {
+   "tmdb": "movie/86828",
+   "h": 5.9,
+   "n": 1738,
+   "p": 3.1
+  },
+  "vsechno-vsude-najednou": {
+   "tmdb": "movie/545611",
+   "h": 7.7,
+   "n": 8865,
+   "p": 27.4
+  },
+  "vsemocny": {
+   "tmdb": "movie/51876",
+   "h": 7.2,
+   "n": 12035,
+   "p": 8.7
+  },
+  "vsichni-jsme-mrtvi": {
+   "tmdb": "tv/99966",
+   "h": 8.3,
+   "n": 4547,
+   "p": 20.8
+  },
+  "vychozi-bod": {
+   "tmdb": "movie/244267",
+   "h": 7.6,
+   "n": 3649,
+   "p": 3.6
+  },
+  "vyhen": {
+   "tmdb": "movie/73262",
+   "h": 5.8,
+   "n": 322,
+   "p": 1.3
+  },
+  "vymereny-cas": {
+   "tmdb": "movie/49530",
+   "h": 7,
+   "n": 12694,
+   "p": 10.7
+  },
+  "vynalez": {
+   "tmdb": "movie/14337",
+   "h": 6.7,
+   "n": 2642,
+   "p": 3.4
+  },
+  "vynalez-zkazy": {
+   "tmdb": "movie/19759",
+   "h": 7.2,
+   "n": 104,
+   "p": 1.1
+  },
+  "vyplata": {
+   "tmdb": "movie/9620",
+   "h": 6.2,
+   "n": 2211,
+   "p": 5.1
+  },
+  "vzkriseni": {
+   "tmdb": "movie/878608",
+   "h": 7.1,
+   "n": 147,
+   "p": 4.6
+  },
+  "wall-e": {
+   "tmdb": "movie/10681",
+   "h": 8.1,
+   "n": 21409,
+   "p": 23.9
+  },
+  "wallace-a-gromit-pomstu-poznas-po-peri": {
+   "tmdb": "movie/929204",
+   "h": 7.4,
+   "n": 793,
+   "p": 5.2
+  },
+  "westworld": {
+   "tmdb": "tv/63247",
+   "h": 8,
+   "n": 6563,
+   "p": 102.2
+  },
+  "westworld-1973": {
+   "tmdb": "movie/2362",
+   "h": 6.8,
+   "n": 1575,
+   "p": 4
+  },
+  "when-worlds-collide": {
+   "tmdb": "movie/16380",
+   "h": 6.4,
+   "n": 226,
+   "p": 1.8
+  },
+  "white-plastic-sky": {
+   "tmdb": "movie/587384",
+   "h": 6.8,
+   "n": 38,
+   "p": 0.9
+  },
+  "za-stinem-noci": {
+   "tmdb": "tv/93811",
+   "h": 7.1,
+   "n": 631,
+   "p": 5.2
+  },
+  "zabil-jsem-einsteina-panove": {
+   "tmdb": "movie/61127",
+   "h": 6.1,
+   "n": 33,
+   "p": 1.1
+  },
+  "zachrante-zelenou-planetu": {
+   "tmdb": "movie/11297",
+   "h": 7,
+   "n": 270,
+   "p": 1.9
+  },
+  "zajati-vesmirem": {
+   "tmdb": "movie/40140",
+   "h": 6,
+   "n": 122,
+   "p": 1.6
+  },
+  "zakazana-planeta": {
+   "tmdb": "movie/830",
+   "h": 7.3,
+   "n": 1131,
+   "p": 4
+  },
+  "zakazana-zona": {
+   "tmdb": "movie/43933",
+   "h": 6.2,
+   "n": 1889,
+   "p": 3.5
+  },
+  "zamilovany-profesor": {
+   "tmdb": "movie/9327",
+   "h": 5.7,
+   "n": 3294,
+   "p": 5
+  },
+  "zamotek": {
+   "tmdb": "movie/10328",
+   "h": 6.6,
+   "n": 1502,
+   "p": 3.4
+  },
+  "zardoz": {
+   "tmdb": "movie/4923",
+   "h": 5.9,
+   "n": 553,
+   "p": 1.9
+  },
+  "zatazeno-obcas-trakare": {
+   "tmdb": "movie/22794",
+   "h": 6.7,
+   "n": 6807,
+   "p": 12.7
+  },
+  "zatazeno-obcas-trakare-2": {
+   "tmdb": "movie/109451",
+   "h": 6.5,
+   "n": 3695,
+   "p": 6.4
+  },
+  "zathura-vesmirne-dobrodruzstvi": {
+   "tmdb": "movie/6795",
+   "h": 6.5,
+   "n": 3806,
+   "p": 5.3
+  },
+  "zdrojovy-kod": {
+   "tmdb": "movie/45612",
+   "h": 7.3,
+   "n": 9702,
+   "p": 12.2
+  },
+  "ze-zahrobi": {
+   "tmdb": "movie/14510",
+   "h": 6.5,
+   "n": 729,
+   "p": 2.5
+  },
+  "zed": {
+   "tmdb": "movie/115442",
+   "h": 6.6,
+   "n": 161,
+   "p": 1.1
+  },
+  "zelezny-obr": {
+   "tmdb": "movie/10386",
+   "h": 8,
+   "n": 6537,
+   "p": 10.3
+  },
+  "zelnacka": {
+   "tmdb": "movie/9317",
+   "h": 6.4,
+   "n": 985,
+   "p": 2.7
+  },
+  "zeme-na-scesti": {
+   "tmdb": "movie/535167",
+   "h": 6.6,
+   "n": 1265,
+   "p": 8.2
+  },
+  "zena-na-mesici": {
+   "tmdb": "movie/3007",
+   "h": 7.2,
+   "n": 125,
+   "p": 0.8
+  },
+  "zitra-vstanu-a-oparim-se-cajem": {
+   "tmdb": "movie/51424",
+   "h": 6.3,
+   "n": 60,
+   "p": 1.3
+  },
+  "zivot": {
+   "tmdb": "movie/395992",
+   "h": 6.5,
+   "n": 8297,
+   "p": 8
+  },
+  "zivot-po-jangovi": {
+   "tmdb": "movie/585378",
+   "h": 6.4,
+   "n": 577,
+   "p": 3.5
+  },
+  "zkouska-pilota-pirxe": {
+   "tmdb": "movie/67102",
+   "h": 5.9,
+   "n": 41,
+   "p": 0.7
+  },
+  "zlociny-budoucnosti": {
+   "tmdb": "movie/819876",
+   "h": 6,
+   "n": 1391,
+   "p": 3.6
+  },
+  "zlodeji-casu": {
+   "tmdb": "movie/36819",
+   "h": 6.6,
+   "n": 1250,
+   "p": 3.3
+  },
+  "zlom-vaz-bav-se-neumri": {
+   "tmdb": "movie/1119449",
+   "h": 7.1,
+   "n": 1322,
+   "p": 11.1
+  },
+  "znameni": {
+   "tmdb": "movie/2675",
+   "h": 6.7,
+   "n": 6757,
+   "p": 7.5
+  },
+  "znovuzrozeni-1966": {
+   "tmdb": "movie/20620",
+   "h": 7.4,
+   "n": 479,
+   "p": 2.2
+  },
+  "znovuzrozeni-2012": {
+   "tmdb": "tv/46616",
+   "h": 7.4,
+   "n": 324,
+   "p": 6
+  },
+  "zoldak-legie-zkazy": {
+   "tmdb": "movie/9425",
+   "h": 6.4,
+   "n": 1039,
+   "p": 3.4
+  },
+  "zona-soumraku": {
+   "tmdb": "tv/6357",
+   "h": 8.5,
+   "n": 1120,
+   "p": 45.8
+  },
+  "zpritomneli": {
+   "tmdb": "tv/91520",
+   "h": 7.4,
+   "n": 301,
+   "p": 10.5
+  },
+  "zrozeni-planety-opic": {
+   "tmdb": "movie/61791",
+   "h": 7.4,
+   "n": 13364,
+   "p": 9.9
+  },
+  "ztraceni-ve-vesmiru": {
+   "tmdb": "tv/3051",
+   "h": 7.3,
+   "n": 147,
+   "p": 36.1
+  },
+  "ztraceny-svet": {
+   "tmdb": "movie/2981",
+   "h": 6.7,
+   "n": 176,
+   "p": 1.3
+  },
+  "ztraceny-svet-jursky-park": {
+   "tmdb": "movie/330",
+   "h": 6.6,
+   "n": 9717,
+   "p": 0.6
+  },
+  "zvlastni-dny": {
+   "tmdb": "movie/281",
+   "h": 7,
+   "n": 1666,
+   "p": 3.9
+  }
+ }
+}

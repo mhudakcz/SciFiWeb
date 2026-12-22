@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import KomiksObalka from '../../components/KomiksObalka.astro';
 import KomiksCard from '../../components/KomiksCard.astro';
+import Galerie from '../../components/Galerie.astro';
 import TitleCard from '../../components/TitleCard.astro';
 import { subzanrBySlug } from '../../data';
 import {
@@ -16,6 +17,7 @@ import {
   scenaKomiksu,
   sceny,
   tvurceBySlug,
+  ukazkyKomiksu,
 } from '../../data/komiksy';
 import type { Komiks } from '../../data/komiksy';
 
@@ -40,6 +42,8 @@ const filmy = adaptaceKomiksu(komiks);
 const odTvurcu = komiksy.filter((k) => k.slug !== komiks.slug && k.tvurci.some((t) => komiks.tvurci.includes(t)));
 const podobne = podobneKomiksy(komiks, 8).filter((k) => !odTvurcu.includes(k));
 const foto = obalkaKomiksu(komiks);
+const ukazky = ukazkyKomiksu(komiks);
+const zdroje = [...new Set(ukazky.map((u) => (u.ol ? 'Open Library' : 'Wikipedie')))];
 const role = (i: number) => (lide.length === 1 ? 'scénář a kresba' : i === 0 ? 'scénář' : 'kresba');
 ---
 
@@ -127,6 +131,14 @@ const role = (i: number) => (lide.length === 1 ? 'scénář a kresba' : i === 0 
         ))
       }
     </div>
+
+    {
+      ukazky.length > 0 && (
+        <Galerie nazev={komiks.nazev} obrazky={ukazky.map((u) => ({ maly: u.soubor, popis: u.popis }))} hud="🖼 Nahlédněte dovnitř" nadpis="Ukázky a obálky dílů" cele>
+          Zdroj: {zdroje.map((z, i) => <>{i > 0 && ' a '}<a href={ukazky.find((u) => (z === 'Open Library') === !!u.ol)!.zdroj} rel="noopener">{z}</a></>)}. Kresby patří jejich vlastníkům.
+        </Galerie>
+      )
+    }
 
     {
       filmy.length > 0 && (

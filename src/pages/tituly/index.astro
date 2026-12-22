@@ -1,8 +1,8 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import TitleCard from '../../components/TitleCard.astro';
-import { dekada, ery, jeSerial, subzanry, tituly, typy } from '../../data';
-import type { Typ } from '../../data';
+import { dekada, ery, jeSerial, kraje, krajeTitulu, subzanry, tituly, typy } from '../../data';
+import type { Kraj, Typ } from '../../data';
 
 const abecedne = [...tituly].sort((a, b) => a.nazev.localeCompare(b.nazev, 'cs'));
 const pismena = [...new Set(abecedne.map((t) => t.nazev.charAt(0).toUpperCase()))];
@@ -49,12 +49,24 @@ const pocet = (fn: (t: (typeof tituly)[number]) => boolean) => tituly.filter(fn)
         <select id="f-razeni" aria-label="Řazení">
           <option value="rok">Řadit: podle roku</option>
           <option value="az">Řadit: A–Z</option>
+          <option value="hodnoceni">Řadit: podle hodnocení</option>
+          <option value="nove">Řadit: od nejnovějších</option>
         </select>
       </div>
       <div class="chips toggles">
         <button class="chip" data-flag="must" aria-pressed="false">⭐ Musíte vidět</button>
         <button class="chip" data-flag="cz" aria-pressed="false">CZ / SK</button>
         <button class="chip" data-flag="deti" aria-pressed="false">🧸 Pro děti</button>
+        <select id="f-kraj" class="chip era-sel" aria-label="Původ">
+          <option value="">🌍 Celý svět</option>
+          {(Object.keys(kraje) as Kraj[]).map((k) => <option value={k}>{kraje[k]} ({pocet((t) => krajeTitulu(t).includes(k))})</option>)}
+        </select>
+        <select id="f-hodn" class="chip era-sel" aria-label="Hodnocení">
+          <option value="">📈 Jakékoli hodnocení</option>
+          <option value="8">8 a víc</option>
+          <option value="7">7 a víc</option>
+          <option value="6">6 a víc</option>
+        </select>
         <select id="f-era" class="chip era-sel" aria-label="Éra">
           <option value="">🕰 Všechny éry</option>
           {ery.map((e) => <option value={e.slug}>{e.nazev} ({e.roky})</option>)}
@@ -78,12 +90,13 @@ const pocet = (fn: (t: (typeof tituly)[number]) => boolean) => tituly.filter(fn)
 <script>
   const grid = document.getElementById('grid')!;
   const cards = [...grid.querySelectorAll<HTMLAnchorElement>('.card')];
-  const byYear = [...cards].sort((a, b) => {
-    const ya = Number(a.querySelector('.rok')?.textContent);
-    const yb = Number(b.querySelector('.rok')?.textContent);
-    return ya - yb;
-  });
-  const byAz = [...cards];
+  const cislo = (c: HTMLElement, k: string) => Number(c.dataset[k]);
+  const poradi: Record<string, HTMLElement[]> = {
+    rok: [...cards].sort((a, b) => cislo(a, 'rok') - cislo(b, 'rok')),
+    nove: [...cards].sort((a, b) => cislo(b, 'rok') - cislo(a, 'rok')),
+    hodnoceni: [...cards].sort((a, b) => cislo(b, 'v') - cislo(a, 'v')),
+    az: [...cards],
+  };
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
   const q = $<HTMLInputElement>('f-q');
   const typ = $<HTMLSelectElement>('f-typ');
@@ -91,6 +104,8 @@ const pocet = (fn: (t: (typeof tituly)[number]) => boolean) => tituly.filter(fn)
   const dek = $<HTMLSelectElement>('f-dekada');
   const era = $<HTMLSelectElement>('f-era');
   const razeni = $<HTMLSelectElement>('f-razeni');
+  const hodn = $<HTMLSelectElement>('f-hodn');
+  const kraj = $<HTMLSelectElement>('f-kraj');
   const flags = [...document.querySelectorAll<HTMLButtonElement>('[data-flag]')];
   const druhy = [...document.querySelectorAll<HTMLButtonElement>('.druh button')];
   let druh = '';
@@ -104,6 +119,8 @@ const pocet = (fn: (t: (typeof tituly)[number]) => boolean) => tituly.filter(fn)
   if (params.get('era')) era.value = params.get('era')!;
   if (params.get('sub')) sub.value = params.get('sub')!;
   if (params.get('typ')) typ.value = params.get('typ')!;
+  if (params.get('kraj')) kraj.value = params.get('kraj')!;
+  if (params.get('hodn')) hodn.value = params.get('hodn')!;
   druh = params.get('druh') ?? '';
   druhy.forEach((b) => b.classList.toggle('on', b.dataset.druh === druh));
   razeni.value = params.get('razeni') ?? 'rok';
@@ -112,7 +129,7 @@ const pocet = (fn: (t: (typeof tituly)[number]) => boolean) => tituly.filter(fn)
   function apply() {
     const v = norm(q.value.trim());
     const on = flags.filter((f) => f.getAttribute('aria-pressed') === 'true').map((f) => f.dataset.flag!);
-    (razeni.value === 'az' ? byAz : byYear).forEach((c) => grid.appendChild(c));
+    grid.append(...poradi[razeni.value]);
     let n = 0;
     for (const c of cards) {
       const d = c.dataset;
@@ -123,6 +140,8 @@ const pocet = (fn: (t: (typeof tituly)[number]) => boolean) => tituly.filter(fn)
         (!sub.value || d.sub!.split(' ').includes(sub.value)) &&
         (!dek.value || d.dekada === dek.value) &&
         (!era.value || d.era === era.value) &&
+        (!kraj.value || d.kraj!.split(' ').includes(kraj.value)) &&
+        (!hodn.value || Number(d.h) >= Number(hodn.value)) &&
         (!pismeno || d.pismeno === pismeno) &&
         on.every((f) => d[f] === '1');
       c.hidden = !ok;
@@ -134,6 +153,8 @@ const pocet = (fn: (t: (typeof tituly)[number]) => boolean) => tituly.filter(fn)
     const u = new URLSearchParams();
     if (era.value) u.set('era', era.value);
     if (sub.value) u.set('sub', sub.value);
+    if (kraj.value) u.set('kraj', kraj.value);
+    if (hodn.value) u.set('hodn', hodn.value);
     if (druh) u.set('druh', druh);
     if (typ.value) u.set('typ', typ.value);
     if (razeni.value !== 'rok') u.set('razeni', razeni.value);
@@ -141,7 +162,7 @@ const pocet = (fn: (t: (typeof tituly)[number]) => boolean) => tituly.filter(fn)
     history.replaceState(null, '', u.size ? `?${u}` : location.pathname);
   }
 
-  [q, typ, sub, dek, era, razeni].forEach((el) => el.addEventListener('input', apply));
+  [q, typ, sub, dek, era, kraj, hodn, razeni].forEach((el) => el.addEventListener('input', apply));
   druhy.forEach((b) =>
     b.addEventListener('click', () => {
       druh = b.dataset.druh!;

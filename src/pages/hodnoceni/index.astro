@@ -1,0 +1,93 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import TitleCard from '../../components/TitleCard.astro';
+import { jeSerial } from '../../data';
+import { datumHodnoceni, hodnoceni, nejlepsi, popularni } from '../../data/hodnoceni';
+
+const letos = new Date().getFullYear();
+const zebricky = [
+  { id: 'novinky', hud: `🆕 ${letos - 1}–${letos}`, nazev: 'Nejlepší novinky', popis: 'Co se za poslední dva roky povedlo.', list: nejlepsi((t) => t.rok >= letos - 1 || (t.rokDo ?? 0) >= letos - 1, 18), poradi: true },
+  { id: 'popularni', hud: '🔥 Právě teď', nazev: 'O čem se mluví', popis: 'Tituly, které lidé na TMDB právě nejvíc vyhledávají.', list: popularni(() => true, 18), poradi: false },
+  { id: 'filmy', hud: '🎬 Všech dob', nazev: 'Nejlépe hodnocené filmy', popis: 'Od němé éry po současnost.', list: nejlepsi((t) => !jeSerial(t), 30), poradi: true },
+  { id: 'serialy', hud: '📺 Všech dob', nazev: 'Nejlépe hodnocené seriály', popis: 'Hrané i animované.', list: nejlepsi(jeSerial, 30), poradi: true },
+  { id: 'skryte', hud: '💎 Málo hlasů, vysoké známky', nazev: 'Skryté poklady', popis: 'Filmy, které skoro nikdo nezná, ale kdo je viděl, hodnotí je vysoko.', list: nejlepsi((t) => !jeSerial(t) && hodnoceni(t.slug)!.n < 700 && hodnoceni(t.slug)!.h >= 7, 18), poradi: false },
+];
+---
+
+<Layout title="Nejlépe hodnocené" description="Žebříčky nejlépe hodnocených sci-fi filmů a seriálů podle diváků: novinky, nejlepší všech dob i skryté poklady.">
+  <div class="wrap page-head">
+    <p class="hud">📈 Hlas galaxie</p>
+    <h1>Nejlépe hodnocené</h1>
+    <p>Co má právě u diváků úspěch. Hodnocení pochází z databáze TMDB a je z {datumHodnoceni}.</p>
+    <nav class="chips odkazy" aria-label="Žebříčky">
+      {zebricky.map((z) => <a class="chip" href={`#${z.id}`}>{z.nazev}</a>)}
+      <a class="chip" href="/tituly/?razeni=hodnoceni">🔍 Celý katalog podle hodnocení</a>
+    </nav>
+  </div>
+
+  <div class="wrap">
+    {
+      zebricky.map((z) => (
+        <section class="section" id={z.id}>
+          <div class="section-head">
+            <div>
+              <p class="hud">{z.hud}</p>
+              <h2>{z.nazev}</h2>
+              <p>{z.popis}</p>
+            </div>
+          </div>
+          <div class="grid">
+            {z.list.map((t, i) => (
+              <div class="misto">
+                {z.poradi && <span class="cislo">{i + 1}</span>}
+                <TitleCard titul={t} />
+              </div>
+            ))}
+          </div>
+        </section>
+      ))
+    }
+    <p class="muted pozn">
+      Pořadí zohledňuje i počet hlasů, takže film s hrstkou nadšených diváků nepředběhne prověřenou klasiku. Zdroj: <a href="https://www.themoviedb.org/" rel="noopener">TMDB</a>.
+    </p>
+  </div>
+</Layout>
+
+<style>
+  .odkazy {
+    margin-top: 22px;
+  }
+
+  .section {
+    scroll-margin-top: 72px;
+  }
+
+  .misto {
+    position: relative;
+  }
+
+  .cislo {
+    position: absolute;
+    top: -10px;
+    right: -6px;
+    z-index: 5;
+    min-width: 34px;
+    padding: 4px 8px;
+    text-align: center;
+    font-family: var(--font-hud);
+    font-weight: 800;
+    font-size: 15px;
+    color: #050611;
+    border-radius: 9px;
+    background: linear-gradient(92deg, var(--cyan), var(--magenta));
+  }
+
+  .pozn {
+    margin-top: 32px;
+    font-size: 13px;
+  }
+
+  .pozn a {
+    color: var(--cyan);
+  }
+</style>

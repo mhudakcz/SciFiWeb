@@ -206,18 +206,25 @@ async function stahni(t: Titul): Promise<string> {
 mkdirSync(outDir, { recursive: true });
 console.log(maTmdb ? 'Zdroje: TMDB → Wikipedie' : 'Zdroje: Wikipedie (TMDB token není nastaven)');
 const souhrn: Record<string, number> = {};
-for (const t of tituly) {
-  let stav: string;
-  try {
-    stav = await stahni(t);
-  } catch (e) {
-    stav = `chyba: ${(e as Error).message}`;
+// Několik titulů najednou, ať stahování stovek plakátů netrvá věčnost
+const fronta = [...tituly];
+const pracuj = async () => {
+  for (let t = fronta.shift(); t; t = fronta.shift()) {
+    let stav: string;
+    try {
+      stav = await stahni(t);
+    } catch (e) {
+      stav = `chyba: ${(e as Error).message}`;
+    }
+    const klic = stav.split(':')[0];
+    souhrn[klic] = (souhrn[klic] ?? 0) + 1;
+    const m = mapa[t.slug];
+    console.log(`${stav.padEnd(11)} ${t.nazev} (${t.rok})${m ? `  →  ${m.zdroj}` : ''}`);
   }
-  const klic = stav.split(':')[0];
-  souhrn[klic] = (souhrn[klic] ?? 0) + 1;
-  const m = mapa[t.slug];
-  console.log(`${stav.padEnd(11)} ${t.nazev} (${t.rok})${m ? `  →  ${m.zdroj}` : ''}`);
-}
+};
+await Promise.all(Array.from({ length: 6 }, pracuj));
+// Pořadí podle slugu, ať je mapa stabilní
+const serazena = Object.fromEntries(Object.entries(mapa).sort(([a], [b]) => (a < b ? -1 : 1)));
 
-writeFileSync(mapaSoubor, JSON.stringify(mapa, null, 2) + '\n');
+writeFileSync(mapaSoubor, JSON.stringify(serazena, null, 2) + '\n');
 console.log('\nSouhrn:', souhrn);

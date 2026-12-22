@@ -1,38 +1,53 @@
 ---
-/** Záběry z filmu/seriálu z TMDB (src/data/fotky.json) s prohlížečem na celou obrazovku. */
+/**
+ * Galerie s prohlížečem na celou obrazovku. Buď záběry z TMDB (`zabery`, src/data/fotky.json),
+ * nebo vlastní obrázky (`obrazky`) s nadpisem; zdroj se pak předá ve slotu.
+ */
+interface Obrazek {
+  maly: string;
+  velky?: string;
+  popis?: string;
+}
 interface Props {
   nazev: string;
-  zabery: string[];
+  zabery?: string[];
   serial?: boolean;
+  obrazky?: Obrazek[];
+  nadpis?: string;
+  hud?: string;
+  /** Obrázky různých tvarů (obálky, stránky komiksu): ukázat celé, neořezávat. */
+  cele?: boolean;
 }
 
-const { nazev, zabery, serial = false } = Astro.props;
+const { nazev, zabery = [], serial = false, obrazky, nadpis = serial ? 'Ze seriálu' : 'Z filmu', hud = '🎞 Záběry', cele = false } = Astro.props;
 const img = (cesta: string, sirka: 'w780' | 'w1280') => `https://image.tmdb.org/t/p/${sirka}${cesta}`;
+const polozky: Obrazek[] = obrazky ?? zabery.map((z, i) => ({ maly: img(z, 'w780'), velky: img(z, 'w1280'), popis: `${nazev}: záběr ${i + 1}` }));
 ---
 
-<section class="section galerie">
+<section class:list={['section', 'galerie', { cele }]}>
   <div class="section-head">
     <div>
-      <p class="hud">🎞 Záběry</p>
-      <h2>{serial ? 'Ze seriálu' : 'Z filmu'}</h2>
+      <p class="hud">{hud}</p>
+      <h2>{nadpis}</h2>
     </div>
   </div>
   <div class="mrizka">
     {
-      zabery.map((z, i) => (
-        <button class="nahled" data-i={i} data-velky={img(z, 'w1280')} aria-label={`Zvětšit záběr ${i + 1}`}>
-          <img src={img(z, 'w780')} alt={`${nazev}: záběr ${i + 1}`} loading="lazy" decoding="async" width="780" height="439" />
+      polozky.map((o, i) => (
+        <button class="nahled" data-i={i} data-velky={o.velky ?? o.maly} aria-label={`Zvětšit obrázek ${i + 1}`}>
+          <img src={o.maly} alt={o.popis ?? `${nazev}: obrázek ${i + 1}`} loading="lazy" decoding="async" />
+          {cele && o.popis && <span class="popis">{o.popis}</span>}
         </button>
       ))
     }
   </div>
-  <p class="zdroj">Záběry: <a href="https://www.themoviedb.org/" rel="noopener">TMDB</a></p>
+  <p class="zdroj"><slot>Záběry: <a href="https://www.themoviedb.org/" rel="noopener">TMDB</a></slot></p>
 
-  <dialog class="prohlizec" aria-label={`Záběry: ${nazev}`}>
+  <dialog class="prohlizec" aria-label={`Galerie: ${nazev}`}>
     <img alt="" />
     <button class="zavrit" aria-label="Zavřít">✕</button>
     {
-      zabery.length > 1 && (
+      polozky.length > 1 && (
         <>
           <button class="sipka predchozi" aria-label="Předchozí záběr">‹</button>
           <button class="sipka dalsi" aria-label="Další záběr">›</button>
@@ -113,6 +128,30 @@ const img = (cesta: string, sirka: 'w780' | 'w1280') => `https://image.tmdb.org/
 
   .nahled:hover {
     border-color: var(--cyan);
+  }
+
+  .cele .mrizka {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+
+  .cele .nahled {
+    aspect-ratio: auto;
+    display: grid;
+    grid-template-rows: 260px auto;
+    color: var(--muted);
+    font: inherit;
+    font-size: 13px;
+    line-height: 1.35;
+  }
+
+  .cele .nahled img {
+    object-fit: contain;
+    min-height: 0;
+  }
+
+  .popis {
+    padding: 8px 10px 10px;
+    background: var(--panel-solid);
   }
 
   .zdroj {
